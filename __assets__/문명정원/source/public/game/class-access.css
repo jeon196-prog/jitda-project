@@ -1,0 +1,15 @@
+.teacher-access{display:flex;align-items:center;justify-content:space-between;gap:22px;margin:0 0 18px;padding:22px;border:2px solid #749c7a;border-radius:14px;background:#edf4e4;box-shadow:0 3px 0 #294c2720}
+.teacher-access.is-paused{background:#fff0dd;border-color:#c59d62}
+.teacher-access .access-status{color:#285d43}.teacher-access.is-paused .access-status{color:#855020}
+.teacher-access h3{margin:5px 0;font-size:20px}.teacher-access p{font-size:15px!important;line-height:1.7!important}.teacher-access small{display:block;margin-top:7px;color:#536253;font-size:13px;line-height:1.7}
+.teacher-access>.btn{min-width:152px;min-height:48px;font-size:15px!important;flex-shrink:0}.teacher-access .access-stop{border-color:#98682c;background:#845629;color:#fff}
+.access-status{display:inline-block;font-weight:750;font-size:14px;letter-spacing:.02em}
+.student-access-screen{min-height:100dvh;display:grid;place-items:center;padding:35px 20px 65px;background:radial-gradient(ellipse at 50% 20%,#e3ead5,#c5d5c5 70%,#b3c7c1)}
+.student-access-card{width:min(100%,610px);text-align:center;background:#fff8e8;border:2px solid #b8a57a;border-radius:24px;padding:36px 38px;box-shadow:0 6px 0 #71623f2b,0 22px 65px #1d413e24}
+.student-access-card .access-status{margin:20px 0 8px;padding:6px 14px;border:1px solid #d7c49d;border-radius:20px;background:#f0e6ce;color:#715323}
+.student-access-card h1{margin:4px 0 18px;font-size:clamp(23px,4.8vw,30px);line-height:1.5;color:#2a5043;outline:none}
+.student-access-card p{font-size:16px;line-height:1.95;color:#4e6254}.student-access-card .eyebrow{color:#676d4e;font-size:13px;letter-spacing:.05em}
+.student-access-card .btn-row{justify-content:center;gap:10px;flex-wrap:wrap;margin:23px 0 9px}.student-access-card .btn{min-height:46px;font-size:14px;white-space:normal}
+.access-saved-note{margin:23px 0 0;padding:16px;border-radius:12px;background:#eaf0de;color:#526449;font-size:14px;line-height:1.8}
+.access-illustration{position:relative;width:100px;margin:0 auto 19px;font-size:58px;line-height:1.4}.access-illustration span{position:absolute;right:0;bottom:0;font-size:30px}
+@media(max-width:600px){.teacher-access{align-items:stretch;flex-direction:column;gap:15px;padding:18px}.teacher-access>.btn{width:100%}.student-access-card{padding:27px 21px}.student-access-card .btn-row{display:grid}.student-access-card .btn-row .btn{width:100%}}

@@ -1,0 +1,1 @@
+ALTER TABLE `rooms` ADD `play_enabled` integer DEFAULT true NOT NULL;

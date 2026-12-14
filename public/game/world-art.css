@@ -1,0 +1,15 @@
+/* The water breathes gently; board geometry and player targets stay still. */
+.ambient-ripple{transform-box:fill-box;transform-origin:center;animation:river-breathe 8s ease-in-out infinite}
+.ambient-ripple.ripple-1{animation-delay:-2.5s;animation-duration:10s}
+.ambient-ripple.ripple-2{animation-delay:-5s;animation-duration:11s}
+.terrain-details{pointer-events:none}
+.world-underlay,.world-foreground{pointer-events:none}
+.world-underlay .shore-islet,.world-foreground .shore-tree{shape-rendering:geometricPrecision}
+.shore-boat{filter:drop-shadow(0 2px 1px #265e6633)}
+.land-tile .tile-top{transition:fill .16s,stroke .16s,stroke-width .16s}
+.land-tile:hover .tile-top,.land-tile:focus-visible .tile-top{fill:#cde291;stroke:#ffe6a2;stroke-width:1.5}
+.land-tile.selected .tile-top{fill:#d4df94;stroke:#ffdb7e;stroke-width:2.5}
+.land-tile.buildable.empty:hover .tile-top,.land-tile.buildable.empty:focus-visible .tile-top{fill:#d9eaa2;stroke:#fff0ae;stroke-width:2.5}
+.island-svg.paused .ambient-ripple,.garden-world.paused .ambient-ripple,.village-motion.paused ~ .world-foreground .ambient-ripple,.motion-paused .ambient-ripple{animation-play-state:paused}
+@keyframes river-breathe{0%,100%{opacity:.65;transform:scale(.98)}50%{opacity:1;transform:scale(1.045)}}
+@media(prefers-reduced-motion:reduce){.ambient-ripple{animation:none}.land-tile .tile-top{transition:none}}

@@ -1,0 +1,1 @@
+ALTER TABLE `rooms` ADD `start_era` integer DEFAULT 0 NOT NULL;

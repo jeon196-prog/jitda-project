@@ -1,0 +1,1102 @@
+{
+  "schemaVersion": 1,
+  "scope": "46 new images, in addition to the existing Sejong and Kim Gu PNGs",
+  "toolMode": "built-in image_gen",
+  "encoding": "Original RGBA PNG to WebP quality86, alphaQuality100; no content edits or rescaling.",
+  "assets": [
+    {
+      "id": "jun",
+      "name": "준왕",
+      "era": 0,
+      "asset": "public/game/assets/characters/jun-likeness-v1.webp",
+      "format": "webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 161906,
+      "sha256": "64b435ad0ca1c8c021a4962a3cb62641b69b34ae167a35436539a7575272ab75",
+      "referenceType": "historical-imagination",
+      "sources": [
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://contents.history.go.kr/mobile/eh/view.do?code=ganada&levelId=eh_r0005_0010"
+        }
+      ],
+      "prompt": "Use case: historical-scene. Asset: production-ready Korean educational history strategy game character sprite. Create a single individually designed Korean adult person as a finely painted semi-realistic historical strategy-game illustration, precise face and hands, natural woven cloth, subtly painterly edges, lifelike dignified expression; not chibi, not cartoon, not photo. PORTRAIT 2:3 canvas. Centered ONE whole standing person seen three-quarter-front, full cap/hair and both complete shoes within frame. Normal natural 5.5–6 heads tall proportions. Topmost headwear near y4%, soles near y96%, face centered around x50%; do not crop hands, weapon, robe hem, hat or feet. Background must be genuinely fully alpha transparent with zero background pixels: no black/white/gray backdrop, no ground, no drop shadow, no glow/halo, no frame, text, signature, watermark or extra people. Historically informed creative depiction, NOT an authenticated likeness or facial reconstruction. Make the individual face distinctive, Korean/East Asian facial features, black hair unless elderly. Avoid later Joseon gat/dragon robe and Chinese imperial costume on ancient persons. Subject: Jun, ruler of late Gojoseon before Wiman, early second century BCE. Mature man around 58 with long narrow face, deep thoughtful eyes, greying thin moustache and short pointed beard. Restrained archaic Korean ruler attire: warm dark ochre overlapping-collar long belted hemp/silk robe over trousers, bronze belt fittings, black cloth topknot headwrap with modest bronze band, sturdy brown boots. Holds a small rolled administrative scroll at waist in both hands. Quiet diplomatic dignity, slim build. No later imperial crown or embroidered dragon.",
+      "toolMode": "built-in image_gen",
+      "originalInspected": true,
+      "clearPixels": 1032607,
+      "solidPixels": 519379
+    },
+    {
+      "id": "wiman",
+      "name": "위만",
+      "era": 0,
+      "asset": "public/game/assets/characters/wiman-likeness-v1.webp",
+      "format": "webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 200950,
+      "sha256": "02aba937c1051b0bfeaa469ec373aeac78b212bf92296534913a73999375ffd1",
+      "referenceType": "historical-imagination",
+      "sources": [
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://contents.history.go.kr/mobile/eh/view.do?code=ganada&levelId=eh_r0005_0010"
+        }
+      ],
+      "prompt": "Use case: historical-scene. Asset: production-ready Korean educational history strategy game character sprite. Create a single individually designed Korean adult person as a finely painted semi-realistic historical strategy-game illustration, precise face and hands, natural woven cloth, subtly painterly edges, lifelike dignified expression; not chibi, not cartoon, not photo. PORTRAIT 2:3 canvas. Centered ONE whole standing person seen three-quarter-front, full cap/hair and both complete shoes within frame. Normal natural 5.5–6 heads tall proportions. Topmost headwear near y4%, soles near y96%, face centered around x50%; do not crop hands, weapon, robe hem, hat or feet. Background must be genuinely fully alpha transparent with zero background pixels: no black/white/gray backdrop, no ground, no drop shadow, no glow/halo, no frame, text, signature, watermark or extra people. Historically informed creative depiction, NOT an authenticated likeness or facial reconstruction. Make the individual face distinctive, Korean/East Asian facial features, black hair unless elderly. Avoid later Joseon gat/dragon robe and Chinese imperial costume on ancient persons. Subject: Wiman, founder of Wiman Joseon in 194 BCE, northern frontier ruler associated in historical records with topknot and local clothing, early iron-age Korea. Around48, broad square weathered face, heavy straight brows, short coarse moustache and cropped beard, stocky vigorous build. Clearly visible black topknot held by dark cloth band, no crown. Deep indigo cross-collar knee-long belted tunic, muted rust-brown longer outer coat, trousers, leather boots; small bronze fittings. One hand carries a tightly rolled route-map scroll, other rests calmly by belt. Early iron-age Korean-inspired practical attire, no Joseon hat or Chinese emperor robes.",
+      "toolMode": "built-in image_gen",
+      "originalInspected": true,
+      "clearPixels": 957360,
+      "solidPixels": 586344
+    },
+    {
+      "id": "ugeo",
+      "name": "우거왕",
+      "era": 0,
+      "asset": "public/game/assets/characters/ugeo-likeness-v1.webp",
+      "format": "webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 185228,
+      "sha256": "41acd4e312df37adb7cc54bb8de4ee056523aa38a328014fabab44f0a3dd3ad8",
+      "referenceType": "historical-imagination",
+      "sources": [
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://contents.history.go.kr/mobile/kc/view.do?code=kc_age_10&levelId=kc_i100600"
+        }
+      ],
+      "prompt": "Use case: historical-scene. Asset: production-ready Korean educational history strategy game character sprite. Create a single individually designed Korean adult person as a finely painted semi-realistic historical strategy-game illustration, precise face and hands, natural woven cloth, subtly painterly edges, lifelike dignified expression; not chibi, not cartoon, not photo. PORTRAIT 2:3 canvas. Centered ONE whole standing person seen three-quarter-front, full cap/hair and both complete shoes within frame. Normal natural 5.5–6 heads tall proportions. Topmost headwear near y4%, soles near y96%, face centered around x50%; do not crop hands, weapon, robe hem, hat or feet. Background must be genuinely fully alpha transparent with zero background pixels: no black/white/gray backdrop, no ground, no drop shadow, no glow/halo, no frame, text, signature, watermark or extra people. Historically informed creative depiction, NOT an authenticated likeness or facial reconstruction. Make the individual face distinctive, Korean/East Asian facial features, black hair unless elderly. Avoid later Joseon gat/dragon robe and Chinese imperial costume on ancient persons. Subject: King Ugeo, last ruler of Wiman Joseon resisting Han siege109–108 BCE. Around42, lean angular oval face, serious slightly narrowed eyes, short black moustache and small trimmed chinbeard. Early Korean iron-age commander: dark iron small-lamellar cuirass over muted forest-green cross-collar tunic, plain practical leather belt, trousers and full dark boots. Simple rounded iron cap helmet with cloth neckguard and small bronze brow band, not fantasy horned. Holds a straight sheathed sword point downward at his left side, both hands fully visible. Steady defensive leader posture, no attack, no blood, no Joseon armor.",
+      "toolMode": "built-in image_gen",
+      "originalInspected": true,
+      "clearPixels": 1039093,
+      "solidPixels": 509029
+    },
+    {
+      "id": "dangun",
+      "name": "단군왕검",
+      "era": 0,
+      "asset": "public/game/assets/characters/dangun-likeness-v1.webp",
+      "format": "webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 216190,
+      "sha256": "0c3db0d25dddb567525abf113fc37d895e56714f01beb77a4e8186b56bef4da1",
+      "referenceType": "legend",
+      "sources": [
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://encykorea.aks.ac.kr/Article/E0013543"
+        },
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://contents.history.go.kr/mobile/eh/view.do?code=ganada&levelId=eh_r0005_0010"
+        }
+      ],
+      "prompt": "Use case: historical-scene. Asset: production-ready Korean educational history strategy game character sprite. Create a single individually designed Korean adult person as a finely painted semi-realistic historical strategy-game illustration, precise face and hands, natural woven cloth, subtly painterly edges, lifelike dignified expression; not chibi, not cartoon, not photo. PORTRAIT 2:3 canvas. Centered ONE whole standing person seen three-quarter-front, full cap/hair and both complete shoes within frame. Normal natural 5.5–6 heads tall proportions. Topmost headwear near y4%, soles near y96%, face centered around x50%; do not crop hands, weapon, robe hem, hat or feet. Background must be genuinely fully alpha transparent with zero background pixels: no black/white/gray backdrop, no ground, no drop shadow, no glow/halo, no frame, text, signature, watermark or extra people. Historically informed creative depiction, NOT an authenticated likeness or facial reconstruction. Make the individual face distinctive, Korean/East Asian facial features, black hair unless elderly. Avoid later Joseon gat/dragon robe and Chinese imperial costume on ancient persons. Subject: Dangun Wanggeom, ancestor-ruler in the Korean Gojoseon foundation legend. Visually a dignified kindly human elder around75, long rectangular face with high cheekbones and patient narrow eyes, full flowing WHITE beard, white hair tied up, upright but unhurried. Ivory coarse natural linen layered cross-collar robes with broad chestnut belt, simple bronze-edged cloth ancestor headband, sturdy cloth boots. Holds one plain wooden walking staff beside body, other hand rests at waist. Restrained ancient Korean legendary ancestor imagery; no supernatural deity, halo, magic, antlerhelmet, dragonarmor, fantasy throne or Joseon royal regalia. Human-sized practical fabric and staff. White/cream with restrained burgundy trim.",
+      "toolMode": "built-in image_gen",
+      "originalInspected": true,
+      "clearPixels": 842557,
+      "solidPixels": 703362
+    },
+    {
+      "id": "seong",
+      "name": "성왕",
+      "era": 1,
+      "asset": "public/game/assets/characters/seong-likeness-v1.webp",
+      "format": "webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 193494,
+      "sha256": "d0f3cc2294233a1040e27bda75f881bcce2ee0dcdd9edb6b941a23caaa221bca",
+      "referenceType": "historical-imagination",
+      "sources": [
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://contents.history.go.kr/mobile/kc/view.do?code=kc_age_10&levelId=kc_n101190"
+        },
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://gongju.museum.go.kr/thumbnail/viewer/1761013121736/index.html"
+        }
+      ],
+      "prompt": "Use case: historical-scene. Asset: production-ready Korean educational history strategy game character sprite. Create a single individually designed Korean adult person as a finely painted semi-realistic historical strategy-game illustration, precise face and hands, natural woven cloth, subtly painterly edges, lifelike dignified expression; not chibi, not cartoon, not photo. PORTRAIT 2:3 canvas. Centered ONE whole standing person seen three-quarter-front, full cap/hair and both complete shoes within frame. Normal natural 5.5–6 heads tall proportions. Topmost headwear near y4%, soles near y96%, face centered around x50%; do not crop hands, weapon, robe hem, hat or feet. Background must be genuinely fully alpha transparent with zero background pixels: no black/white/gray backdrop, no ground, no drop shadow, no glow/halo, no frame, text, signature, watermark or extra people. Historically informed creative depiction, NOT an authenticated likeness or facial reconstruction. Make the individual face distinctive, Korean/East Asian facial features, black hair unless elderly. Avoid later Joseon gat/dragon robe and Chinese imperial costume on ancient persons. Subject: King Seong of Baekje, sixth-century Korean kingdom, diplomatic ruler associated with Sabi capital and Buddhism. Man about50 with refined long oval face, slightly arched fine eyebrows, narrow moustache and graceful short beard, slim composed build. Soft maroon and pale-ivory cross-collar long court robe, fine woven belt with giltbronze fittings. Modest black silk Baekje cap with two separate slender curved gold floral crown ornaments inspired by excavated Baekje gilt ornaments, NOT later Joseon ikseongwan or Chinese emperor crown. Holds one closed scroll near waist. Understated elegant lotus cuff embroidery, boots fully visible. Calm cultivated dignity. Face must be individual and unlike stocky frontier leaders.",
+      "toolMode": "built-in image_gen",
+      "originalInspected": true,
+      "clearPixels": 929523,
+      "solidPixels": 618765
+    },
+    {
+      "id": "seondeok",
+      "name": "선덕여왕",
+      "era": 1,
+      "asset": "public/game/assets/characters/seondeok-likeness-v1.webp",
+      "format": "webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 228718,
+      "sha256": "850034a64a018111116457121cfd855e25facdb9e4e11d13f988928ca565af51",
+      "referenceType": "historical-imagination",
+      "sources": [
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://contents.history.go.kr/mobile/eh/view.do?levelId=eh_r0082_0010"
+        },
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://gyeongju.museum.go.kr/site/kor/html/sub04/0403.html?mode=V&no=5052"
+        }
+      ],
+      "prompt": "Use case: historical-scene. Asset: production-ready Korean educational history strategy game character sprite. Create a single individually designed Korean adult person as a finely painted semi-realistic historical strategy-game illustration, precise face and hands, natural woven cloth, subtly painterly edges, lifelike dignified expression; not chibi, not cartoon, not photo. PORTRAIT 2:3 canvas. Centered ONE whole standing person seen three-quarter-front, full cap/hair and both complete shoes within frame. Normal natural 5.5–6 heads tall proportions. Topmost headwear near y4%, soles near y96%, face centered around x50%; do not crop hands, weapon, robe hem, hat or feet. Background must be genuinely fully alpha transparent with zero background pixels: no black/white/gray backdrop, no ground, no drop shadow, no glow/halo, no frame, text, signature, watermark or extra people. Historically informed creative depiction, NOT an authenticated likeness or facial reconstruction. Make the individual face distinctive, Korean/East Asian facial features, black hair unless elderly. Avoid later Joseon gat/dragon robe and Chinese imperial costume on ancient persons. Subject: Queen Seondeok of Silla, seventh-century Korean queen associated with Cheomseongdae and Buddhist patronage. Mature woman around45, composed intelligent strong oval face, broader forehead, kind firm eyes, natural age lines, no modern makeup, no tiny animeface. Black hair neatly arranged beneath restrained golden Silla treebranch/openwork crown inspired by excavated Silla crowns with small jade curved pendants, crown not excessive. Long softly layered dark teal and ivory ancient Korean royal robe over long pleated skirt, broad goldbelt, long sleeves. Holds a rolled astronomy chart with no readable writing. Crown and whole shoes all in frame. Ancient Silla silhouette, NOT Joseon highwaisted hanbok or Chinese imperial phoenixcostume. Dignified scholar-ruler.",
+      "toolMode": "built-in image_gen",
+      "originalInspected": true,
+      "clearPixels": 879493,
+      "solidPixels": 666196
+    },
+    {
+      "id": "jinheung",
+      "name": "진흥왕",
+      "era": 1,
+      "asset": "public/game/assets/characters/jinheung-likeness-v1.webp",
+      "format": "webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 220180,
+      "sha256": "d31fb9ead8520115e02f7d8e184a9cbfdf02e834be58638e2b1ec573d7a83795",
+      "referenceType": "historical-imagination",
+      "sources": [
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://encykorea.aks.ac.kr/Article/E0055013"
+        },
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://gyeongju.museum.go.kr/site/kor/html/sub04/0403.html?mode=V&no=5052"
+        }
+      ],
+      "prompt": "Use case: historical-scene. Asset: production-ready Korean educational history strategy game character sprite. Create a single individually designed Korean adult person as a finely painted semi-realistic historical strategy-game illustration, precise face and hands, natural woven cloth, subtly painterly edges, lifelike dignified expression; not chibi, not cartoon, not photo. PORTRAIT 2:3 canvas. Centered ONE whole standing person seen three-quarter-front, full cap/hair and both complete shoes within frame. Normal natural 5.5–6 heads tall proportions. Topmost headwear near y4%, soles near y96%, face centered around x50%; do not crop hands, weapon, robe hem, hat or feet. Background must be genuinely fully alpha transparent with zero background pixels: no black/white/gray backdrop, no ground, no drop shadow, no glow/halo, no frame, text, signature, watermark or extra people. Historically informed creative depiction, NOT an authenticated likeness or facial reconstruction. Make the individual face distinctive, Korean/East Asian facial features, black hair unless elderly. Avoid later Joseon gat/dragon robe and Chinese imperial costume on ancient persons. Subject: King Jinheung of Silla, sixth-century ruler associated with territorial surveys and hwarang organization. Athletic man about35, broad youthful face, strong straight brows, short neat moustache, very short chin beard, focused energetic gaze. Silla gold openwork treebranch crown of restrained scale, maroon cross-collar royal riding coat with gold edging and wide belt over iron lamellar torso armor, trousers and tall black boots. Holds one rolled survey map in left hand and rests right hand gently on sheathed straight ring-pommel sword at waist. Ancient Korean Silla materials, no later Joseon dragonrobe, no enormous fantasy pauldrons. Calm full standing stance, not battleaction. Different facialtype from Seong.",
+      "toolMode": "built-in image_gen",
+      "originalInspected": true,
+      "clearPixels": 998776,
+      "solidPixels": 550217
+    },
+    {
+      "id": "gwanggaeto",
+      "name": "광개토 대왕",
+      "era": 1,
+      "asset": "public/game/assets/characters/gwanggaeto-likeness-v1.webp",
+      "format": "webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 216658,
+      "sha256": "c42bc439e7a312b6333a9faf238f14285e620b31b3a2b2088e999050e583a25a",
+      "referenceType": "historical-imagination",
+      "sources": [
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://contents.history.go.kr/eh_kk/teach/notebook/data/07_d05.htm"
+        }
+      ],
+      "prompt": "Use case: historical-scene. Asset: production-ready Korean educational history strategy game character sprite. Create a single individually designed Korean adult person as a finely painted semi-realistic historical strategy-game illustration, precise face and hands, natural woven cloth, subtly painterly edges, lifelike dignified expression; not chibi, not cartoon, not photo. PORTRAIT 2:3 canvas. Centered ONE whole standing person seen three-quarter-front, full cap/hair and both complete shoes within frame. Normal natural 5.5–6 heads tall proportions. Topmost headwear near y4%, soles near y96%, face centered around x50%; do not crop hands, weapon, robe hem, hat or feet. Background must be genuinely fully alpha transparent with zero background pixels: no black/white/gray backdrop, no ground, no drop shadow, no glow/halo, no frame, text, signature, watermark or extra people. Historically informed creative depiction, NOT an authenticated likeness or facial reconstruction. Make the individual face distinctive, Korean/East Asian facial features, black hair unless elderly. Avoid later Joseon gat/dragon robe and Chinese imperial costume on ancient persons. Subject: King Gwanggaeto of Goguryeo, late fourth/early fifth century Korean warrior-ruler, visual basis from Goguryeo wallpaintings and iron lamellar archaeological tradition, creative likeness. Around36, powerful broad jaw, straight thick eyebrows, strong slightly wide nose, steady dark eyes, short dense beard and moustache; tall muscular torso. Steel-grey small rectangular lamellar armor with restrained bronze fittings, deep red tunic and long darkred cloak; trousers and robust boots. Rounded Goguryeo-style segmented iron helmet with small birdfeather crest and neckguard, no huge fantasy horns, no dragon-face pauldrons. Holds sheathed straight ringpommel sword vertically beside left thigh, other hand at belt. A resolute but calm commander, no action pose. Armor functional and historical, not exaggerated.",
+      "toolMode": "built-in image_gen",
+      "originalInspected": true,
+      "clearPixels": 859334,
+      "solidPixels": 692582
+    },
+    {
+      "id": "choichiwon",
+      "name": "최치원",
+      "era": 2,
+      "asset": "public/game/assets/characters/choichiwon-likeness-v1.webp",
+      "format": "webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 173736,
+      "sha256": "15ddfdced338662f99dd1dbc464f5f85d9bfd82d5cfd91e99a875ada21404382",
+      "referenceType": "historical-imagination",
+      "sources": [
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://contents.history.go.kr/mobile/eh/view.do?code=eh_age_10&levelId=eh_n0210_0010"
+        }
+      ],
+      "prompt": "Use case: historical-scene. Asset: production-ready Korean educational history strategy game character sprite. Create a single individually designed Korean adult person as a finely painted semi-realistic historical strategy-game illustration, precise face and hands, natural woven cloth, subtly painterly edges, lifelike dignified expression; not chibi, not cartoon, not photo. PORTRAIT 2:3 canvas. Centered ONE whole standing person seen three-quarter-front, full cap/hair and both complete shoes within frame. Normal natural 5.5–6 heads tall proportions. Topmost headwear near y4%, soles near y96%, face centered around x50%; do not crop hands, weapon, robe hem, hat or feet. Background must be genuinely fully alpha transparent with zero background pixels: no black/white/gray backdrop, no ground, no drop shadow, no glow/halo, no frame, text, signature, watermark or extra people. Historically informed creative depiction, NOT an authenticated likeness or facial reconstruction. Make the individual face distinctive, Korean/East Asian facial features, black hair unless elderly. Avoid later Joseon gat/dragon robe and Chinese imperial costume on ancient persons. Subject: Choe Chi-won, ninth-century Unified Silla scholar and reform-minded writer, career as a learned official. Man around48, long slim face, high forehead, slightly downturned thoughtful almond eyes, fine narrow moustache and tapering short black beard, slender body. Simple black rounded scholar-official headcap with short soft cloth projections appropriate to late Silla/Tang-influenced court culture, NOT large later Joseon gat. Flowing blue-grey roundcollar court robe over white collar, black belt with modest metal fittings and black cloth boots. Carries a bound threadstitched book close to chest and one slender writing brush near waist. No visible letters. Gentle reflective dignity, distinguish face from kings and soldiers.",
+      "toolMode": "built-in image_gen",
+      "originalInspected": true,
+      "clearPixels": 958766,
+      "solidPixels": 591828
+    },
+    {
+      "id": "jangbogo",
+      "name": "장보고",
+      "era": 2,
+      "asset": "public/game/assets/characters/jangbogo-likeness-v1.webp",
+      "format": "webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 187684,
+      "sha256": "b81460ae492e86ae2df5ad3bcd8ee814cd928c488ffe1fe34256edb5f9fba4de",
+      "referenceType": "historical-imagination",
+      "sources": [
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://contents.history.go.kr/mobile/eh/view.do?code=&levelId=eh_n0200_0010"
+        }
+      ],
+      "prompt": "Use case: historical-scene. Asset: production-ready Korean educational history strategy game character sprite. Create a single individually designed Korean adult person as a finely painted semi-realistic historical strategy-game illustration, precise face and hands, natural woven cloth, subtly painterly edges, lifelike dignified expression; not chibi, not cartoon, not photo. PORTRAIT 2:3 canvas. Centered ONE whole standing person seen three-quarter-front, full cap/hair and both complete shoes within frame. Normal natural 5.5–6 heads tall proportions. Topmost headwear near y4%, soles near y96%, face centered around x50%; do not crop hands, weapon, robe hem, hat or feet. Background must be genuinely fully alpha transparent with zero background pixels: no black/white/gray backdrop, no ground, no drop shadow, no glow/halo, no frame, text, signature, watermark or extra people. Historically informed creative depiction, NOT an authenticated likeness or facial reconstruction. Make the individual face distinctive, Korean/East Asian facial features, black hair unless elderly. Avoid later Joseon gat/dragon robe and Chinese imperial costume on ancient persons. Subject: Jang Bogo, ninth-century Unified Silla maritime commander and trader of Cheonghaejin. Strong sunweathered Korean man around44 with wide cheekbones, slightly broad nose, warm confident eyes, short stubbly beard and black moustache. Black hair tied topknot with plain navy cloth band, no crown. Practical navy crosscollar robe, dark leather light-lamellar vest, ocean-teal waist sash, calf-wrapped trousers, sturdy full leather boots. Holds rolled coastal navigation chart in one hand and rests other naturally on belt. Rope detail at waist and a modest trade pouch, no anchors printed on costume, no compass made centuries too late, no piracy costume. Calm trustworthy maritime leader, practical modest materials.",
+      "toolMode": "built-in image_gen",
+      "originalInspected": true,
+      "clearPixels": 1015650,
+      "solidPixels": 531777
+    },
+    {
+      "id": "daejoyeong",
+      "name": "대조영",
+      "era": 2,
+      "asset": "public/game/assets/characters/daejoyeong-likeness-v1.webp",
+      "format": "webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 197600,
+      "sha256": "a7a824563d6af5c1688df86e231ef07e5a5700a194e462b3955f385288e87079",
+      "referenceType": "historical-imagination",
+      "sources": [
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://contents.history.go.kr/mobile/eh/view.do?code=&levelId=eh_n0180_0010"
+        }
+      ],
+      "prompt": "Use case: historical-scene. Asset: production-ready Korean educational history strategy game character sprite. Create a single individually designed Korean adult person as a finely painted semi-realistic historical strategy-game illustration, precise face and hands, natural woven cloth, subtly painterly edges, lifelike dignified expression; not chibi, not cartoon, not photo. PORTRAIT 2:3 canvas. Centered ONE whole standing person seen three-quarter-front, full cap/hair and both complete shoes within frame. Normal natural 5.5–6 heads tall proportions. Topmost headwear near y4%, soles near y96%, face centered around x50%; do not crop hands, weapon, robe hem, hat or feet. Background must be genuinely fully alpha transparent with zero background pixels: no black/white/gray backdrop, no ground, no drop shadow, no glow/halo, no frame, text, signature, watermark or extra people. Historically informed creative depiction, NOT an authenticated likeness or facial reconstruction. Make the individual face distinctive, Korean/East Asian facial features, black hair unless elderly. Avoid later Joseon gat/dragon robe and Chinese imperial costume on ancient persons. Subject: Dae Joyeong, founder of Balhae in698 from Goguryeo refugee and Mohe groups. Man around50, rugged triangular face, highcheekbones, firm slightly deep-set eyes, weathered lines, graying thick short beard, broadshouldered. Northeast Asian early Balhae frontier commander interpreted from early medieval Goguryeo and northeastern material culture: muted olive inner tunic, darkiron lamellar torso and skirt, burgundy narrow sleeves, leather belt, trousers, brown highboots. Plain low peaked iron cap with modest fur edge for northern climate, no monstrous fantasy helmet. One hand at a sheathed straight sword worn low, other holds a rolled route document. Modest short darkbrown cloak. Human dignified founder, robust but not overbuilt. Not Joseon or Chinese emperor costume.",
+      "toolMode": "built-in image_gen",
+      "originalInspected": true,
+      "clearPixels": 919286,
+      "solidPixels": 629793
+    },
+    {
+      "id": "munmu",
+      "name": "문무왕",
+      "era": 2,
+      "asset": "public/game/assets/characters/munmu-likeness-v1.webp",
+      "format": "webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 200084,
+      "sha256": "9e81a722c842be627d48986ad27a2a38ed59f2585f27727ff8a49228e4c14d07",
+      "referenceType": "historical-imagination",
+      "sources": [
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://contents.history.go.kr/mobile/eh/view.do?code=ganada&levelId=eh_n0170_0010"
+        }
+      ],
+      "prompt": "Use case: historical-scene. Asset: production-ready Korean educational history strategy game character sprite. Create a single individually designed Korean adult person as a finely painted semi-realistic historical strategy-game illustration, precise face and hands, natural woven cloth, subtly painterly edges, lifelike dignified expression; not chibi, not cartoon, not photo. PORTRAIT 2:3 canvas. Centered ONE whole standing person seen three-quarter-front, full cap/hair and both complete shoes within frame. Normal natural 5.5–6 heads tall proportions. Topmost headwear near y4%, soles near y96%, face centered around x50%; do not crop hands, weapon, robe hem, hat or feet. Background must be genuinely fully alpha transparent with zero background pixels: no black/white/gray backdrop, no ground, no drop shadow, no glow/halo, no frame, text, signature, watermark or extra people. Historically informed creative depiction, NOT an authenticated likeness or facial reconstruction. Make the individual face distinctive, Korean/East Asian facial features, black hair unless elderly. Avoid later Joseon gat/dragon robe and Chinese imperial costume on ancient persons. Subject: King Munmu, seventh-century Silla ruler associated with unification and safeguarding the eastern sea. Around50, full rounded mature face, serene deep-set eyes, broad nose, black moustache with greying medium-length tapered beard. Dark blue-green roundcollar royal coat over ivory undercollar, fine restrained gold lotus-and-wave border, broad gilt belt, long trousers, black leather ceremonial boots. Period-appropriate modest black silk courtcap with a narrow gold leaf-shaped front ornament, NOT tall Silla tombcrown and NOT Joseon winged ikseongwan. Holds a rolled state document in both hands at waist. Strong but peace-seeking presence, slightly heavier body than youthful Jinheung; no dragon deity or ocean background.",
+      "toolMode": "built-in image_gen",
+      "originalInspected": true,
+      "clearPixels": 944562,
+      "solidPixels": 607057
+    },
+    {
+      "id": "seohee",
+      "name": "서희",
+      "era": 3,
+      "asset": "public/game/assets/characters/seohee-likeness-v1.webp",
+      "format": "webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 139444,
+      "sha256": "006eb45c7ff35ae063890948b21626d3ba30b1825197701cc0b6d02a87475106",
+      "referenceType": "historical-imagination",
+      "sources": [
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://contents.history.go.kr/mobile/kc/view.do?code=kc_age_20&levelId=kc_n202300"
+        }
+      ],
+      "prompt": "Use case: historical-scene. Asset: production-ready Korean educational history strategy game character sprite. Create a single individually designed Korean adult person as a finely painted semi-realistic historical strategy-game illustration, precise face and hands, natural woven cloth, subtly painterly edges, lifelike dignified expression; not chibi, not cartoon, not photo. PORTRAIT 2:3 canvas. Centered ONE whole standing person seen three-quarter-front, full cap/hair and both complete shoes within frame. Normal natural 5.5–6 heads tall proportions. Topmost headwear near y4%, soles near y96%, face centered around x50%; do not crop hands, weapon, robe hem, hat or feet. Background must be genuinely fully alpha transparent with zero background pixels: no black/white/gray backdrop, no ground, no drop shadow, no glow/halo, no frame, text, signature, watermark or extra people. Historically informed creative depiction, NOT an authenticated likeness or facial reconstruction. Make the individual face distinctive, Korean/East Asian facial features, black hair unless elderly. Avoid later Joseon gat/dragon robe and Chinese imperial costume on ancient persons. Subject: Seo Hui, tenth-century Goryeo diplomat who negotiated during the Khitan invasion. Mature man about52, slim long thoughtful face, fine horizontal eyes, prominent straight nose, high forehead, thin salt-and-pepper moustache and long tidy tapering beard, restrained intelligent confidence. Deep muted purple roundcollar Goryeo official robe, white innercollar, broad black belt with simple rectangular gilt fittings. Black early-medieval Korean bokdu official cap with short restrained horizontal side projections, not laterJoseon gat. Holds a rolled diplomatic document and narrow wooden court tablet together at waist, both complete hands visible. Natural fine silk drape and black cloth boots. Calm upright diplomatic stance. Individual scholarly face.",
+      "toolMode": "built-in image_gen",
+      "originalInspected": true,
+      "clearPixels": 1022401,
+      "solidPixels": 530280
+    },
+    {
+      "id": "gwangjong",
+      "name": "광종",
+      "era": 3,
+      "asset": "public/game/assets/characters/gwangjong-likeness-v1.webp",
+      "format": "webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 165902,
+      "sha256": "0d6565f54622da71e13ca0cde8f898af98fe2fc63d9af825f7e69f7879926028",
+      "referenceType": "historical-imagination",
+      "sources": [
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://contents.history.go.kr/mobile/eh/view.do?code=ganada&levelId=eh_n0230_0010"
+        }
+      ],
+      "prompt": "Use case: historical-scene. Asset: production-ready Korean educational history strategy game character sprite. Create a single individually designed Korean adult person as a finely painted semi-realistic historical strategy-game illustration, precise face and hands, natural woven cloth, subtly painterly edges, lifelike dignified expression; not chibi, not cartoon, not photo. PORTRAIT 2:3 canvas. Centered ONE whole standing person seen three-quarter-front, full cap/hair and both complete shoes within frame. Normal natural 5.5–6 heads tall proportions. Topmost headwear near y4%, soles near y96%, face centered around x50%; do not crop hands, weapon, robe hem, hat or feet. Background must be genuinely fully alpha transparent with zero background pixels: no black/white/gray backdrop, no ground, no drop shadow, no glow/halo, no frame, text, signature, watermark or extra people. Historically informed creative depiction, NOT an authenticated likeness or facial reconstruction. Make the individual face distinctive, Korean/East Asian facial features, black hair unless elderly. Avoid later Joseon gat/dragon robe and Chinese imperial costume on ancient persons. Subject: King Gwangjong, tenth-century Goryeo ruler associated with emancipation review and civil-service examinations. Korean man around40 with compact round-square face, intense slightly upturned brows, close-set determined eyes, clipped dark moustache and short squared chinbeard, medium solid build. Early Goryeo sovereign's darkwine roundcollar silk robe with restrained circular woven pattern WITHOUT laterJoseon golden dragon badge, wide black belt with gilt plaques, ivory undersleeves, long hem, full black boots. Low black crowncap with modest gold vertical lines, not Chinese hangingbead emperor crown and not Joseon ikseongwan. Holds a closed threadstitched examination book in one hand, the other gently supports it at lower chest. Determined administrator, dignified still pose.",
+      "toolMode": "built-in image_gen",
+      "originalInspected": true,
+      "clearPixels": 997071,
+      "solidPixels": 559821
+    },
+    {
+      "id": "ganggamchan",
+      "name": "강감찬",
+      "era": 3,
+      "asset": "public/game/assets/characters/ganggamchan-likeness-v1.webp",
+      "format": "webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 182766,
+      "sha256": "a1ba70a9f64e4a5a5df8a1f5e5e24114b43533c2d06d91b87bed65a800b257ad",
+      "referenceType": "later-portrait",
+      "sources": [
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://encykorea.aks.ac.kr/Article/E0000954"
+        },
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://dh.aks.ac.kr/Encyves/wiki/index.php/%EA%B0%95%EA%B0%90%EC%B0%AC_%ED%91%9C%EC%A4%80%EC%98%81%EC%A0%95"
+        }
+      ],
+      "prompt": "Use case: historical-scene. Asset: production-ready Korean educational history strategy game character sprite. Create a single individually designed Korean adult person as a finely painted semi-realistic historical strategy-game illustration, precise face and hands, natural woven cloth, subtly painterly edges, lifelike dignified expression; not chibi, not cartoon, not photo. PORTRAIT 2:3 canvas. Centered ONE whole standing person seen three-quarter-front, full cap/hair and both complete shoes within frame. Normal natural 5.5–6 heads tall proportions. Topmost headwear near y4%, soles near y96%, face centered around x50%; do not crop hands, weapon, robe hem, hat or feet. Background must be genuinely fully alpha transparent with zero background pixels: no black/white/gray backdrop, no ground, no drop shadow, no glow/halo, no frame, text, signature, watermark or extra people. Historically informed creative depiction, NOT an authenticated likeness or facial reconstruction. Make the individual face distinctive, Korean/East Asian facial features, black hair unless elderly. Avoid later Joseon gat/dragon robe and Chinese imperial costume on ancient persons. Subject: Gang Gam-chan, elderly Goryeo scholar-official and commander associated with Gwiju victory1019. A dignified SMALL-STATURED slender Korean man around70, visibly elderly wrinkled round face, sparse grey brows, alert kind narrow eyes, a long grey moustache and tapered grey beard. Not a hulking young warrior. Later commemorative-portrait motif of helmet, armor and sheathed sword, acknowledging portrait is modern, not contemporaneous. Restrained darkiron Goryeo-inspired lamellar armor over mutedbrickred long coat, plain grey segmented caphelmet with very small red tassel, simple leatherbelt and blackboots. Holds one slim wooden commandtablet at waist and rests left hand on a sheathed straight sword. Slightly stooped but firm calm pose, intelligent gentle presence and lived-in face; do not caricature. No tigerhide mat, no fantasy pauldrons, no laterJoseon dragonrobe.",
+      "toolMode": "built-in image_gen",
+      "originalInspected": true,
+      "clearPixels": 1019730,
+      "solidPixels": 531164
+    },
+    {
+      "id": "wanggeon",
+      "name": "왕건",
+      "era": 3,
+      "asset": "public/game/assets/characters/wanggeon-likeness-v1.webp",
+      "format": "webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 211478,
+      "sha256": "4d1725d770bda1117751d39b6e3528a28dcf6cbb766dd95c8408ac5f3ecd118c",
+      "referenceType": "historical-imagination",
+      "sources": [
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://contents.history.go.kr/mobile/eh/view.do?code=&levelId=eh_n0220_0010"
+        },
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://www.museum.go.kr/MUSEUM/contents/M0201040100.do?showHallId=759&showroomCode=DM0036"
+        }
+      ],
+      "prompt": "Use case: historical-scene. Asset: production-ready Korean educational history strategy game character sprite. Create a single individually designed Korean adult person as a finely painted semi-realistic historical strategy-game illustration, precise face and hands, natural woven cloth, subtly painterly edges, lifelike dignified expression; not chibi, not cartoon, not photo. PORTRAIT 2:3 canvas. Centered ONE whole standing person seen three-quarter-front, full cap/hair and both complete shoes within frame. Normal natural 5.5–6 heads tall proportions. Topmost headwear near y4%, soles near y96%, face centered around x50%; do not crop hands, weapon, robe hem, hat or feet. Background must be genuinely fully alpha transparent with zero background pixels: no black/white/gray backdrop, no ground, no drop shadow, no glow/halo, no frame, text, signature, watermark or extra people. Historically informed creative depiction, NOT an authenticated likeness or facial reconstruction. Make the individual face distinctive, Korean/East Asian facial features, black hair unless elderly. Avoid later Joseon gat/dragon robe and Chinese imperial costume on ancient persons. Subject: Wang Geon, tenth-century founder Taejo of Goryeo, unifier with maritime background. Mature Korean man around55, broad rounded face with full cheeks, calm slightly smiling eyes, thick gently curved brows, moderate wide nose, neat black-grey moustache and short curved beard, sturdy medium build. EarlyGoryeo sovereign's dark emerald roundcollar robe of fine patterned silk over whitecollar, broad darkbelt with gold rectangular fittings; subtle lotusborder, no giantdragonbadges. Black tall rounded royal courtcap with restrained gilt edging, historically inspired earlymedieval Korean silhouette, NOT laterJoseon ikseongwan and no hanging Chinese emperor pearls. Holds one rolled state document loosely with both hands at waist. Soft confidence and conciliatory founder demeanor, fully visible black clothboots and long robe. No throne/background. Individual face distinct from severeGwangjong and elderlythinGang.",
+      "toolMode": "built-in image_gen",
+      "originalInspected": true,
+      "clearPixels": 947580,
+      "solidPixels": 600128
+    },
+    {
+      "id": "ilyeon",
+      "name": "일연",
+      "era": 4,
+      "asset": "public/game/assets/characters/ilyeon-likeness-v1.webp",
+      "format": "webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 145796,
+      "sha256": "0326e8895473bd8844ff450612f90480a2c4ed70adad4b842943e85e7676ca25",
+      "referenceType": "historical-imagination",
+      "sources": [
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://contents.history.go.kr/mobile/tg/view.do?levelId=tg_002_0090&pageUnit=10&subjectCode=all"
+        }
+      ],
+      "prompt": "Use case: historical-scene. Asset type: transparent full-body character art for an existing Korean educational strategy village game, also cropped into face-centered portrait cards. Style: finely painted semi-realistic historical strategy-game illustration, individual realistic facial anatomy, dignified and approachable, restrained warm natural colors, crisp silhouette, believable fabric folds, soft daylight. Natural adult anatomy about 5.5 to 6 heads tall. Portrait 2:3 canvas, exactly one centered person, headgear top at upper 3–6 percent, full soles near bottom 96 percent, nothing cropped, generous transparent margin. Calm three-quarter frontal standing pose, looking toward viewer slightly to the left. Face centered horizontally and sharply rendered for a cropped portrait. Genuine transparent background, no scenery, no floor, no glow, no text, no captions, no letters on props, no frame, no watermark, no gold aura or badge. Not chibi, not baby-face, not oversized cartoon eyes, not a generic young handsome avatar. This is a new original historical game interpretation, not a claim to reconstruct a proven true face. Subject: Ilyeon, the elderly 13th-century Goryeo Korean Buddhist monk who compiled Samguk Yusa. A recognizably aged man in his late seventies with shaven bald head, slender deeply lined face, long earlobes, gentle hooded eyes, a warm serene but alert expression, no beard. Modest grey broad-sleeved monastic robes with restrained rust-red patchwork ceremonial kasa across one shoulder, tied cloth shoes. Slightly stooped but upright and composed. He holds a small sewn manuscript book with a plain unlettered cover in both hands at waist height; modest prayer beads at one wrist. Avoid any royal hat, Joseon gat, fantasy staff, halo or supernatural elements.",
+      "toolMode": "built-in image_gen",
+      "originalInspected": true,
+      "clearPixels": 1020380,
+      "solidPixels": 535906
+    },
+    {
+      "id": "munikjeom",
+      "name": "문익점",
+      "era": 4,
+      "asset": "public/game/assets/characters/munikjeom-likeness-v1.webp",
+      "format": "webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 143730,
+      "sha256": "0584e84352fbfc94a0dbdbc2ccc8b02190815ed41fded2e66d13a3df46489dc2",
+      "referenceType": "historical-imagination",
+      "sources": [
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://contents.history.go.kr/front/hm/view.do?levelId=hm_056_0030"
+        }
+      ],
+      "prompt": "Use case: historical-scene. Asset type: transparent full-body character art for an existing Korean educational strategy village game, also cropped into face-centered portrait cards. Style: finely painted semi-realistic historical strategy-game illustration, individual realistic facial anatomy, dignified and approachable, restrained warm natural colors, crisp silhouette, believable fabric folds, soft daylight. Natural adult anatomy about 5.5 to 6 heads tall. Portrait 2:3 canvas, exactly one centered person, headgear top at upper 3–6 percent, full soles near bottom 96 percent, nothing cropped, generous transparent margin. Calm three-quarter frontal standing pose, looking toward viewer slightly to the left. Face centered horizontally and sharply rendered for a cropped portrait. Genuine transparent background, no scenery, no floor, no glow, no text, no captions, no letters on props, no frame, no watermark, no gold aura or badge. Not chibi, not baby-face, not oversized cartoon eyes, not a generic young handsome avatar. This is a new original historical game interpretation, not a claim to reconstruct a proven true face. Subject: Mun Ik-jeom, a late 14th-century Goryeo Korean scholar-official associated with introducing and cultivating cotton. A mature man about fifty-five, broad forehead, broad warm cheekbones, small thoughtful eyes, medium-length salt-and-pepper moustache and pointed beard, approachable scholarly expression. Wear restrained moss-grey Goryeo scholar's broad-sleeved round-collar robe, simple dark cloth belt, period black soft bokdu cloth cap, dark shoes; no modern Joseon wide-brim gat, no dragon emblems. Holding a small branch with two unmistakable white cotton bolls and brown stems at waist height, with a plain closed manuscript tucked under the other arm. Face must differ from a king, elderly monk or modern model; weathered outdoor scholar.",
+      "toolMode": "built-in image_gen",
+      "originalInspected": true,
+      "clearPixels": 976435,
+      "solidPixels": 576012
+    },
+    {
+      "id": "choimuseon",
+      "name": "최무선",
+      "era": 4,
+      "asset": "public/game/assets/characters/choimuseon-likeness-v1.webp",
+      "format": "webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 164392,
+      "sha256": "fa49a5b6eb705bfb9b75a8b09922563f493e68f6704ebb968a314303b19774f6",
+      "referenceType": "historical-imagination",
+      "sources": [
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://contents.history.go.kr/mobile/eh/view.do?code=&levelId=eh_n0360_0010"
+        }
+      ],
+      "prompt": "Use case: historical-scene. Asset type: transparent full-body character art for an existing Korean educational strategy village game, also cropped into face-centered portrait cards. Style: finely painted semi-realistic historical strategy-game illustration, individual realistic facial anatomy, dignified and approachable, restrained warm natural colors, crisp silhouette, believable fabric folds, soft daylight. Natural adult anatomy about 5.5 to 6 heads tall. Portrait 2:3 canvas, exactly one centered person, headgear top at upper 3–6 percent, full soles near bottom 96 percent, nothing cropped, generous transparent margin. Calm three-quarter frontal standing pose, looking toward viewer slightly to the left. Face centered horizontally and sharply rendered for a cropped portrait. Genuine transparent background, no scenery, no floor, no glow, no text, no captions, no letters on props, no frame, no watermark, no gold aura or badge. Not chibi, not baby-face, not oversized cartoon eyes, not a generic young handsome avatar. This is a new original historical game interpretation, not a claim to reconstruct a proven true face. Subject: Choe Mu-seon, the late Goryeo Korean gunpowder and artillery innovator, circa late 14th century. A sturdy middle-aged technician about fifty with a square weathered face, thick straight eyebrows, alert narrow eyes, short dark moustache and short grizzled chin beard, realistic strong working hands. Dark indigo practical crossed-collar Korean robe with sleeves neatly tied back, brown cloth belt, faded brown protective work apron, small simple dark cloth headwrap around a traditional tied topknot, dark cloth boots. Hold a compact bronze artillery tube sample calmly downward in one hand, the other rests on a leather tool pouch with simple measuring rule; no sparks, powder cloud or active weapon. Avoid modern machines, test tubes, goggles, fantasy armour, imperial hats or royal emblems.",
+      "toolMode": "built-in image_gen",
+      "originalInspected": true,
+      "clearPixels": 1036834,
+      "solidPixels": 511568
+    },
+    {
+      "id": "gongmin",
+      "name": "공민왕",
+      "era": 4,
+      "asset": "public/game/assets/characters/gongmin-likeness-v1.webp",
+      "format": "webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 177800,
+      "sha256": "e2c37e9fef9b891fcec1ab0723489f480b820fd5f024c0d53fda4a2e5c131ce6",
+      "referenceType": "historical-imagination",
+      "sources": [
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://contents.history.go.kr/mobile/kc/view.do?code=kc_age_20&levelId=kc_n204730"
+        }
+      ],
+      "prompt": "Use case: historical-scene. Asset type: transparent full-body character art for an existing Korean educational strategy village game, also cropped into face-centered portrait cards. Style: finely painted semi-realistic historical strategy-game illustration, individual realistic facial anatomy, dignified and approachable, restrained warm natural colors, crisp silhouette, believable fabric folds, soft daylight. Natural adult anatomy about 5.5 to 6 heads tall. Portrait 2:3 canvas, exactly one centered person, headgear top at upper 3–6 percent, full soles near bottom 96 percent, nothing cropped, generous transparent margin. Calm three-quarter frontal standing pose, looking toward viewer slightly to the left. Face centered horizontally and sharply rendered for a cropped portrait. Genuine transparent background, no scenery, no floor, no glow, no text, no captions, no letters on props, no frame, no watermark, no gold aura or badge. Not chibi, not baby-face, not oversized cartoon eyes, not a generic young handsome avatar. This is a new original historical game interpretation, not a claim to reconstruct a proven true face. Subject: King Gongmin of late 14th-century Goryeo Korea, an artistic reforming king, distinctly different from Sejong. A lean man in his early forties, elongated oval face, finely arched eyebrows, thoughtful slightly melancholy almond eyes, high cheekbones, neat thin moustache and modest short narrow beard. Wear a restrained deep wine-red Goryeo royal round-collar silk robe with subtle woven cloud motifs and a narrow jade-plaque belt, a historically inspired black bokdu crown with low rounded crown and long restrained horizontal side flaps; black shoes. The royal robe has no modern fantasy cape and no giant Joseon dragon chest roundel. Hold a rolled unlettered painting scroll in one hand and a fine bamboo ink brush in the other, both near waist, face fully visible. Preserve Goryeo dignity and an artist's calm observation.",
+      "toolMode": "built-in image_gen",
+      "originalInspected": true,
+      "clearPixels": 989007,
+      "solidPixels": 561937
+    },
+    {
+      "id": "saimdang",
+      "name": "신사임당",
+      "era": 5,
+      "asset": "public/game/assets/characters/saimdang-likeness-v1.webp",
+      "format": "webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 122944,
+      "sha256": "9d6714a646f7170160e5e950b335d245a36ddf2cd15e641f65b9aff9dbc2621a",
+      "referenceType": "later-portrait",
+      "sources": [
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://contents.history.go.kr/mobile/kc/view.do?code=kc_age_30&levelId=kc_n306500"
+        },
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://encykorea.aks.ac.kr/Article/E0033037"
+        }
+      ],
+      "prompt": "Use case: historical-scene. Asset type: transparent full-body character art for an existing Korean educational strategy village game, also cropped into face-centered portrait cards. Style: finely painted semi-realistic historical strategy-game illustration, individual realistic facial anatomy, dignified and approachable, restrained warm natural colors, crisp silhouette, believable fabric folds, soft daylight. Natural adult anatomy about 5.5 to 6 heads tall. Portrait 2:3 canvas, exactly one centered person, headgear top at upper 3–6 percent, full soles near bottom 96 percent, nothing cropped, generous transparent margin. Calm three-quarter frontal standing pose, looking toward viewer slightly to the left. Face centered horizontally and sharply rendered for a cropped portrait. Genuine transparent background, no scenery, no floor, no glow, no text, no captions, no letters on props, no frame, no watermark, no gold aura or badge. Not chibi, not baby-face, not oversized cartoon eyes, not a generic young handsome avatar. This is a new original historical game interpretation, not a claim to reconstruct a proven true face. Subject: Shin Saimdang, the 16th-century Korean woman painter and writer, in her forties. Input image is ONLY a later commemorative portrait reference for recognizable calm oval facial proportions and traditional hairstyle; it is not a lifetime portrait. Create a new original standing game illustration, not a copy of the seated picture. A mature Korean woman with rounded oval face, straight calm brows, fine attentive slightly hooded eyes, natural modest lips, no glamor makeup, dignified artist's observant expression. Follow the reference's tied traditional black hair with compact crown coil and no imperial crown. Early Joseon hanbok appropriate to a 16th-century woman, softly generous ivory jeogori and full muted olive-grey chima, restrained dark burgundy ribbon, small blue sleeve cuffs, dark cloth shoes visible. Hold a bamboo painting brush and small plain rolled paper at waist, subtle hint of a grape-leaf ink study on the paper with no writing. Avoid a court queen's crown, giant ornamental hair, late modern tiny jeogori, baby-face or red lips. Face and the whole body must be clear.",
+      "toolMode": "built-in image_gen",
+      "originalInspected": true,
+      "clearPixels": 928939,
+      "solidPixels": 622232
+    },
+    {
+      "id": "jangyeongsil",
+      "name": "장영실",
+      "era": 5,
+      "asset": "public/game/assets/characters/jangyeongsil-likeness-v1.webp",
+      "format": "webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 144248,
+      "sha256": "f323df8695e3cffc0684fade1ab435c2e698dad821f75f5274d513d8549dd73c",
+      "referenceType": "historical-imagination",
+      "sources": [
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://contents.history.go.kr/mobile/eh/view.do?code=&levelId=eh_n0400_0010"
+        }
+      ],
+      "prompt": "Use case: historical-scene. Asset type: transparent full-body character art for an existing Korean educational strategy village game, also cropped into face-centered portrait cards. Style: finely painted semi-realistic historical strategy-game illustration, individual realistic facial anatomy, dignified and approachable, restrained warm natural colors, crisp silhouette, believable fabric folds, soft daylight. Natural adult anatomy about 5.5 to 6 heads tall. Portrait 2:3 canvas, exactly one centered person, headgear top at upper 3–6 percent, full soles near bottom 96 percent, nothing cropped, generous transparent margin. Calm three-quarter frontal standing pose, looking toward viewer slightly to the left. Face centered horizontally and sharply rendered for a cropped portrait. Genuine transparent background, no scenery, no floor, no glow, no text, no captions, no letters on props, no frame, no watermark, no gold aura or badge. Not chibi, not baby-face, not oversized cartoon eyes, not a generic young handsome avatar. This is a new original historical game interpretation, not a claim to reconstruct a proven true face. Subject: Jang Yeong-sil, 15th-century early Joseon Korean scientific instrument maker. A capable man in his mid-forties with a broad slightly round face, strong cheeks, bright curious smaller eyes, thick brows, clean-shaven face or only a very short faint moustache, no long scholar beard; sun-touched working complexion. Simple practical dark teal crossed-collar cotton robe, cream undercollar, sleeves bound with cloth for precise work, narrow leather tool belt, modest black cloth headband around a neat topknot. He holds one small bronze armillary astronomical sphere, about the size of a melon, carefully in both hands at waist height, with obvious interlocking rings but not huge or covering his face. Simple dark boots. No fantasy goggles, modern gears, telescope, royal crown, ornate badge or late Joseon wide-brim hat. Distinct approachable skilled craftsperson, not a king, actor portrait or handsome generic warrior.",
+      "toolMode": "built-in image_gen",
+      "originalInspected": true,
+      "clearPixels": 1064094,
+      "solidPixels": 488282
+    },
+    {
+      "id": "yisunshin",
+      "name": "이순신",
+      "era": 5,
+      "asset": "public/game/assets/characters/yisunshin-likeness-v1.webp",
+      "format": "webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 205532,
+      "sha256": "0303d2484a1d3bd8bac60fed888d96d679cd449dcd321b97ba646d330d26c13a",
+      "referenceType": "later-portrait",
+      "sources": [
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://contents.history.go.kr/front/kc/printViewPopup.do?levelId=kc_n309000"
+        },
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://www.archives.go.kr/next/common/archivedata/render.do?filePath=2F757046696c652F70616C67616E2F32303136303731335F303031362E706466"
+        }
+      ],
+      "prompt": "Use case: historical-scene. Asset type: transparent full-body character art for an existing Korean educational strategy village game, also cropped into face-centered portrait cards. Style: finely painted semi-realistic historical strategy-game illustration, individual realistic facial anatomy, dignified and approachable, restrained warm natural colors, crisp silhouette, believable fabric folds, soft daylight. Natural adult anatomy about 5.5 to 6 heads tall. Portrait 2:3 canvas, exactly one centered person, headgear top at upper 3–6 percent, full soles near bottom 96 percent, nothing cropped, generous transparent margin. Calm three-quarter frontal standing pose, looking toward viewer slightly to the left. Face centered horizontally and sharply rendered for a cropped portrait. Genuine transparent background, no scenery, no floor, no glow, no text, no captions, no letters on props, no frame, no watermark, no gold aura or badge. Not chibi, not baby-face, not oversized cartoon eyes, not a generic young handsome avatar. This is a new original historical game interpretation, not a claim to reconstruct a proven true face. Subject: Admiral Yi Sun-sin, Korean naval commander in the 1590s, age around fifty. Input image is ONLY a later commemorative portrait to suggest the familiar long slightly broad grave face, serious watchful eyes, straight nose, salt-and-pepper moustache and long divided greying beard. It is NOT a lifetime image or exact costume evidence. Create a new original standing game character, not a reproduction of the seated portrait. Recognizably mature Korean admiral with stern calm thoughtful expression. Wear restrained late-16th-century Joseon-inspired command armour: dark iron riveted scale or lamellar protection over a muted russet-red robe, small brass fittings, practical sturdy dark boots, a dark Korean-style rounded metal helmet with modest red plume and neck protection, entire face visible. Keep armour believable and not huge fantasy shoulder spikes. One hand rests calmly on the hilt of a sheathed sword at his side, other hand holds a small folded naval chart without lettering. Sword remains sheathed, no violence. No dragon cape, no crown, no action pose, no modern uniform.",
+      "toolMode": "built-in image_gen",
+      "originalInspected": true,
+      "clearPixels": 1017201,
+      "solidPixels": 525956
+    },
+    {
+      "id": "kimhongdo",
+      "name": "김홍도",
+      "era": 6,
+      "asset": "public/game/assets/characters/kimhongdo-likeness-v1.webp",
+      "format": "webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 122386,
+      "sha256": "3d5b6eb46fb77a9f8c8bf5e33c95faf941fd8a4acd8ed99a9bebb2b185c0841d",
+      "referenceType": "historical-imagination",
+      "sources": [
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://contents.history.go.kr/mobile/eh/view.do?levelId=eh_r0311_0010"
+        }
+      ],
+      "prompt": "Use case: historical-scene. Asset type: transparent full-body character art for an existing Korean educational strategy village game, also cropped into face-centered portrait cards. Style: finely painted semi-realistic historical strategy-game illustration, individual realistic facial anatomy, dignified and approachable, restrained warm natural colors, crisp silhouette, believable fabric folds, soft daylight. Natural adult anatomy about 5.5 to 6 heads tall. Portrait 2:3 canvas, exactly one centered person, headgear top at upper 3–6 percent, full soles near bottom 96 percent, nothing cropped, generous transparent margin. Calm three-quarter frontal standing pose, looking toward viewer slightly to the left. Face centered horizontally and sharply rendered for a cropped portrait. Genuine transparent background, no scenery, no floor, no glow, no text, no captions, no letters on props, no frame, no watermark, no gold aura or badge. Not chibi, not baby-face, not oversized cartoon eyes, not a generic young handsome avatar. This is a new original historical game interpretation, not a claim to reconstruct a proven true face. Subject: Kim Hong-do, the late 18th-century Joseon Korean painter of everyday life, a man in his late forties. Slender relaxed build, long slightly angular face, lively observant eyes, prominent expressive eyebrows, lean cheeks, a narrow dark moustache and small neatly trimmed goatee, subtle amused smile, not an elderly court official. Wear a modest late Joseon pale warm-grey broad-sleeved robe with indigo waist sash, a small black cloth painter-scholar cap rather than a wide brim hiding the face, ivory trousers and plain black shoes. Hold a bamboo brush and a small unfolded blank cream painting sheet on a slim board near waist, paper shows a tiny loose ink sketch of a tree with no words. A rolled painting tube tucked at belt. Historically inspired original game interpretation, no exact self-portrait claim. Avoid royal emblems, ornate jewellery, modern easel, western beret, spectacles or child's proportions.",
+      "toolMode": "built-in image_gen",
+      "originalInspected": true,
+      "clearPixels": 1030411,
+      "solidPixels": 521182
+    },
+    {
+      "id": "jeongyakyong",
+      "name": "정약용",
+      "era": 6,
+      "asset": "public/game/assets/characters/jeongyakyong-likeness-v1.webp",
+      "format": "webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 114248,
+      "sha256": "c342e7f2f2d38a4a4d82c5bf2dcb8e0a05bd5a3ccc6bc829144763aa6eaeeadf",
+      "referenceType": "later-portrait",
+      "sources": [
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://encykorea.aks.ac.kr/Article/E0050549"
+        },
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://contents.history.go.kr/mobile/eh/view.do?code=ganada&levelId=eh_n0610_0010"
+        }
+      ],
+      "prompt": "Use case: historical-scene. Asset type: transparent full-body character art for an existing Korean educational strategy village game, also cropped into face-centered portrait cards. Style: finely painted semi-realistic historical strategy-game illustration, individual realistic facial anatomy, dignified and approachable, restrained warm natural colors, crisp silhouette, believable fabric folds, soft daylight. Natural adult anatomy about 5.5 to 6 heads tall. Portrait 2:3 canvas, exactly one centered person, headgear top at upper 3–6 percent, full soles near bottom 96 percent, nothing cropped, generous transparent margin. Calm three-quarter frontal standing pose, looking toward viewer slightly to the left. Face centered horizontally and sharply rendered for a cropped portrait. Genuine transparent background, no scenery, no floor, no glow, no text, no captions, no letters on props, no frame, no watermark, no gold aura or badge. Not chibi, not baby-face, not oversized cartoon eyes, not a generic young handsome avatar. This is a new original historical game interpretation, not a claim to reconstruct a proven true face. Subject: Jeong Yak-yong, Dasan, the late Joseon Korean practical-learning scholar, mature age around fifty. Input image is ONLY a later standard portrait for the familiar compact oval face, high forehead, softly hooded thoughtful eyes, fine short moustache and moderately long tapered dark beard with some grey. It is not a lifetime image. Create an original new full-body standing game illustration, not a copy of the head-and-shoulders painting. He wears a restrained pale jade-grey scholarly crossed-collar robe with white inner collar, simple cloth waist tie, traditional black translucent squared scholar's cap as inspired by the reference, black cloth shoes. Hold a small plain thread-bound book and a rolled engineering drawing with a tiny simple pulley diagram but no letters; these sit near waist and do not cover the face. Slender build, patient analytical expression and real adult facial anatomy. Avoid royal robes, dragon emblems, huge fantasy tools, western glasses, modern hard hat or youthful idol face.",
+      "toolMode": "built-in image_gen",
+      "originalInspected": true,
+      "clearPixels": 946935,
+      "solidPixels": 606539
+    },
+    {
+      "id": "heojun",
+      "name": "허준",
+      "era": 6,
+      "asset": "public/game/assets/characters/heojun-likeness-v1.webp",
+      "format": "webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 157302,
+      "sha256": "144d0d841334c353acbd7ad3847745124b0bda71808cfa16f863590d0fddb9d8",
+      "referenceType": "later-portrait",
+      "sources": [
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://contents.history.go.kr/mobile/kc/view.do?code=kc_age_30&levelId=kc_n313200"
+        }
+      ],
+      "prompt": "Use case: historical-scene. Asset type: transparent full-body character art for an existing Korean educational strategy village game, also cropped into face-centered portrait cards. Style: finely painted semi-realistic historical strategy-game illustration, individual realistic facial anatomy, dignified and approachable, restrained warm natural colors, crisp silhouette, believable fabric folds, soft daylight. Natural adult anatomy about 5.5 to 6 heads tall. Portrait 2:3 canvas, exactly one centered person, headgear top at upper 3–6 percent, full soles near bottom 96 percent, nothing cropped, generous transparent margin. Calm three-quarter frontal standing pose, looking toward viewer slightly to the left. Face centered horizontally and sharply rendered for a cropped portrait. Genuine transparent background, no scenery, no floor, no glow, no text, no captions, no letters on props, no frame, no watermark, no gold aura or badge. Not chibi, not baby-face, not oversized cartoon eyes, not a generic young handsome avatar. This is a new original historical game interpretation, not a claim to reconstruct a proven true face. Subject: Heo Jun, the Korean Joseon physician and compiler of Donguibogam, a mature elderly man about sixty-five. Input image is ONLY a later commemorative portrait suggesting a long narrow lined face, high cheekbones, serious kind eyes, slender nose, grey moustache and long grizzled tapered beard. It is not a lifetime portrait and its costume is not to be copied literally. Create a new original full-body standing historical game illustration. Wear restrained 16th-to-early-17th century Joseon physician-scholar clothing: muted warm brown broad-sleeved robe with cream crossed inner collar, a simple black official cloth cap, dark cloth belt and black shoes. No royal gold crown, no dragon roundel. He holds a plain dark teal thread-bound medical book in one hand and a small bundle of dried medicinal herb stems wrapped in cloth in the other, near waist. Small practical leather medicine satchel at hip. Slender slightly stooped build but attentive upright posture. Compassionate experienced doctor, not wizard; no stethoscope, syringe, magical glow, hospital coat, glasses, or text.",
+      "toolMode": "built-in image_gen",
+      "originalInspected": true,
+      "clearPixels": 1008877,
+      "solidPixels": 544078
+    },
+    {
+      "id": "jeongjo",
+      "name": "정조",
+      "era": 6,
+      "asset": "public/game/assets/characters/jeongjo-likeness-v1.webp",
+      "format": "webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 176942,
+      "sha256": "2e1164c88405783c312c815f20bff3ab72e533440826d8fd8c9f2b99e0f1e06e",
+      "referenceType": "historical-imagination",
+      "sources": [
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://contents.history.go.kr/mobile/eh/view.do?levelId=eh_n0600_0010"
+        }
+      ],
+      "prompt": "Use case: historical-scene. Asset type: transparent full-body character art for an existing Korean educational strategy village game, also cropped into face-centered portrait cards. Style: finely painted semi-realistic historical strategy-game illustration, individual realistic facial anatomy, dignified and approachable, restrained warm natural colors, crisp silhouette, believable fabric folds, soft daylight. Natural adult anatomy about 5.5 to 6 heads tall. Portrait 2:3 canvas, exactly one centered person, headgear top at upper 3–6 percent, full soles near bottom 96 percent, nothing cropped, generous transparent margin. Calm three-quarter frontal standing pose, looking toward viewer slightly to the left. Face centered horizontally and sharply rendered for a cropped portrait. Genuine transparent background, no scenery, no floor, no glow, no text, no captions, no letters on props, no frame, no watermark, no gold aura or badge. Not chibi, not baby-face, not oversized cartoon eyes, not a generic young handsome avatar. This is a new original historical game interpretation, not a claim to reconstruct a proven true face. Subject: King Jeongjo, the 18th-century Joseon Korean reforming king associated with Kyujanggak and Hwaseong, a man in his early forties. Create a distinct original face unlike the existing Sejong: stronger square-rounded jaw, high straight eyebrows, wide alert focused eyes, firm straight nose, lean cheeks, small neat thin black moustache and a short narrow chin beard, energetic serious expression rather than elderly sage. Wear a dignified bright deep-crimson silk gonryongpo with a clearly readable restrained gold dragon roundel at chest, matching small shoulder roundels, jade-plaque belt, black ikseongwan with the characteristic two upright rounded wings at back, plain black ceremonial boots. No yellow skirt, keep the whole robe red, no fantasy cape or giant armour. He holds a small rolled architectural plan of a fortress at waist in one hand and a closed plain dark blue book under the other arm, no visible words. All hat and shoes visible; historically inspired royal clothing, not a claimed authentic portrait reconstruction.",
+      "toolMode": "built-in image_gen",
+      "originalInspected": true,
+      "clearPixels": 954931,
+      "solidPixels": 597829
+    },
+    {
+      "id": "ahnchangho",
+      "name": "안창호",
+      "era": 7,
+      "asset": "public/game/assets/characters/ahnchangho-likeness-v1.webp",
+      "format": "webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 74630,
+      "sha256": "fe006f5effa3404878f8cf6ff3b8649288161840df408c52783f7aa12d117325",
+      "referenceType": "photograph",
+      "sources": [
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://contents.history.go.kr/mobile/kc/view.do?levelId=kc_n402200"
+        }
+      ],
+      "prompt": "Use case: historical-scene / identity-preserve. Asset type: original transparent full-body person for an existing Korean history village strategy game, also cropped into a face portrait. Input image: visual reference only, not an edit target. Render an original finely painted semi-realistic historical strategy game illustration, individual recognizable facial anatomy, dignified and approachable, restrained warm natural colors, crisp silhouette and readable fabric folds, gentle soft daylight. Natural adult body, about 5.5 to 6 heads tall. Entire person visible including hair and soles, calm standing three-quarter frontal pose slightly facing viewer-left, 2:3 portrait canvas, exactly one centered person, head near upper4% and feet96%, face horizontally centered. Genuine transparent background; no scenery, no text/captions, no frame, no watermark, no halo, no ground paint. Not chibi, no baby face, no giant anime eyes. Face sharply rendered and strongly identifiable in a cropped portrait. Subject: Dosan Ahn Chang-ho (안창호), Korean independence organizer and educator, middle-aged. Preserve reference's broad angular forehead, dark straight heavy eyebrows, deep-set narrow eyes, distinctive long nose, short dark toothbrush-width moustache with outward ends, defined cheekbones, high side part and short neat black hair, prominent ears, clean shaven chin, composed serious expression. Dark charcoal early20th-century Western three-piece suit and trousers with natural fabric, white collared shirt and restrained dark tie, dark leather shoes. Holds one plain small closed book at waist as educator; other hand rests calmly. Do not give him Kim Gu's round glasses or bald elderly head. No ceremonial royal or fantasy clothing.",
+      "toolMode": "built-in image_gen",
+      "originalInspected": true,
+      "clearPixels": 1142509,
+      "solidPixels": 412917
+    },
+    {
+      "id": "yundongju",
+      "name": "윤동주",
+      "era": 7,
+      "asset": "public/game/assets/characters/yundongju-likeness-v1.webp",
+      "format": "webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 87902,
+      "sha256": "6b5982d883748d51ada461e03e5ff5599dfdae9e30b13a440118147f37130bb7",
+      "referenceType": "photograph",
+      "sources": [
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://yoondongju.yonsei.ac.kr/yoondongju_m/ydj/ydj_2_1_1.do"
+        }
+      ],
+      "prompt": "Use case: historical-scene / identity-preserve. Asset type: original transparent full-body person for an existing Korean history village strategy game, also cropped into a face portrait. Input image: visual reference only, not an edit target. Render an original finely painted semi-realistic historical strategy game illustration, individual recognizable facial anatomy, dignified and approachable, restrained warm natural colors, crisp silhouette and readable fabric folds, gentle soft daylight. Natural adult body, about 5.5 to 6 heads tall. Entire person visible including hair and soles, calm standing three-quarter frontal pose slightly facing viewer-left, 2:3 portrait canvas, exactly one centered person, head near upper4% and feet96%, face horizontally centered. Genuine transparent background; no scenery, no text/captions, no frame, no watermark, no halo, no ground paint. Not chibi, no baby face, no giant anime eyes. Face sharply rendered and strongly identifiable in a cropped portrait. Subject: poet Yun Dong-ju (윤동주), early20s Korean man. Reference includes an explicitly labeled single graduation portrait at left; use only that face, ignore surrounding text. Preserve gently elongated oval face, broad forehead, straight thick eyebrows, narrow calm eyes, clear straight nose, small closed mouth, prominent ears, short dark hair; clean-shaven, no glasses. Recognizable reflective and quietly resolute expression, neither glamorous idol nor generic child. For game walking fullbody wear a modest 1930s/1940s dark charcoal student jacket, white pointed shirt collar, straight dark trousers and black shoes, NOT ceremonial graduation gown or mortarboard; hold a small plain manuscript notebook and pencil at waist for poet identity, no readable writing. Original portrait likeness informed by photo, not a reproduction.",
+      "toolMode": "built-in image_gen",
+      "originalInspected": true,
+      "clearPixels": 1167076,
+      "solidPixels": 386651
+    },
+    {
+      "id": "yugwansun",
+      "name": "유관순",
+      "era": 7,
+      "asset": "public/game/assets/characters/yugwansun-likeness-v1.webp",
+      "format": "webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 94846,
+      "sha256": "a6e1d4c911e1cb0d15680145249168b8829d30692657752628fb528dfd45f161",
+      "referenceType": "photograph",
+      "sources": [
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://www.history.go.kr/board/boardDetail.do?itemId=000000011198&menuId=000000000306"
+        }
+      ],
+      "prompt": "Use case: historical-scene / identity-preserve. Asset type: original transparent full-body person for an existing Korean history village strategy game, also cropped into a face portrait. Input image: visual reference only, not an edit target. Render an original finely painted semi-realistic historical strategy game illustration, individual recognizable facial anatomy, dignified and approachable, restrained warm natural colors, crisp silhouette and readable fabric folds, gentle soft daylight. Natural adult body, about 5.5 to 6 heads tall. Entire person visible including hair and soles, calm standing three-quarter frontal pose slightly facing viewer-left, 2:3 portrait canvas, exactly one centered person, head near upper4% and feet96%, face horizontally centered. Genuine transparent background; no scenery, no text/captions, no frame, no watermark, no halo, no ground paint. Not chibi, no baby face, no giant anime eyes. Face sharply rendered and strongly identifiable in a cropped portrait. Subject: Yu Gwan-sun (유관순), late-teen Korean independence activist. Reference is her explicitly labeled historical identification card with a profile and a frontal photo of the same person. Use facial anatomy of the frontal face: broad softly square face, full natural cheeks, small close lips, firm low brows, narrow dark eyes, straight central-parted black hair drawn smoothly back into low knot. Respect youthful determination and calm confidence without prison suffering, swelling, wounds, incarceration scene or card numbers. Plain white/ivory cotton jeogori with tied front ribbons and long black chima, simple dark cloth shoes; modest1919studentclothing. One small folded plain white cloth at waist, hands relaxed. No modern makeup, hair ribbons, crown, bridal ornaments, glasses or anime eyes. Original dignified game illustration of her historical likeness, not a copy of the archival photo.",
+      "toolMode": "built-in image_gen",
+      "originalInspected": true,
+      "clearPixels": 1021533,
+      "solidPixels": 531180
+    },
+    {
+      "id": "cit-garam",
+      "name": "농사꾼 가람",
+      "era": 0,
+      "asset": "public/game/assets/characters/cit-garam-likeness-v1.webp",
+      "format": "webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 211572,
+      "sha256": "de355f39c7d6fc3826bb57c5ab798e206dcaff52c4722f821e5d2a5e3e546d83",
+      "referenceType": "fictional",
+      "sources": [
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?relicId=2218&schM=view"
+        }
+      ],
+      "prompt": "Use case: historical-scene. Asset type: transparent full-body NPC illustration for an existing Korean educational history village strategy game, also cropped into a face-centered portrait card. Create exactly one original fictional adult Korean villager, not any historical real person. Style: finely painted semi-realistic historical strategy game illustration, mature individual facial anatomy, dignified approachable expression, restrained warm natural colors, crisp silhouette, readable fabric folds, soft daylight. Natural adult anatomy about 5.5 to 6 heads tall, not chibi. Entire person visible from top of hair or headwear to soles of both shoes. Calm standing three-quarter frontal pose facing slightly left, sharp clearly visible face at center x=50%, eyes near y=12%. Portrait 2:3 canvas. Top of head at 4% height and soles at 96%, full body occupying about 90% canvas height, generous transparent side margins. Genuine transparent background with clean alpha: absolutely no scenery, floor, aura, gradient, glow, smoke, text, caption, frame, watermark, letters, or second person. Both feet and all props fully in frame. No toy-like proportions, baby face, enormous eyes, generic handsome young face, fantasy armor, modern clothes, or medieval European clothes. This is a fictional artist interpretation informed by historical daily life, not an authentic reconstruction. Subject: Gojoseon-era farming villager, a strong Korean woman about 42, broad round face, warm sun-browned cheeks, small narrow eyes, thick straight brows and a low tied bun, no jewelry. Coarse undyed beige woven wrap-front tunic reaching hips with a simple cord belt, muted brown practical loose trousers, simple woven grass shoes. Hold a modest bunch of ripe millet stalks low across one forearm and a small recognizable crescent stone harvesting knife in the other, blade safely pointed down. Calm thoughtful smile. Her face must be distinct and middle-aged, not a beauty-model.",
+      "toolMode": "built-in image_gen",
+      "originalInspected": true,
+      "clearPixels": 1009875,
+      "solidPixels": 514519
+    },
+    {
+      "id": "cit-heukson",
+      "name": "토기장이 흙손",
+      "era": 0,
+      "asset": "public/game/assets/characters/cit-heukson-likeness-v1.webp",
+      "format": "webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 173430,
+      "sha256": "c4c14a9e68e8f22b204f280e9f9017cdcc077c9770bdc131b026e96a1a356f37",
+      "referenceType": "fictional",
+      "sources": [
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://vcm.museum.go.kr/MUSEUM/contents/M0201030400.do?relicId=29974&schM=view&showHallId=760"
+        }
+      ],
+      "prompt": "Use case: historical-scene. Asset type: transparent full-body NPC illustration for an existing Korean educational history village strategy game, also cropped into a face-centered portrait card. Create exactly one original fictional adult Korean villager, not any historical real person. Style: finely painted semi-realistic historical strategy game illustration, mature individual facial anatomy, dignified approachable expression, restrained warm natural colors, crisp silhouette, readable fabric folds, soft daylight. Natural adult anatomy about 5.5 to 6 heads tall, not chibi. Entire person visible from top of hair or headwear to soles of both shoes. Calm standing three-quarter frontal pose facing slightly left, sharp clearly visible face at center x=50%, eyes near y=12%. Portrait 2:3 canvas. Top of head at 4% height and soles at 96%, full body occupying about 90% canvas height, generous transparent side margins. Genuine transparent background with clean alpha: absolutely no scenery, floor, aura, gradient, glow, smoke, text, caption, frame, watermark, letters, or second person. Both feet and all props fully in frame. No toy-like proportions, baby face, enormous eyes, generic handsome young face, fantasy armor, modern clothes, or medieval European clothes. This is a fictional artist interpretation informed by historical daily life, not an authentic reconstruction. Subject: Gojoseon-era earthenware potter, Korean man about 58, lean long face, prominent cheekbones, fine eye wrinkles, short sparse salt-and-pepper beard, graying hair tied back in a small knot with plain cloth band. Plain faded rust-colored coarse woven wrap tunic, dark earth trousers, worn woven grass shoes. Hold a small unglazed round brown pottery storage jar against the waist with both hands; dry clay traces on sleeves and hands. Expression gentle and patient. Plain work clothing, no ornate later-period official hat.",
+      "toolMode": "built-in image_gen",
+      "originalInspected": true,
+      "clearPixels": 1103984,
+      "solidPixels": 438684
+    },
+    {
+      "id": "cit-soldol",
+      "name": "나무꾼 솔돌",
+      "era": 0,
+      "asset": "public/game/assets/characters/cit-soldol-likeness-v1.webp",
+      "format": "webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 170680,
+      "sha256": "52933506e6e52bad036f3b38b58c233346f7c867e448ab7ebc05fa583170337b",
+      "referenceType": "fictional",
+      "sources": [
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://modu.museum.go.kr/explore/video/834"
+        }
+      ],
+      "prompt": "Use case: historical-scene. Asset type: transparent full-body NPC illustration for an existing Korean educational history village strategy game, also cropped into a face-centered portrait card. Create exactly one original fictional adult Korean villager, not any historical real person. Style: finely painted semi-realistic historical strategy game illustration, mature individual facial anatomy, dignified approachable expression, restrained warm natural colors, crisp silhouette, readable fabric folds, soft daylight. Natural adult anatomy about 5.5 to 6 heads tall, not chibi. Entire person visible from top of hair or headwear to soles of both shoes. Calm standing three-quarter frontal pose facing slightly left, sharp clearly visible face at center x=50%, eyes near y=12%. Portrait 2:3 canvas. Top of head at 4% height and soles at 96%, full body occupying about 90% canvas height, generous transparent side margins. Genuine transparent background with clean alpha: absolutely no scenery, floor, aura, gradient, glow, smoke, text, caption, frame, watermark, letters, or second person. Both feet and all props fully in frame. No toy-like proportions, baby face, enormous eyes, generic handsome young face, fantasy armor, modern clothes, or medieval European clothes. This is a fictional artist interpretation informed by historical daily life, not an authentic reconstruction. Subject: Gojoseon-era woodcutter, Korean man about 32, tall athletic build, square jaw, wide nose, slightly asymmetrical brows, no beard, thick black hair secured with a narrow plain woven headband. Muted forest-brown rough woven hip-length tunic with sleeves tied back, dark gray practical trousers, woven grass shoes. Carry two short cut wood logs tied with fiber cord at one hip and hold a small stone axe with a wooden handle lowered safely beside the leg. Relaxed confident face. Ordinary ancient work clothes, no tiger fur, no modern steel axe.",
+      "toolMode": "built-in image_gen",
+      "originalInspected": true,
+      "clearPixels": 1072136,
+      "solidPixels": 469240
+    },
+    {
+      "id": "cit-bau",
+      "name": "돌다듬이 바우",
+      "era": 0,
+      "asset": "public/game/assets/characters/cit-bau-likeness-v1.webp",
+      "format": "webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 184380,
+      "sha256": "cd0ebb5b357f7428801d2c9e2069f9714cc7c09a83559f9575be925bc05914ba",
+      "referenceType": "fictional",
+      "sources": [
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://www.museum.go.kr/MUSEUM/contents/M0502000000.do?relicId=2218&schM=view"
+        }
+      ],
+      "prompt": "Use case: historical-scene. Asset type: transparent full-body NPC illustration for an existing Korean educational history village strategy game, also cropped into a face-centered portrait card. Create exactly one original fictional adult Korean villager, not any historical real person. Style: finely painted semi-realistic historical strategy game illustration, mature individual facial anatomy, dignified approachable expression, restrained warm natural colors, crisp silhouette, readable fabric folds, soft daylight. Natural adult anatomy about 5.5 to 6 heads tall, not chibi. Entire person visible from top of hair or headwear to soles of both shoes. Calm standing three-quarter frontal pose facing slightly left, sharp clearly visible face at center x=50%, eyes near y=12%. Portrait 2:3 canvas. Top of head at 4% height and soles at 96%, full body occupying about 90% canvas height, generous transparent side margins. Genuine transparent background with clean alpha: absolutely no scenery, floor, aura, gradient, glow, smoke, text, caption, frame, watermark, letters, or second person. Both feet and all props fully in frame. No toy-like proportions, baby face, enormous eyes, generic handsome young face, fantasy armor, modern clothes, or medieval European clothes. This is a fictional artist interpretation informed by historical daily life, not an authentic reconstruction. Subject: Gojoseon-era stone-tool craftswoman, Korean woman about 52, stocky strong build, square broad face, firm mouth, deep laugh lines, slightly hooded eyes, black-and-gray hair tied into a practical low bun. Simple slate-gray coarse woven belted work tunic and dull ochre trousers, woven fiber shoes. Hold a smooth elongated polished stone tool blank in one hand and a small rounded hammerstone in the other near the waist. Focused friendly expression; visibly experienced hands. No medieval steel tools or modern safety goggles.",
+      "toolMode": "built-in image_gen",
+      "originalInspected": true,
+      "clearPixels": 1042451,
+      "solidPixels": 498672
+    },
+    {
+      "id": "cit-mulgyeol",
+      "name": "어부 물결",
+      "era": 0,
+      "asset": "public/game/assets/characters/cit-mulgyeol-likeness-v1.webp",
+      "format": "webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 212238,
+      "sha256": "9dc20ae9675efd06ed753636dba2aef91dfb5ecfd9e19130cf281875ff3ba23b",
+      "referenceType": "fictional",
+      "sources": [
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://modu.museum.go.kr/explore/video/834"
+        }
+      ],
+      "prompt": "Use case: historical-scene. Asset type: transparent full-body NPC illustration for an existing Korean educational history village strategy game, also cropped into a face-centered portrait card. Create exactly one original fictional adult Korean villager, not any historical real person. Style: finely painted semi-realistic historical strategy game illustration, mature individual facial anatomy, dignified approachable expression, restrained warm natural colors, crisp silhouette, readable fabric folds, soft daylight. Natural adult anatomy about 5.5 to 6 heads tall, not chibi. Entire person visible from top of hair or headwear to soles of both shoes. Calm standing three-quarter frontal pose facing slightly left, sharp clearly visible face at center x=50%, eyes near y=12%. Portrait 2:3 canvas. Top of head at 4% height and soles at 96%, full body occupying about 90% canvas height, generous transparent side margins. Genuine transparent background with clean alpha: absolutely no scenery, floor, aura, gradient, glow, smoke, text, caption, frame, watermark, letters, or second person. Both feet and all props fully in frame. No toy-like proportions, baby face, enormous eyes, generic handsome young face, fantasy armor, modern clothes, or medieval European clothes. This is a fictional artist interpretation informed by historical daily life, not an authentic reconstruction. Subject: Gojoseon-era river fisher, Korean man about 63, wiry body, deeply sun-weathered tan narrow face, distinct long nose, smiling crow's feet, thin gray moustache, graying hair loosely tied back under plain dark cloth headband. Simple faded indigo-gray woven tunic, brown trousers wrapped at ankles, woven grass sandals. Hold a compact coil of fishing net and a small wicker fish trap lowered to waist level, both fully visible. Weathered reassuring expression. No boat or river or background, no giant pole outside canvas.",
+      "toolMode": "built-in image_gen",
+      "originalInspected": true,
+      "clearPixels": 1061442,
+      "solidPixels": 478788
+    },
+    {
+      "id": "cit-deulsaem",
+      "name": "길잡이 들샘",
+      "era": 0,
+      "asset": "public/game/assets/characters/cit-deulsaem-likeness-v1.webp",
+      "format": "webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 155362,
+      "sha256": "00373c922a0664a647a4a7be5f47cea20f0e125797add48da487a18dfda234fa",
+      "referenceType": "fictional",
+      "sources": [
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://contents.history.go.kr/mobile/eh/view.do?code=ganada&levelId=eh_r0005_0010"
+        }
+      ],
+      "prompt": "Use case: historical-scene. Asset type: transparent full-body NPC illustration for an existing Korean educational history village strategy game, also cropped into a face-centered portrait card. Create exactly one original fictional adult Korean villager, not any historical real person. Style: finely painted semi-realistic historical strategy game illustration, mature individual facial anatomy, dignified approachable expression, restrained warm natural colors, crisp silhouette, readable fabric folds, soft daylight. Natural adult anatomy about 5.5 to 6 heads tall, not chibi. Entire person visible from top of hair or headwear to soles of both shoes. Calm standing three-quarter frontal pose facing slightly left, sharp clearly visible face at center x=50%, eyes near y=12%. Portrait 2:3 canvas. Top of head at 4% height and soles at 96%, full body occupying about 90% canvas height, generous transparent side margins. Genuine transparent background with clean alpha: absolutely no scenery, floor, aura, gradient, glow, smoke, text, caption, frame, watermark, letters, or second person. Both feet and all props fully in frame. No toy-like proportions, baby face, enormous eyes, generic handsome young face, fantasy armor, modern clothes, or medieval European clothes. This is a fictional artist interpretation informed by historical daily life, not an authentic reconstruction. Subject: Gojoseon-era village route guide, Korean woman about 29, lean long-limbed build, oval face, high broad cheekbones, alert almond eyes, a small birthmark on left cheek, black hair in a low practical braid. Warm muted ochre woven wrap-front tunic, dark brown loose trousers, practical tied woven sandals, simple cross-body fiber-woven travel pouch. Hold a short plain wooden walking staff vertically by one side, its top below shoulder so it fits fully. Alert kind expression. No modern maps, compass, spectacles, backpack, ornate Joseon hairpin, or fantasy adventurer clothing.",
+      "toolMode": "built-in image_gen",
+      "originalInspected": true,
+      "clearPixels": 1118641,
+      "solidPixels": 420886
+    },
+    {
+      "id": "cit-silbi",
+      "name": "실잣는이 실비",
+      "era": 0,
+      "asset": "public/game/assets/characters/cit-silbi-likeness-v1.webp",
+      "format": "webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 177396,
+      "sha256": "d83afe6b4ff328d5269d8b3adf56526964bd43cffac6a9cabf208659203d6bca",
+      "referenceType": "fictional",
+      "sources": [
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://www.incheon.go.kr/museum/MU030601/3044396"
+        }
+      ],
+      "prompt": "Use case: historical-scene. Asset type: transparent full-body NPC illustration for an existing Korean educational history village strategy game, also cropped into a face-centered portrait card. Create exactly one original fictional adult Korean villager, not any historical real person. Style: finely painted semi-realistic historical strategy game illustration, mature individual facial anatomy, dignified approachable expression, restrained warm natural colors, crisp silhouette, readable fabric folds, soft daylight. Natural adult anatomy about 5.5 to 6 heads tall, not chibi. Entire person visible from top of hair or headwear to soles of both shoes. Calm standing three-quarter frontal pose facing slightly left, sharp clearly visible face at center x=50%, eyes near y=12%. Portrait 2:3 canvas. Top of head at 4% height and soles at 96%, full body occupying about 90% canvas height, generous transparent side margins. Genuine transparent background with clean alpha: absolutely no scenery, floor, aura, gradient, glow, smoke, text, caption, frame, watermark, letters, or second person. Both feet and all props fully in frame. No toy-like proportions, baby face, enormous eyes, generic handsome young face, fantasy armor, modern clothes, or medieval European clothes. This is a fictional artist interpretation informed by historical daily life, not an authentic reconstruction. Subject: Gojoseon-era fiber spinner, Korean woman about 67, petite slightly rounded build, deeply lined narrow face, smiling eyes, silver-gray hair tied neatly back, modest plain woven head cloth. Soft muted plum-brown coarse woven tunic, long plain earth-beige wrap skirt with practical trousers barely visible under hem and simple woven shoes. Hold a small drop spindle with a round stone spindle whorl in one hand at waist height and a bundle of unspun pale plant fiber in the other; a short taut strand connects them. Patient warm expression. No spinning wheel, knitting needles, modern yarn ball or decorative royal hair.",
+      "toolMode": "built-in image_gen",
+      "originalInspected": true,
+      "clearPixels": 1001896,
+      "solidPixels": 547652
+    },
+    {
+      "id": "cit-deundol",
+      "name": "짐꾼 든돌",
+      "era": 0,
+      "asset": "public/game/assets/characters/cit-deundol-likeness-v1.webp",
+      "format": "webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 191448,
+      "sha256": "126229ceee7ca836ff25ea4229ad8a71981853cd03a140ec504de551f47c545f",
+      "referenceType": "fictional",
+      "sources": [
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://modu.museum.go.kr/explore/video/834"
+        }
+      ],
+      "prompt": "Use case: historical-scene. Asset type: transparent full-body NPC illustration for an existing Korean educational history village strategy game, also cropped into a face-centered portrait card. Create exactly one original fictional adult Korean villager, not any historical real person. Style: finely painted semi-realistic historical strategy game illustration, mature individual facial anatomy, dignified approachable expression, restrained warm natural colors, crisp silhouette, readable fabric folds, soft daylight. Natural adult anatomy about 5.5 to 6 heads tall, not chibi. Entire person visible from top of hair or headwear to soles of both shoes. Calm standing three-quarter frontal pose facing slightly left, sharp clearly visible face at center x=50%, eyes near y=12%. Portrait 2:3 canvas. Top of head at 4% height and soles at 96%, full body occupying about 90% canvas height, generous transparent side margins. Genuine transparent background with clean alpha: absolutely no scenery, floor, aura, gradient, glow, smoke, text, caption, frame, watermark, letters, or second person. Both feet and all props fully in frame. No toy-like proportions, baby face, enormous eyes, generic handsome young face, fantasy armor, modern clothes, or medieval European clothes. This is a fictional artist interpretation informed by historical daily life, not an authentic reconstruction. Subject: Gojoseon-era village porter, Korean man about 45, heavyset powerful build, rounded broad jaw, flat wide nose, high forehead, short dark beard, black hair in a simple knot with plain headband. Rough faded olive-brown woven tunic, beige loose trousers, wrapped ankles and woven grass sandals. A modest cord-tied bundle of grain sacks supported at his back on a simple wooden carrying frame, not huge; one hand holds shoulder strap, other relaxed near waist. Gentle reserved smile. No modern backpack, no weapons, fully visible feet.",
+      "toolMode": "built-in image_gen",
+      "originalInspected": true,
+      "clearPixels": 1004289,
+      "solidPixels": 539375
+    },
+    {
+      "id": "cit-buldol",
+      "name": "청동장이 불돌",
+      "era": 0,
+      "asset": "public/game/assets/characters/cit-buldol-likeness-v1.webp",
+      "format": "webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 169354,
+      "sha256": "fd75576a2469eb2c658c9be964b1baee3b4c509f43f9ee82754f328515576113",
+      "referenceType": "fictional",
+      "sources": [
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://www.museum.go.kr/MUSEUM/contents/M0201030400.do?relicId=29833&schM=view&showHallId=760"
+        }
+      ],
+      "prompt": "Use case: historical-scene. Asset type: transparent full-body NPC illustration for an existing Korean educational history village strategy game, also cropped into a face-centered portrait card. Create exactly one original fictional adult Korean villager, not any historical real person. Style: finely painted semi-realistic historical strategy game illustration, mature individual facial anatomy, dignified approachable expression, restrained warm natural colors, crisp silhouette, readable fabric folds, soft daylight. Natural adult anatomy about 5.5 to 6 heads tall, not chibi. Entire person visible from top of hair or headwear to soles of both shoes. Calm standing three-quarter frontal pose facing slightly left, sharp clearly visible face at center x=50%, eyes near y=12%. Portrait 2:3 canvas. Top of head at 4% height and soles at 96%, full body occupying about 90% canvas height, generous transparent side margins. Genuine transparent background with clean alpha: absolutely no scenery, floor, aura, gradient, glow, smoke, text, caption, frame, watermark, letters, or second person. Both feet and all props fully in frame. No toy-like proportions, baby face, enormous eyes, generic handsome young face, fantasy armor, modern clothes, or medieval European clothes. This is a fictional artist interpretation informed by historical daily life, not an authentic reconstruction. Subject: Gojoseon-era bronze craftsperson, Korean woman about 47, sturdy build, diamond-shaped face, pronounced cheekbones, thoughtful slightly downturned eyes, strong eyebrows, black hair tied into a short knot under an undyed practical headcloth. Dark umber coarse woven work tunic, dull red-brown waist apron, charcoal trousers, practical woven shoes. Hold one small two-piece stone casting mold open near waist, showing a simple narrow bronze-dagger-shaped cavity, and a small cooled bronze tool beside it. Soot marks on sleeves, no flames or glowing metal or smoke. Serious but approachable expression. No giant iron hammer or modern blacksmith goggles.",
+      "toolMode": "built-in image_gen",
+      "originalInspected": true,
+      "clearPixels": 1061210,
+      "solidPixels": 486968
+    },
+    {
+      "id": "cit-goun",
+      "name": "곡식지기 고운",
+      "era": 0,
+      "asset": "public/game/assets/characters/cit-goun-likeness-v1.webp",
+      "format": "webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 172446,
+      "sha256": "bba67349c9008b37d40d6f285ce3c933ce33c46243be22aef2e8a48d969aa1c8",
+      "referenceType": "fictional",
+      "sources": [
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://modu.museum.go.kr/explore/video/834"
+        }
+      ],
+      "prompt": "Use case: historical-scene. Asset type: transparent full-body NPC illustration for an existing Korean educational history village strategy game, also cropped into a face-centered portrait card. Create exactly one original fictional adult Korean villager, not any historical real person. Style: finely painted semi-realistic historical strategy game illustration, mature individual facial anatomy, dignified approachable expression, restrained warm natural colors, crisp silhouette, readable fabric folds, soft daylight. Natural adult anatomy about 5.5 to 6 heads tall, not chibi. Entire person visible from top of hair or headwear to soles of both shoes. Calm standing three-quarter frontal pose facing slightly left, sharp clearly visible face at center x=50%, eyes near y=12%. Portrait 2:3 canvas. Top of head at 4% height and soles at 96%, full body occupying about 90% canvas height, generous transparent side margins. Genuine transparent background with clean alpha: absolutely no scenery, floor, aura, gradient, glow, smoke, text, caption, frame, watermark, letters, or second person. Both feet and all props fully in frame. No toy-like proportions, baby face, enormous eyes, generic handsome young face, fantasy armor, modern clothes, or medieval European clothes. This is a fictional artist interpretation informed by historical daily life, not an authentic reconstruction. Subject: Gojoseon-era grain keeper, Korean woman about 56, full softly rounded face, kind narrow eyes with creases, broad cheeks and short rounded nose, gray-streaked hair in low plain bun. Pale warm-gray woven wrap-front tunic, muted moss-brown long practical wrap skirt with trousers under hem and woven shoes, cord belt with small fiber pouch. Hold a shallow woven basket of millet seed close at waist and a small plain wooden scoop. Thoughtful proud expression. No scales, coins, writing ledger or later official hat.",
+      "toolMode": "built-in image_gen",
+      "originalInspected": true,
+      "clearPixels": 978554,
+      "solidPixels": 569151
+    },
+    {
+      "id": "cit-neoreun",
+      "name": "교역꾼 너른",
+      "era": 0,
+      "asset": "public/game/assets/characters/cit-neoreun-likeness-v1.webp",
+      "format": "webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 169348,
+      "sha256": "c1ab20b4a894a65bcc8db7f3f0dc4bbca024e3b1689be5160ba47bc9ba441144",
+      "referenceType": "fictional",
+      "sources": [
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://contents.history.go.kr/mobile/eh/view.do?code=ganada&levelId=eh_r0005_0010"
+        }
+      ],
+      "prompt": "Use case: historical-scene. Asset type: transparent full-body NPC illustration for an existing Korean educational history village strategy game, also cropped into a face-centered portrait card. Create exactly one original fictional adult Korean villager, not any historical real person. Style: finely painted semi-realistic historical strategy game illustration, mature individual facial anatomy, dignified approachable expression, restrained warm natural colors, crisp silhouette, readable fabric folds, soft daylight. Natural adult anatomy about 5.5 to 6 heads tall, not chibi. Entire person visible from top of hair or headwear to soles of both shoes. Calm standing three-quarter frontal pose facing slightly left, sharp clearly visible face at center x=50%, eyes near y=12%. Portrait 2:3 canvas. Top of head at 4% height and soles at 96%, full body occupying about 90% canvas height, generous transparent side margins. Genuine transparent background with clean alpha: absolutely no scenery, floor, aura, gradient, glow, smoke, text, caption, frame, watermark, letters, or second person. Both feet and all props fully in frame. No toy-like proportions, baby face, enormous eyes, generic handsome young face, fantasy armor, modern clothes, or medieval European clothes. This is a fictional artist interpretation informed by historical daily life, not an authentic reconstruction. Subject: Gojoseon-era traveling trader, Korean man about 39, medium build, long oblong face, distinct slightly hooked nose, arched dark brows, thin neatly trimmed moustache, curious observant smile, black hair pulled into simple small knot. Muted ochre-brown coarse woven tunic with dark brown edging, charcoal trousers, woven shoes, simple crossbody woven satchel. Hold a small rolled bolt of unpatterned cloth across an arm with a compact plain pottery bowl in other hand, merchandise kept below chest so face is clear. No gold coins, abacus, modern books, ornate hat, or silk merchant costume.",
+      "toolMode": "built-in image_gen",
+      "originalInspected": true,
+      "clearPixels": 1071461,
+      "solidPixels": 469269
+    },
+    {
+      "id": "cit-maru",
+      "name": "집짓는이 마루",
+      "era": 0,
+      "asset": "public/game/assets/characters/cit-maru-likeness-v1.webp",
+      "format": "webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 187340,
+      "sha256": "8dc23257f96fcd9c6284d21658f1b56eab5dad13a65f6fa3e0b89ec58c66092d",
+      "referenceType": "fictional",
+      "sources": [
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://modu.museum.go.kr/explore/video/834"
+        }
+      ],
+      "prompt": "Use case: historical-scene. Asset type: transparent full-body NPC illustration for an existing Korean educational history village strategy game, also cropped into a face-centered portrait card. Create exactly one original fictional adult Korean villager, not any historical real person. Style: finely painted semi-realistic historical strategy game illustration, mature individual facial anatomy, dignified approachable expression, restrained warm natural colors, crisp silhouette, readable fabric folds, soft daylight. Natural adult anatomy about 5.5 to 6 heads tall, not chibi. Entire person visible from top of hair or headwear to soles of both shoes. Calm standing three-quarter frontal pose facing slightly left, sharp clearly visible face at center x=50%, eyes near y=12%. Portrait 2:3 canvas. Top of head at 4% height and soles at 96%, full body occupying about 90% canvas height, generous transparent side margins. Genuine transparent background with clean alpha: absolutely no scenery, floor, aura, gradient, glow, smoke, text, caption, frame, watermark, letters, or second person. Both feet and all props fully in frame. No toy-like proportions, baby face, enormous eyes, generic handsome young face, fantasy armor, modern clothes, or medieval European clothes. This is a fictional artist interpretation informed by historical daily life, not an authentic reconstruction. Subject: Gojoseon-era house builder, Korean man about 51, broad sturdy build, angular face, deep-set eyes, wide cheekbones, trimmed salt-and-pepper beard, dark hair tied with plain cloth headband. Plain rough russet woven tunic with rolled sleeves, gray-brown trousers, simple woven shoes and fiber belt. Carry a short squared wooden construction beam on one forearm at waist height and hold a plain wooden mallet downward in other hand, fully in frame. Calm proud veteran craftsperson expression. No architectural blueprint, modern metal nails, hardhat or medieval steel tools.",
+      "toolMode": "built-in image_gen",
+      "originalInspected": true,
+      "clearPixels": 1036182,
+      "solidPixels": 505613
+    },
+    {
+      "id": "cit-yeonhwa",
+      "name": "기와장이 연화",
+      "era": 1,
+      "asset": "public/game/assets/characters/cit-yeonhwa-likeness-v1.webp",
+      "format": "webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 150206,
+      "sha256": "c72a88e4258cd4055e1a261da2984950481f18e79a5f46843c0c5826b8177441",
+      "referenceType": "fictional",
+      "sources": [
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://www.museum.go.kr/MUSEUM/contents/M0701010000.do?arcId=6365&catCustomType=united&catId=128&schM=view"
+        }
+      ],
+      "prompt": "Use case: historical-scene. Asset type: transparent full-body NPC illustration for an existing Korean educational history village strategy game, also cropped into a face-centered portrait card. Create exactly one original fictional adult Korean villager, not any historical real person. Style: finely painted semi-realistic historical strategy game illustration, mature individual facial anatomy, dignified approachable expression, restrained warm natural colors, crisp silhouette, readable fabric folds, soft daylight. Natural adult anatomy about 5.5 to 6 heads tall, not chibi. Entire person visible from top of hair or headwear to soles of both shoes. Calm standing three-quarter frontal pose facing slightly left, sharp clearly visible face at center x=50%, eyes near y=12%. Portrait 2:3 canvas. Top of head at 4% height and soles at 96%, full body occupying about 90% canvas height, generous transparent side margins. Genuine transparent background with clean alpha: absolutely no scenery, floor, aura, gradient, glow, smoke, text, caption, frame, watermark, letters, or second person. Both feet and all props fully in frame. No toy-like proportions, baby face, enormous eyes, generic handsome young face, fantasy armor, modern clothes, or medieval European clothes. This is a fictional artist interpretation informed by historical daily life, not an authentic reconstruction. Subject: Three Kingdoms Korea-era roof tile maker, Korean woman about 34, slightly tall balanced build, heart-shaped broad forehead, straight brows, gentle deep brown eyes, clear distinctive face, dark hair secured in a simple practical bun with cloth tie. Plain work hanbok-inspired wrap jacket in faded terra-cotta and long slate-blue practical skirt with plain woven shoes, unornamented apron. Hold a single gray clay circular roof tile end decorated with a simple lotus relief at waist, and a small plain wooden shaping paddle in other hand. Approachable focused expression. No royal ornaments, modern equipment, bright fantasy silk, or building scenery.",
+      "toolMode": "built-in image_gen",
+      "originalInspected": true,
+      "clearPixels": 1061732,
+      "solidPixels": 486421
+    },
+    {
+      "id": "cit-neoul",
+      "name": "뱃사공 너울",
+      "era": 2,
+      "asset": "public/game/assets/characters/cit-neoul-likeness-v1.webp",
+      "format": "webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 199456,
+      "sha256": "d7ae0c994ffb52f6c385832451717f68049269ffdfaacfa49153efcc95e0997e",
+      "referenceType": "fictional",
+      "sources": [
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://contents.history.go.kr/mobile/eh/view.do?code=&levelId=eh_r0121_0010"
+        }
+      ],
+      "prompt": "Use case: historical-scene. Asset type: transparent full-body NPC illustration for an existing Korean educational history village strategy game, also cropped into a face-centered portrait card. Create exactly one original fictional adult Korean villager, not any historical real person. Style: finely painted semi-realistic historical strategy game illustration, mature individual facial anatomy, dignified approachable expression, restrained warm natural colors, crisp silhouette, readable fabric folds, soft daylight. Natural adult anatomy about 5.5 to 6 heads tall, not chibi. Entire person visible from top of hair or headwear to soles of both shoes. Calm standing three-quarter frontal pose facing slightly left, sharp clearly visible face at center x=50%, eyes near y=12%. Portrait 2:3 canvas. Top of head at 4% height and soles at 96%, full body occupying about 90% canvas height, generous transparent side margins. Genuine transparent background with clean alpha: absolutely no scenery, floor, aura, gradient, glow, smoke, text, caption, frame, watermark, letters, or second person. Both feet and all props fully in frame. No toy-like proportions, baby face, enormous eyes, generic handsome young face, fantasy armor, modern clothes, or medieval European clothes. This is a fictional artist interpretation informed by historical daily life, not an authentic reconstruction. Subject: Unified Silla-era Korean harbor boatman, Korean man about 36, lean muscular build, oval slightly sun-darkened face, distinctive low brows, broad nose, faint moustache, black hair tied back beneath a simple brown cloth headband. Faded blue-gray plain wrap jacket tied at waist, tan loose trousers bound at ankles, simple woven shoes. Hold a short wooden oar vertically beside body, blade tip rests by foot and top remains below shoulder, other hand supports a compact coil of rope. Alert calm smile. No boat, water, modern life vest, sailor cap, or pirate costume.",
+      "toolMode": "built-in image_gen",
+      "originalInspected": true,
+      "clearPixels": 1032602,
+      "solidPixels": 497549
+    },
+    {
+      "id": "cit-bichwi",
+      "name": "청자장이 비취",
+      "era": 3,
+      "asset": "public/game/assets/characters/cit-bichwi-likeness-v1.webp",
+      "format": "webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 143784,
+      "sha256": "aefe463724848842f79ec6ab07dce991616f2888446c59b48e7a35737c10bd37",
+      "referenceType": "fictional",
+      "sources": [
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://contents.history.go.kr/mobile/eh/view.do?levelId=eh_r0140_0010"
+        }
+      ],
+      "prompt": "Use case: historical-scene. Asset type: transparent full-body NPC illustration for an existing Korean educational history village strategy game, also cropped into a face-centered portrait card. Create exactly one original fictional adult Korean villager, not any historical real person. Style: finely painted semi-realistic historical strategy game illustration, mature individual facial anatomy, dignified approachable expression, restrained warm natural colors, crisp silhouette, readable fabric folds, soft daylight. Natural adult anatomy about 5.5 to 6 heads tall, not chibi. Entire person visible from top of hair or headwear to soles of both shoes. Calm standing three-quarter frontal pose facing slightly left, sharp clearly visible face at center x=50%, eyes near y=12%. Portrait 2:3 canvas. Top of head at 4% height and soles at 96%, full body occupying about 90% canvas height, generous transparent side margins. Genuine transparent background with clean alpha: absolutely no scenery, floor, aura, gradient, glow, smoke, text, caption, frame, watermark, letters, or second person. Both feet and all props fully in frame. No toy-like proportions, baby face, enormous eyes, generic handsome young face, fantasy armor, modern clothes, or medieval European clothes. This is a fictional artist interpretation informed by historical daily life, not an authentic reconstruction. Subject: Goryeo-era Korean celadon craftswoman, Korean woman about 43, medium sturdy build, oval broad-cheeked face, distinct broad nose, thoughtful kind eyes, black hair neatly coiled into low work bun with a plain cloth tie. Muted sage-green plain wrap jacket, deep brown long practical skirt, unpatterned beige waist apron and simple woven shoes. Hold one small unmistakably pale jade-blue celadon vase with both hands at waist, softly translucent green glaze and simple smooth silhouette, no elaborate modern decoration. Quiet accomplished expression. No royal robes or phoenix crown, no pottery wheel, no scenery.",
+      "toolMode": "built-in image_gen",
+      "originalInspected": true,
+      "clearPixels": 960515,
+      "solidPixels": 585257
+    },
+    {
+      "id": "cit-hangil",
+      "name": "지도장이 한길",
+      "era": 6,
+      "asset": "public/game/assets/characters/cit-hangil-likeness-v1.webp",
+      "format": "webp",
+      "width": 1024,
+      "height": 1536,
+      "bytes": 127108,
+      "sha256": "662fd6799681323b38c085955fa0c895a65f0491e5be420e96c4c4cc1d1c12a1",
+      "referenceType": "fictional",
+      "sources": [
+        {
+          "title": "인물·시대 참고 자료",
+          "url": "https://digital.khs.go.kr/heri/heriDetail.do?ctptNo=1121108500200&ctptUid=13921654501511000124"
+        }
+      ],
+      "prompt": "Use case: historical-scene. Asset type: transparent full-body NPC illustration for an existing Korean educational history village strategy game, also cropped into a face-centered portrait card. Create exactly one original fictional adult Korean villager, not any historical real person. Style: finely painted semi-realistic historical strategy game illustration, mature individual facial anatomy, dignified approachable expression, restrained warm natural colors, crisp silhouette, readable fabric folds, soft daylight. Natural adult anatomy about 5.5 to 6 heads tall, not chibi. Entire person visible from top of hair or headwear to soles of both shoes. Calm standing three-quarter frontal pose facing slightly left, sharp clearly visible face at center x=50%, eyes near y=12%. Portrait 2:3 canvas. Top of head at 4% height and soles at 96%, full body occupying about 90% canvas height, generous transparent side margins. Genuine transparent background with clean alpha: absolutely no scenery, floor, aura, gradient, glow, smoke, text, caption, frame, watermark, letters, or second person. Both feet and all props fully in frame. No toy-like proportions, baby face, enormous eyes, generic handsome young face, fantasy armor, modern clothes, or medieval European clothes. This is a fictional artist interpretation informed by historical daily life, not an authentic reconstruction. Subject: Late Joseon Korean mapmaking artisan, Korean man about 60, slender slightly stooped but upright body, long narrow face, tall forehead, narrow attentive eyes, thin long gray moustache and small pointed gray beard. Simple dark cloth scholar cap rather than broad gat, muted teal-gray durumagi outer robe over pale underlayers and dark simple cloth shoes. Hold a partly rolled pale paper map at waist with a few tiny unlettered ink mountain and river marks, other hand holds a traditional brush down beside it; no legible writing. Studious gentle expression. No eyeglasses, modern surveying gear, imperial dragon robe, or background.",
+      "toolMode": "built-in image_gen",
+      "originalInspected": true,
+      "clearPixels": 1029022,
+      "solidPixels": 525551
+    }
+  ]
+}

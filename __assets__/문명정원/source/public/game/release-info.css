@@ -1,0 +1,34 @@
+/* Kept outside #app so entering a classroom cannot erase the version label. */
+.release-info{
+  position:fixed;
+  right:max(14px,env(safe-area-inset-right));
+  bottom:max(12px,env(safe-area-inset-bottom));
+  z-index:46;
+  padding:3px 10px;
+  border:1px solid #ddc895;
+  border-radius:20px;
+  background:#203f35ed;
+  color:#fff1ce;
+  box-shadow:0 2px 8px #102d3040;
+  font:600 12px/1.5 var(--sans,sans-serif);
+  letter-spacing:.2px;
+  white-space:nowrap;
+  pointer-events:none;
+}
+.release-info[hidden]{display:none}
+/* The version stays on the first screen and village without covering panel controls. */
+body.game-playing:has(.game-window) .release-info,
+body:has(dialog[open]) .release-info{visibility:hidden}
+body.game-playing .release-info{top:95px;bottom:auto}
+@media(max-width:700px){
+  body.game-playing .release-info{
+    top:111px;
+    right:auto;
+    left:max(16px,env(safe-area-inset-left));
+    padding:1px 8px;
+    font-size:10px;
+  }
+}
+@media(max-height:480px) and (min-width:701px){
+  body.game-playing .release-info{top:87px;font-size:10px;padding:1px 8px}
+}

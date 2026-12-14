@@ -1,0 +1,198 @@
+{
+  "preparedOnKorea": "2026-12-11",
+  "purpose": "New independent jitda test deployment; original app untouched",
+  "status": "LOCAL_TRANSFER_COPY_VERIFIED; JITDA_INTEGRATION_NOT_TESTED",
+  "canonicalCommit": "0dee99d34fda867fd017236e0ae537b495605a61",
+  "canonicalTree": "30b15e93292b0b3229c08ea35ca4b14e76510827",
+  "gameVersion": "v11",
+  "productionSiteChanged": false,
+  "productionDatabaseAccessed": false,
+  "productionStudentDataIncluded": false,
+  "studentDataMigrationRequested": false,
+  "productionProjectIdRemovedFromActiveConfig": true,
+  "noDeploymentPerformed": true,
+  "dependenciesInstalled": false,
+  "jitdaUploadPerformed": false,
+  "jitdaBackendSupportVerified": false,
+  "independentLocalRuntime": {
+    "checkedOnKorea": "2026-12-11",
+    "runtime": "v24.22.3",
+    "sourceCopy": "independent-clean-transfer-copy",
+    "productionDataUsed": false,
+    "dependenciesInstalled": false,
+    "dependencyDirectoryExists": false,
+    "syntheticStudents": 21,
+    "healthStatus": 200,
+    "restoreSavedNationStatus": 200,
+    "questionStatus": 200,
+    "choices": 4,
+    "entryHtmlStatus": 200,
+    "entryAssets": [
+      {
+        "name": "civ.css",
+        "status": 200
+      },
+      {
+        "name": "avatar.css",
+        "status": 200
+      },
+      {
+        "name": "walking-art.css",
+        "status": 200
+      },
+      {
+        "name": "cosmetic-shop.css",
+        "status": 200
+      },
+      {
+        "name": "expansion.css",
+        "status": 200
+      },
+      {
+        "name": "longplay.css",
+        "status": 200
+      },
+      {
+        "name": "world-art.css",
+        "status": 200
+      },
+      {
+        "name": "game-panels.css",
+        "status": 200
+      },
+      {
+        "name": "game-chrome.css",
+        "status": 200
+      },
+      {
+        "name": "exhibit-world.css",
+        "status": 200
+      },
+      {
+        "name": "exhibition-ui.css",
+        "status": 200
+      },
+      {
+        "name": "world-atlas.css",
+        "status": 200
+      },
+      {
+        "name": "geographic-atlas.css",
+        "status": 200
+      },
+      {
+        "name": "scenario-ui.css",
+        "status": 200
+      },
+      {
+        "name": "scenario-world.css",
+        "status": 200
+      },
+      {
+        "name": "treasure-effects-ui.css",
+        "status": 200
+      },
+      {
+        "name": "graphics-upgrade.css",
+        "status": 200
+      },
+      {
+        "name": "growth-v9.css",
+        "status": 200
+      },
+      {
+        "name": "village-identity.css",
+        "status": 200
+      },
+      {
+        "name": "release-info.css",
+        "status": 200
+      },
+      {
+        "name": "learning-v10.css",
+        "status": 200
+      },
+      {
+        "name": "class-access.css",
+        "status": 200
+      },
+      {
+        "name": "student-presence.css",
+        "status": 200
+      },
+      {
+        "name": "photo-face-editor.css",
+        "status": 200
+      },
+      {
+        "name": "rebirth.css",
+        "status": 200
+      },
+      {
+        "name": "browser-compat.css",
+        "status": 200
+      },
+      {
+        "name": "release-info.mjs",
+        "status": 200
+      },
+      {
+        "name": "app.mjs",
+        "status": 200
+      }
+    ],
+    "applicationTables": [
+      "challenges",
+      "class_atlas_maps",
+      "class_atlas_slots",
+      "nation_histories",
+      "players",
+      "reactions",
+      "resource_gifts",
+      "rooms",
+      "sessions",
+      "social_requests",
+      "student_presence",
+      "trade_offers"
+    ],
+    "foreignKeyErrors": 0,
+    "allSyntheticNationJsonParsed": true,
+    "applicationTableCount": 12
+  },
+  "automatedTests": {
+    "suite": "civ-engine, SQLite server, dialog compatibility",
+    "passed": 120,
+    "failed": 0
+  },
+  "newEmptyDatabaseSchema": {
+    "validated": true,
+    "tables": [
+      "challenges",
+      "class_atlas_maps",
+      "class_atlas_slots",
+      "nation_histories",
+      "players",
+      "reactions",
+      "resource_gifts",
+      "rooms",
+      "sessions",
+      "social_requests",
+      "student_presence",
+      "trade_offers"
+    ],
+    "tableCount": 12,
+    "allTablesEmpty": true,
+    "integrityCheck": "ok"
+  },
+  "historicalMigrationSanitized": true,
+  "validationLimits": [
+    "No actual jitda account import, platform build or deployment test.",
+    "Local Node test server uses a synthetic SQLite and does not prove another platform provides this backend.",
+    "Full framework dependencies were not reinstalled and a new platform build was not run."
+  ],
+  "staticSecretAndHistoricalIdentityScan": {
+    "passed": true,
+    "findings": 0,
+    "scope": "known provider-secret formats, private keys, and known historic class identifiers; runtime data directories excluded by construction"
+  }
+}

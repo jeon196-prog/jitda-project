@@ -1,0 +1,218 @@
+/* The classroom atlas is one shared sea. Every island uses the same SVG
+   viewport; its land, not its card, scales with the real side length. */
+body.game-playing .game-window .world-atlas-screen {
+  padding:24px 25px 28px;
+  --atlas-ink:#294f47;
+  --atlas-gold:#bb9957;
+}
+.world-atlas-screen .atlas-heading { display:flex;align-items:center;justify-content:space-between;gap:15px;margin-bottom:18px; }
+.world-atlas-screen .atlas-eyebrow { display:block;color:#8a754d;font-size:10px;font-weight:800;letter-spacing:1.5px; }
+body.game-playing .game-window .world-atlas-screen h1 { margin:6px 0 4px;color:#305647;font-family:var(--serif);font-size:30px;font-weight:800;line-height:1.35;letter-spacing:-.6px;text-shadow:0 1px #fff9e8; }
+.world-atlas-screen .atlas-heading p { margin:0;color:#727562;font-size:12px; }
+.world-atlas-screen .atlas-heading-actions { display:flex;align-items:center;justify-content:flex-end;gap:10px;flex-shrink:0; }
+.world-atlas-screen .atlas-density-switch { display:flex;gap:3px;padding:3px;border:1px solid #b6a16f;border-radius:8px;background:#d8cba66e;box-shadow:inset 0 1px 3px #85734721,0 1px #fff7de; }
+.world-atlas-screen .atlas-density-switch button { min-height:33px;padding:6px 11px;border:1px solid transparent;border-radius:5px;background:transparent;color:#857750;font-size:10px;font-weight:800;white-space:nowrap;cursor:pointer; }
+.world-atlas-screen .atlas-density-switch button[aria-pressed="true"] { border-color:#58734f;background:linear-gradient(#527752,#365b42);color:#fff0bf;box-shadow:inset 0 1px #c4d28b33,0 2px 2px #71613d22; }
+.world-atlas-screen .atlas-density-switch button:hover:not([aria-pressed="true"]) { background:#f8edcc8c;color:#456147; }
+.world-atlas-screen .atlas-compact-area { display:none; }
+.world-atlas-screen .atlas-control { display:inline-flex;flex-shrink:0;align-items:center;justify-content:center;gap:7px;min-height:41px;padding:9px 13px;border:1px solid #b39a61;border-radius:7px;color:#47604a;background:linear-gradient(#fff7dc,#e6d8b0);box-shadow:inset 0 1px #fffdf0,0 3px 0 #bcaa80,0 4px 8px #584a2e18;font-size:11px;font-weight:800;cursor:pointer; }
+.world-atlas-screen .atlas-control:hover:not(:disabled) { background:linear-gradient(#fff9e1,#f2e3b8);transform:translateY(-1px); }
+.world-atlas-screen .atlas-control:disabled { opacity:.65;cursor:wait; }
+.world-atlas-screen .atlas-control svg { width:21px;height:21px;flex-shrink:0; }
+.world-atlas-screen .atlas-demo-note { display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px;padding:10px 13px;border:1px solid #c9ba8a;border-radius:7px;background:#fbf2d9;color:#766b4b;font-size:11px;line-height:1.65; }
+.world-atlas-screen .atlas-demo-note button { padding:3px 0;flex-shrink:0;border:0;border-bottom:1px solid #9c9a68;color:#476b50;background:transparent;font-size:11px;font-weight:800;cursor:pointer; }
+.world-atlas-screen .atlas-status { display:flex;align-items:center;gap:12px;margin:0 0 14px;padding:12px 14px;background:#e5ebd9;border:1px solid #b9c6a7;border-radius:8px;color:#597360;font-size:12px;line-height:1.6; }
+.world-atlas-screen .atlas-status>span { flex-shrink:0; }
+.world-atlas-screen .atlas-status p { margin:0;overflow-wrap:anywhere; }
+.world-atlas-screen .atlas-status small { display:block;margin-top:2px;font-size:10px; }
+.world-atlas-screen .atlas-status .atlas-control { margin-left:auto; }
+.world-atlas-screen .atlas-error { color:#856044;background:#f3e5c9;border-color:#d1b686; }
+.world-atlas-screen .atlas-error strong { display:block;margin-bottom:3px;font-size:12px; }
+.world-atlas-screen .atlas-loading>span { animation:atlasCompassTurn 5s linear infinite; }
+.world-atlas-screen .atlas-map-frame { overflow:hidden;border:1px solid #a28c59;border-radius:10px;background:#ebd8ac;box-shadow:0 3px 0 #b5a073,inset 0 0 0 3px #f9ebc7,0 8px 23px #6651311a; }
+.world-atlas-screen .atlas-map-caption { display:flex;align-items:center;flex-wrap:wrap;gap:8px 19px;min-height:43px;padding:9px 17px;border-bottom:3px double #a28f61;background:linear-gradient(110deg,#e9dbb4,#f7edce 48%,#e9dbb4);color:#706b4e;font-size:10px; }
+.world-atlas-screen .atlas-map-caption>span { display:flex;align-items:center;gap:4px; }
+.world-atlas-screen .atlas-map-caption>span:first-child { margin-right:auto;color:#385b49;font-size:12px; }
+.world-atlas-screen .atlas-map-caption strong { font-family:var(--serif);font-size:18px;line-height:1; }
+.world-atlas-screen .atlas-map-caption b { font-weight:800;color:#58634b; }
+.world-atlas-screen .atlas-map-caption svg { margin-right:3px; }
+.world-atlas-screen .atlas-sea { position:relative;isolation:isolate;min-height:340px;padding:58px 12px 26px;overflow:hidden;background-color:#84b7b6;background-image:radial-gradient(ellipse at 12% 0,#d2e1bd66 0,transparent 32%),radial-gradient(ellipse at 100% 50%,#3a8e9a42 0,transparent 46%),repeating-linear-gradient(30deg,transparent 0 77px,#def0d312 78px,transparent 79px 156px),repeating-linear-gradient(150deg,transparent 0 77px,#def0d312 78px,transparent 79px 156px);box-shadow:inset 0 0 30px #32687535; }
+.world-atlas-screen .atlas-sea::before { content:"";position:absolute;inset:9px;z-index:-1;pointer-events:none;border:1px solid #dfebc85c;outline:1px solid #477f7f35;outline-offset:5px;border-radius:2px; }
+.world-atlas-screen .atlas-sea::after { content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;background-image:radial-gradient(ellipse at center,transparent 0 41%,#d9eedb40 43% 45%,transparent 47%);background-size:43px 11px;mask-image:linear-gradient(110deg,#0008,transparent 25%,transparent 70%,#0007);opacity:.6; }
+.world-atlas-screen .atlas-sea-compass { position:absolute;left:25px;top:15px;display:flex;align-items:center;gap:6px;color:#ecedc7;opacity:.85;pointer-events:none; }
+.world-atlas-screen .atlas-sea-compass svg { width:48px;height:48px; }
+.world-atlas-screen .atlas-sea-compass span { color:#356a6a;font-family:var(--serif);font-size:12px;font-weight:700;letter-spacing:4px; }
+.world-atlas-screen .atlas-skiff { position:absolute;z-index:-1;width:62px;pointer-events:none;opacity:.8; }
+.world-atlas-screen .atlas-skiff-one { right:21px;top:9px;transform:rotate(-12deg); }
+.world-atlas-screen .atlas-skiff-two { left:14px;bottom:18px;width:44px;transform:rotate(13deg);opacity:.6; }
+.world-atlas-screen .atlas-skiff svg { display:block;width:100%;height:auto; }
+.world-atlas-screen .atlas-islands { position:relative;display:grid;grid-template-columns:repeat(auto-fit,minmax(168px,1fr));gap:20px 3px;align-items:start;justify-content:center;margin:3px auto 25px; }
+.world-atlas-screen .atlas-few-islands { display:flex;flex-wrap:wrap;justify-content:center;gap:16px;min-height:264px;align-items:center; }
+.world-atlas-screen .atlas-few-islands .atlas-nation { width:220px;flex:0 1 220px; }
+body.game-playing .game-window .world-atlas-screen .atlas-nation { position:relative;display:flex;flex-direction:column;align-items:center;width:100%;min-width:0;margin:0;padding:11px 0 0;border:0;border-radius:9px;background:transparent;color:#284f47;font:inherit;text-align:center;box-shadow:none;cursor:pointer;isolation:isolate;-webkit-tap-highlight-color:transparent; }
+.world-atlas-screen .atlas-nation::before { content:"";position:absolute;inset:3px 4px -5px;z-index:-1;border:1px solid transparent;border-radius:40% 40% 14px 14px;background:transparent;transition:background .2s,border-color .2s; }
+.world-atlas-screen .atlas-nation:hover::before,.world-atlas-screen .atlas-nation:focus-visible::before { background:linear-gradient(transparent,#f2f1c719);border-color:#eff1ca5c; }
+body.game-playing .game-window .world-atlas-screen .atlas-nation:focus-visible { outline:3px solid #fff1a6;outline-offset:4px;box-shadow:0 0 0 6px #2b656163; }
+.world-atlas-screen .atlas-era-label { display:flex;align-items:center;justify-content:center;gap:5px;max-width:95%;min-height:20px;padding:3px 9px;color:#275953;background:#dcedcf7a;border:1px solid #d9e4bd6b;border-radius:20px;font-size:9px;font-weight:800;line-height:1.3;word-break:keep-all; }
+.world-atlas-screen .atlas-era-label i { display:block;width:4px;height:4px;border-radius:1px;background:#7a985f;transform:rotate(45deg); }
+.world-atlas-screen .atlas-island-svg { display:block;width:100%;height:auto;max-width:240px;margin:-2px 0 -18px;overflow:visible;filter:drop-shadow(0 5px 4px #30656812);transition:transform .24s,filter .24s; }
+.world-atlas-screen .atlas-nation:hover .atlas-island-svg { transform:translateY(-4px);filter:drop-shadow(0 8px 5px #30656825); }
+.world-atlas-screen .atlas-nation:hover .atlas-ground { stroke:#fff2b2;stroke-width:3; }
+.world-atlas-screen .atlas-name-plaque { position:relative;display:flex;flex-direction:column;gap:3px;width:calc(100% - 12px);max-width:208px;min-height:90px;padding:9px 9px 8px;border:1px solid #b6a574;border-radius:6px;background:linear-gradient(100deg,#e5d9b5,#faf2d5 45%,#e9ddba);box-shadow:inset 0 1px #fffae7,inset 0 0 0 3px #f9ecc433,0 3px 0 #7b8d6b8f,0 5px 10px #2e626229; }
+.world-atlas-screen .atlas-name-plaque::before,.world-atlas-screen .atlas-name-plaque::after { content:"";position:absolute;top:6px;width:3px;height:3px;border-radius:50%;background:#b89c62;box-shadow:inset 0 1px #fff5c8; }
+.world-atlas-screen .atlas-name-plaque::before { left:6px; }.world-atlas-screen .atlas-name-plaque::after { right:6px; }
+.world-atlas-screen .atlas-nation-name { display:block;margin:0 0 1px;padding:0 4px;line-height:1.45; }
+.world-atlas-screen .atlas-nation-name strong { display:block;font-family:var(--serif);font-size:15px;font-weight:800;overflow-wrap:anywhere; }
+.world-atlas-screen .atlas-own-seal { position:absolute;left:50%;top:-10px;display:block;transform:translateX(-50%);padding:2px 9px;border:1px solid #b39448;border-radius:4px;background:linear-gradient(#f6dea2,#e0c179);color:#536343;box-shadow:0 1px 2px #365d442e;font-size:8px;font-weight:800;line-height:1.3;white-space:nowrap; }
+.world-atlas-screen .is-own .atlas-name-plaque { border-color:#b59a55;box-shadow:inset 0 0 0 2px #e8d491,0 3px 0 #7b8d6b8f,0 5px 10px #2e626229; }
+.world-atlas-screen .atlas-owner { color:#8a8163;font-size:9px;line-height:1.3;overflow-wrap:anywhere; }
+.world-atlas-screen .atlas-nation-facts { display:flex;align-items:center;justify-content:center;gap:11px;margin:5px 0 0;color:#5a7157;font-size:10px;line-height:1.4; }
+.world-atlas-screen .atlas-nation-facts>span { display:inline-flex;align-items:center;justify-content:center;gap:3px; }
+.world-atlas-screen .atlas-nation-facts svg { width:14px;height:14px;opacity:.9; }
+.world-atlas-screen .atlas-nation-facts b { color:#41644f;font-size:11px;font-weight:800; }
+.world-atlas-screen .atlas-treasure-facts { display:flex;align-items:center;justify-content:center;gap:4px;flex-wrap:wrap;padding-top:4px;margin-top:3px;border-top:1px solid #c5b88a6b;color:#928362;font-size:9px;line-height:1.5; }
+.world-atlas-screen .atlas-treasure-facts b { color:#88733e;font-weight:800; }
+.world-atlas-screen .atlas-treasure-facts i { margin:0 2px;color:#b8a56f;font-style:normal; }
+.world-atlas-screen .atlas-visit-cue { margin-left:auto;color:#617456;font-size:8px;font-weight:800;white-space:nowrap; }
+.world-atlas-screen .atlas-sea-note { position:relative;text-align:center;color:#376862;font-size:10px;font-weight:700;letter-spacing:.1px; }
+.world-atlas-screen .atlas-sea-note span { margin-right:5px;color:#dfebc2; }
+.world-atlas-screen .atlas-map-foot { display:flex;align-items:center;gap:14px;padding:9px 14px;border-top:3px double #b09a6b;color:#8a7d59;font-size:9px;line-height:1.5; }
+.world-atlas-screen .atlas-map-foot>span { display:flex;align-items:center;gap:4px;flex-shrink:0;color:#746b48;font-weight:800; }
+.world-atlas-screen .atlas-map-foot p { margin:0 0 0 auto; }
+.world-atlas-screen .atlas-own-key { display:inline-block;width:10px;height:10px;background:#a8ba78;border:2px solid #f4da8f;box-shadow:0 0 0 1px #b49b5b;transform:rotate(45deg) scale(.72); }
+.world-atlas-screen .atlas-empty { position:relative;display:flex;min-height:224px;max-width:420px;margin:auto;padding:12px 20px 28px;flex-direction:column;align-items:center;text-align:center;color:#346762; }
+.world-atlas-screen .atlas-empty>svg { width:84px;height:84px;color:#e7e9b8;opacity:.8; }
+.world-atlas-screen .atlas-empty>strong { margin-top:11px;font-family:var(--serif);font-size:19px; }
+.world-atlas-screen .atlas-empty>p { margin:9px 0 0;color:#44746c;font-size:11px;line-height:1.9;word-break:keep-all; }
+.world-atlas-screen .atlas-empty .atlas-control { margin-top:17px; }
+.world-atlas-screen .atlas-legend { margin-top:15px;border:1px solid #cbbb90;border-radius:8px;background:#f2e8cc;box-shadow:inset 0 1px #fffae5; }
+.world-atlas-screen .atlas-legend summary { display:flex;align-items:center;justify-content:space-between;gap:15px;min-height:47px;padding:10px 14px;color:#4f674e;font-size:11px;font-weight:800;list-style:none;cursor:pointer; }
+.world-atlas-screen .atlas-legend summary::-webkit-details-marker { display:none; }
+.world-atlas-screen .atlas-legend summary>span { display:flex;align-items:center;gap:6px; }
+.world-atlas-screen .atlas-legend summary>span:last-child { color:#958565;font-size:10px;font-weight:600; }
+.world-atlas-screen .atlas-legend summary b { margin-left:4px;font-size:17px;font-weight:400;transition:transform .2s; }
+.world-atlas-screen .atlas-legend[open] summary b { transform:rotate(45deg); }
+.world-atlas-screen .atlas-legend summary:focus-visible { outline:3px solid #be9b50;outline-offset:2px;border-radius:7px; }
+.world-atlas-screen .atlas-legend-body { display:grid;grid-template-columns:1fr 1.1fr;gap:24px;padding:7px 18px 17px;border-top:1px solid #cbbb9059; }
+body.game-playing .game-window .world-atlas-screen .atlas-legend h3 { margin:8px 0 7px;color:#617153;font-size:11px;font-weight:800; }
+.world-atlas-screen .atlas-land-comparison { display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:3px; }
+.world-atlas-screen .atlas-land-comparison>div { display:flex;flex-direction:column;align-items:center; }
+.world-atlas-screen .atlas-land-comparison svg { display:block;width:100%;max-width:86px;height:50px; }
+.world-atlas-screen .atlas-land-comparison strong { margin-top:1px;color:#65764f;font-size:10px;font-weight:800; }
+.world-atlas-screen .atlas-land-comparison span { margin-top:3px;color:#9b8a61;font-size:9px; }
+.world-atlas-screen .atlas-era-examples { display:flex;justify-content:space-around;gap:5px; }
+.world-atlas-screen .atlas-era-examples>div { display:flex;flex-direction:column;align-items:center;min-width:0; }
+.world-atlas-screen .atlas-era-examples svg { width:58px;height:57px; }
+.world-atlas-screen .atlas-era-examples span { color:#7b7a55;font-size:9px;line-height:1.4; }
+.world-atlas-screen .atlas-era-legend p { margin:8px 0 0;color:#938466;font-size:9px;line-height:1.7;word-break:keep-all; }
+@keyframes atlasCompassTurn { to { transform:rotate(360deg); } }
+@media(min-width:1150px) {
+  .world-atlas-screen .atlas-islands:not(.atlas-few-islands) { grid-template-columns:repeat(5,minmax(0,1fr)); }
+}
+@media(max-width:700px) {
+  body.game-playing .game-window .world-atlas-screen { padding:17px 12px 22px; }
+  .world-atlas-screen .atlas-heading { align-items:flex-start;gap:7px;margin-bottom:13px; }
+  body.game-playing .game-window .world-atlas-screen h1 { margin-top:6px;font-size:23px; }
+  .world-atlas-screen .atlas-eyebrow { font-size:8px;letter-spacing:.7px; }
+  .world-atlas-screen .atlas-heading p { font-size:10px; }
+  .world-atlas-screen .atlas-control { min-height:39px;gap:4px;padding:8px 9px;font-size:9px; }
+  .world-atlas-screen .atlas-control svg { width:19px;height:19px; }
+  .world-atlas-screen .atlas-heading>.atlas-control { margin-top:11px; }
+  .world-atlas-screen .atlas-demo-note { flex-direction:column;align-items:flex-start;gap:4px;font-size:10px;padding:8px 10px; }
+  .world-atlas-screen .atlas-demo-note button { font-size:10px; }
+  .world-atlas-screen .atlas-status { gap:8px;padding:10px;font-size:10px; }
+  .world-atlas-screen .atlas-error { flex-wrap:wrap; }
+  .world-atlas-screen .atlas-error>div { flex:1;min-width:170px; }
+  .world-atlas-screen .atlas-error strong { font-size:11px; }
+  .world-atlas-screen .atlas-map-caption { min-height:40px;gap:5px 7px;padding:8px 9px;font-size:8px; }
+  .world-atlas-screen .atlas-map-caption>span:first-child { width:100%;font-size:10px; }
+  .world-atlas-screen .atlas-map-caption strong { font-size:16px; }
+  .world-atlas-screen .atlas-map-caption svg { width:17px;height:17px; }
+  .world-atlas-screen .atlas-map-caption>span { gap:3px; }
+  .world-atlas-screen .atlas-sea { padding:52px 5px 20px; }
+  .world-atlas-screen .atlas-sea-compass { top:9px;left:12px;gap:4px; }
+  .world-atlas-screen .atlas-sea-compass svg { width:38px;height:38px; }
+  .world-atlas-screen .atlas-sea-compass span { font-size:10px;letter-spacing:2px; }
+  .world-atlas-screen .atlas-skiff-one { width:46px;top:2px;right:13px; }
+  .world-atlas-screen .atlas-islands { grid-template-columns:repeat(2,minmax(0,1fr));gap:19px 0;margin-bottom:21px; }
+  .world-atlas-screen .atlas-few-islands { display:grid;min-height:0; }
+  .world-atlas-screen .atlas-few-islands:has(.atlas-nation:only-child) { display:flex;min-height:265px; }
+  .world-atlas-screen .atlas-few-islands .atlas-nation { width:100%;flex-basis:210px; }
+  body.game-playing .game-window .world-atlas-screen .atlas-nation { padding-top:8px; }
+  .world-atlas-screen .atlas-island-svg { margin-top:0;margin-bottom:-11px; }
+  .world-atlas-screen .atlas-era-label { min-height:18px;padding:3px 5px;font-size:8px;gap:4px; }
+  .world-atlas-screen .atlas-name-plaque { width:calc(100% - 5px);min-height:97px;padding:9px 5px 6px;gap:3px; }
+  .world-atlas-screen .atlas-nation-name strong { font-size:12px;line-height:1.4; }
+  .world-atlas-screen .atlas-owner { font-size:8px; }
+  .world-atlas-screen .atlas-own-seal { padding:2px 6px;font-size:7px;top:-9px; }
+  .world-atlas-screen .atlas-nation-facts { gap:5px;margin-top:3px;font-size:8px; }
+  .world-atlas-screen .atlas-nation-facts>span { gap:2px; }
+  .world-atlas-screen .atlas-nation-facts svg { width:12px;height:12px; }
+  .world-atlas-screen .atlas-nation-facts b { font-size:9px; }
+  .world-atlas-screen .atlas-treasure-facts { gap:3px;font-size:8px;padding-top:4px; }
+  .world-atlas-screen .atlas-visit-cue { display:block;width:100%;margin:1px 0 0;font-size:8px;text-align:right; }
+  .world-atlas-screen .atlas-sea-note { max-width:235px;margin:auto;font-size:9px;line-height:1.7; }
+  .world-atlas-screen .atlas-map-foot { align-items:flex-start;gap:8px;padding:8px 9px;font-size:8px; }
+  .world-atlas-screen .atlas-map-foot p { word-break:keep-all; }
+  .world-atlas-screen .atlas-legend { margin-top:12px; }
+  .world-atlas-screen .atlas-legend summary { gap:8px;padding:8px 10px;font-size:10px; }
+  .world-atlas-screen .atlas-legend summary>span:last-child { max-width:135px;font-size:8px; }
+  .world-atlas-screen .atlas-legend-body { grid-template-columns:1fr;gap:12px;padding:7px 12px 15px; }
+  .world-atlas-screen .atlas-era-legend { padding-top:8px;border-top:1px solid #cbbb9059; }
+  .world-atlas-screen .atlas-era-examples svg { width:60px;height:60px; }
+  .world-atlas-screen .atlas-empty { padding-left:13px;padding-right:13px; }
+  .world-atlas-screen .atlas-empty>strong { font-size:17px; }
+}
+@media(prefers-reduced-motion:reduce) {
+  .world-atlas-screen .atlas-loading>span { animation:none; }
+  .world-atlas-screen .atlas-island-svg,.world-atlas-screen .atlas-nation::before,.world-atlas-screen .atlas-legend summary b { transition:none; }
+}
+
+/* Overview keeps a common miniature scale across the class, with small map
+   labels instead of inventory plaques. The underlying island SVG is identical. */
+body.game-playing .game-window .world-atlas-screen.atlas-overview { padding-top:18px; }
+.world-atlas-screen.atlas-overview .atlas-heading { margin-bottom:12px; }
+body.game-playing .game-window .world-atlas-screen.atlas-overview h1 { margin:4px 0 3px;font-size:26px; }
+.world-atlas-screen.atlas-overview .atlas-heading p { font-size:11px; }
+.world-atlas-screen.atlas-overview .atlas-map-caption { min-height:35px;padding-top:6px;padding-bottom:6px; }
+.world-atlas-screen.atlas-overview .atlas-sea { min-height:0;padding:37px 12px 13px; }
+.world-atlas-screen.atlas-overview .atlas-sea-compass { top:5px;left:20px; }
+.world-atlas-screen.atlas-overview .atlas-sea-compass svg { width:34px;height:34px; }
+.world-atlas-screen.atlas-overview .atlas-sea-compass span { font-size:10px;letter-spacing:3px; }
+.world-atlas-screen.atlas-overview .atlas-skiff-one { top:-5px;width:46px; }
+.world-atlas-screen.atlas-overview .atlas-islands:not(.atlas-few-islands) { grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:9px 3px;margin:1px auto 12px; }
+body.game-playing .game-window .world-atlas-screen.atlas-overview .atlas-nation { padding:2px 0 0; }
+.world-atlas-screen.atlas-overview .atlas-era-label { min-height:15px;padding:2px 6px;gap:4px;font-size:8px;line-height:1.3; }
+.world-atlas-screen.atlas-overview .atlas-island-svg { max-width:132px;margin:-6px 0 -11px; }
+.world-atlas-screen.atlas-overview .atlas-name-plaque { display:flex;gap:2px;width:calc(100% - 5px);max-width:145px;min-height:30px;padding:0;border:0;border-radius:3px;background:transparent;box-shadow:none; }
+.world-atlas-screen.atlas-overview .atlas-name-plaque::before,.world-atlas-screen.atlas-overview .atlas-name-plaque::after { display:none; }
+.world-atlas-screen.atlas-overview .atlas-nation-name { display:flex;justify-content:center;align-items:center;gap:3px;margin:0;padding:0 2px;min-width:0; }
+.world-atlas-screen.atlas-overview .atlas-nation-name strong { min-width:0;overflow:hidden;white-space:nowrap;text-overflow:ellipsis;color:#264f45;font-size:11px;line-height:1.45;text-shadow:0 1px #d8e9cf8c; }
+.world-atlas-screen.atlas-overview .atlas-own-seal { position:static;flex-shrink:0;transform:none;padding:2px 3px;font-size:6px;line-height:1;box-shadow:0 1px 2px #365d442e; }
+.world-atlas-screen.atlas-overview .atlas-compact-area { display:block;color:#466f61;font-size:9px;line-height:1.3;text-shadow:0 1px #c9debd55; }
+.world-atlas-screen.atlas-overview .atlas-compact-area b { margin-right:2px;color:#355f50;font-weight:800; }
+.world-atlas-screen.atlas-overview .atlas-owner,.world-atlas-screen.atlas-overview .atlas-nation-facts,.world-atlas-screen.atlas-overview .atlas-treasure-facts { display:none; }
+.world-atlas-screen.atlas-overview .atlas-few-islands { min-height:170px;gap:12px;margin-bottom:12px; }
+.world-atlas-screen.atlas-overview .atlas-few-islands .atlas-nation { flex-basis:155px;max-width:155px; }
+.world-atlas-screen.atlas-overview .atlas-map-foot { padding-top:7px;padding-bottom:7px; }
+.world-atlas-screen.atlas-overview .atlas-sea-note { font-size:9px; }
+@media(min-width:900px) {
+  .world-atlas-screen.atlas-overview .atlas-islands:not(.atlas-few-islands) { grid-template-columns:repeat(7,minmax(0,1fr)); }
+}
+@media(max-width:700px) {
+  .world-atlas-screen .atlas-heading { flex-wrap:wrap; }
+  .world-atlas-screen .atlas-heading-actions { width:100%;justify-content:space-between;gap:8px;margin-top:3px; }
+  .world-atlas-screen .atlas-density-switch button { min-height:33px;padding:6px 10px;font-size:10px; }
+  body.game-playing .game-window .world-atlas-screen.atlas-overview { padding-top:15px; }
+  body.game-playing .game-window .world-atlas-screen.atlas-overview h1 { font-size:23px; }
+  .world-atlas-screen.atlas-overview .atlas-heading p { font-size:10px; }
+  .world-atlas-screen.atlas-overview .atlas-sea { padding:39px 5px 16px; }
+  .world-atlas-screen.atlas-overview .atlas-sea-compass { top:5px;left:12px; }
+  .world-atlas-screen.atlas-overview .atlas-islands:not(.atlas-few-islands) { grid-template-columns:repeat(2,minmax(0,1fr));gap:15px 2px; }
+  .world-atlas-screen.atlas-overview .atlas-island-svg { max-width:135px;margin-top:-4px; }
+  .world-atlas-screen.atlas-overview .atlas-nation-name strong { font-size:12px; }
+  .world-atlas-screen.atlas-overview .atlas-compact-area { font-size:10px; }
+  .world-atlas-screen.atlas-overview .atlas-few-islands { min-height:0; }
+  .world-atlas-screen.atlas-overview .atlas-few-islands:has(.atlas-nation:only-child) { min-height:165px; }
+  .world-atlas-screen.atlas-overview .atlas-few-islands .atlas-nation { max-width:none; }
+}

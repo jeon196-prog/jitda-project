@@ -1,0 +1,23 @@
+/* The exhibition is part of the SVG village, independent of the HUD panels. */
+.world-exhibition{isolation:isolate}
+.world-exhibit.is-interactive{cursor:pointer;outline:none}
+.world-exhibit.is-read-only{pointer-events:none}
+.world-exhibit.is-interactive .exhibit-hit-area{pointer-events:all}
+.world-exhibit .exhibit-selection-ring{transition:opacity .14s ease}
+.world-exhibit .exhibited-artifact{transition:filter .14s ease}
+.world-exhibit .exhibit-nameplate{transition:fill .14s ease,stroke .14s ease}
+.world-exhibit.is-interactive:hover .exhibit-selection-ring,
+.world-exhibit.is-interactive:focus-visible .exhibit-selection-ring{opacity:1}
+.world-exhibit.is-interactive:hover .exhibit-nameplate,
+.world-exhibit.is-interactive:focus-visible .exhibit-nameplate{fill:#fff8df;stroke:#e6c772;stroke-width:1.6}
+.world-exhibit.is-interactive:hover .exhibited-artifact,
+.world-exhibit.is-interactive:focus-visible .exhibited-artifact{filter:brightness(1.12)}
+.world-exhibit.is-interactive:active .exhibit-nameplate{fill:#e5d3a6}
+.world-exhibit.is-empty .exhibit-hit-area{fill:#d9e1bf;fill-opacity:0}
+.world-exhibit.is-empty.is-interactive:hover .exhibit-hit-area{fill-opacity:.12}
+.world-exhibition text{user-select:none}
+@media(prefers-reduced-motion:reduce){
+  .world-exhibit .exhibit-selection-ring,
+  .world-exhibit .exhibited-artifact,
+  .world-exhibit .exhibit-nameplate{transition:none}
+}

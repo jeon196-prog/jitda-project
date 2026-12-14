@@ -1,0 +1,104 @@
+.avatar-preview-svg { display:block; max-width:100%; height:auto; overflow:visible; }
+.avatar-art { stroke-linejoin:round; stroke-linecap:round; }
+.avatar-art-v2 { shape-rendering:geometricPrecision; }
+.cosmetic-item-art { display:block; height:auto; max-width:100%; overflow:visible; }
+.avatar-cosmetic-outfit,.avatar-cosmetic-accessory,.cosmetic-companion { shape-rendering:geometricPrecision; }
+.avatar-cosmetic-accessory { filter:drop-shadow(0 .5px 0 #493d2925); }
+.crowd-companion { cursor:default; pointer-events:none; }
+.crowd-companion .companion-body { animation:var(--walk-body) var(--walk-duration) ease-in-out var(--walk-delay) infinite; transform-origin:0 0; }
+.crowd-companion .companion-leg { animation:var(--walk-limb) var(--walk-duration) ease-in-out var(--walk-delay) infinite; transform-box:fill-box; transform-origin:50% 0; }
+.crowd-companion .companion-leg-front { --limb-swing:3; }
+.crowd-companion .companion-leg-rear { --limb-swing:-3; }
+.crowd-companion .companion-tail { animation:var(--walk-limb) var(--walk-duration) ease-in-out var(--walk-delay) infinite; --limb-swing:.7; transform-origin:-10px -10px; }
+.crowd-home:hover .crowd-companion,.crowd-home:hover .crowd-companion *,
+.crowd-home:focus-within .crowd-companion,.crowd-home:focus-within .crowd-companion * { animation-play-state:paused!important; }
+.crowd-paused .companion-body,.crowd-paused .companion-leg,.crowd-paused .companion-tail,
+.show-grid .companion-body,.show-grid .companion-leg,.show-grid .companion-tail,
+.village-motion.paused .companion-body,.village-motion.paused .companion-leg,.village-motion.paused .companion-tail { animation-play-state:paused!important; }
+.avatar-preview-v2 .avatar-portrait-medallion { transform-origin:0 -45px; }
+.avatar-preview-v2 .npc-role-prop,.avatar-preview-v2 .avatar-hand-item { filter:drop-shadow(0 1px 0 #3d4c3722); }
+.character-card:hover .avatar-preview-v2,.character-card:focus-visible .avatar-preview-v2 { transform:translateY(-3px) scale(1.025); }
+.character-card .avatar-preview-v2 { transition:transform .18s ease; }
+.crowd-person:hover .avatar-player-ring,.crowd-person:focus .avatar-player-ring { stroke:#ffdda0; stroke-width:2.5; }
+.avatar-walking .avatar-bob { animation:avatar-bob .62s ease-in-out infinite; transform-origin:0 0; }
+.avatar-walking .avatar-leg { transform-box:fill-box; transform-origin:50% 0; animation:avatar-step .62s ease-in-out infinite alternate; }
+.avatar-walking .avatar-leg-right { animation-delay:-.62s; }
+.avatar-walking .avatar-arm-left { transform-box:fill-box; transform-origin:70% 0; animation:avatar-arm .62s ease-in-out infinite alternate; }
+.avatar-walking .avatar-shadow { animation:avatar-shadow .62s ease-in-out infinite; transform-origin:0 0; }
+.crowd-person { offset-distance:0%; offset-anchor:0 0; offset-rotate:0deg; transform-box:view-box; animation:var(--walk-route,village-stroll) var(--walk-duration,18s) linear var(--walk-delay,0s) infinite; cursor:pointer; outline:none; }
+/* A single personal clock keeps feet still during the actual rests. The facing
+   wrapper never contains the name label, so names remain readable on a turn. */
+.crowd-facing { transform:scaleX(var(--walk-facing,1)); transform-box:view-box; transform-origin:0 0; animation:var(--walk-facing-motion) var(--walk-duration) linear var(--walk-delay) infinite; }
+.crowd-person .avatar-walking .avatar-bob { animation:var(--walk-body) var(--walk-duration) ease-in-out var(--walk-delay) infinite; transform-origin:0 0; }
+.crowd-person .avatar-walking .avatar-leg,.crowd-person .avatar-walking .avatar-arm-left { animation:var(--walk-limb) var(--walk-duration) ease-in-out var(--walk-delay) infinite; }
+.crowd-person .avatar-leg-left { --limb-swing:1; }
+.crowd-person .avatar-leg-right { --limb-swing:-1; }
+.crowd-person .avatar-arm-left { --limb-swing:-.6; }
+.crowd-person .avatar-walking .avatar-shadow { animation:var(--walk-shadow) var(--walk-duration) ease-in-out var(--walk-delay) infinite; }
+.crowd-name { opacity:0; transition:opacity .18s ease; pointer-events:none; }
+.crowd-player .crowd-name { opacity:1; }
+.crowd-person:hover .crowd-name,.crowd-person:focus .crowd-name { opacity:1; }
+.v9-crowd-legendary .v9-legend-name { opacity:1; }
+.v9-crowd-legendary .v9-legend-name text { paint-order:stroke; stroke:#fff6d4; stroke-width:.35px; letter-spacing:.1px; }
+.v9-npc-distinction { pointer-events:none; }
+.v9-npc-ground-sigil,.v9-npc-halo { shape-rendering:geometricPrecision; }
+.v9-crowd-legendary:hover .v9-npc-halo,.v9-crowd-legendary:focus .v9-npc-halo { stroke-width:2; }
+.v9-crowd-epic:hover .crowd-name rect,.v9-crowd-rare:hover .crowd-name rect { stroke-width:1.5; }
+.crowd-person:hover,.crowd-person:focus,.crowd-paused { animation-play-state:paused; }
+.crowd-person:hover .avatar-bob,.crowd-person:focus .avatar-bob,.crowd-paused .avatar-bob,
+.crowd-person:hover .avatar-leg,.crowd-person:focus .avatar-leg,.crowd-paused .avatar-leg,
+.crowd-person:hover .avatar-arm,.crowd-person:focus .avatar-arm,.crowd-paused .avatar-arm,
+.crowd-person:hover .avatar-shadow,.crowd-person:focus .avatar-shadow,.crowd-paused .avatar-shadow { animation-play-state:paused; }
+.crowd-person:hover .crowd-facing,.crowd-person:focus .crowd-facing,.crowd-paused .crowd-facing { animation-play-state:paused; }
+.crowd-person:focus .avatar-shadow { stroke:#fbf5d3; stroke-width:3; }
+.show-grid .village-crowd { pointer-events:none; opacity:.5; }
+.show-grid .crowd-person,.show-grid .avatar-bob,.show-grid .avatar-leg,.show-grid .avatar-arm,.show-grid .avatar-shadow { animation-play-state:paused; }
+.show-grid .crowd-facing { animation-play-state:paused; }
+.village-motion.paused .crowd-person,.village-motion.paused .avatar-bob,.village-motion.paused .avatar-leg,.village-motion.paused .avatar-arm,.village-motion.paused .avatar-shadow { animation-play-state:paused!important; }
+.village-motion.paused .crowd-facing { animation-play-state:paused!important; }
+.avatar-editor-grid { display:grid; grid-template-columns:minmax(180px,.75fr) minmax(260px,1.25fr); gap:26px; align-items:start; }
+.avatar-preview-card { position:sticky; top:12px; text-align:center; border:1px solid #dfe5cc; border-radius:25px; padding:24px 18px 18px; background:linear-gradient(145deg,#f8f8e9,#e9f0de); }
+.avatar-preview-card .avatar-preview-svg { margin:0 auto; width:210px; max-height:280px; }
+.avatar-preview-card h3 { margin:12px 0 5px; font-size:20px; color:#42614a; }
+.avatar-preview-card p { margin:5px 0; font-size:13px; line-height:1.65; color:#78866b; }
+.avatar-preview-card .badge { margin-bottom:8px; }
+.avatar-controls { display:grid; gap:21px; }
+.avatar-option-group { border:0; padding:0; margin:0; }
+.avatar-option-group legend,.avatar-option-label { padding:0; margin:0 0 10px; font-size:13px; font-weight:750; color:#5e7156; }
+.avatar-swatches,.avatar-style-options { display:flex; flex-wrap:wrap; gap:9px; }
+.avatar-swatch { width:36px; height:36px; border:3px solid #fffdf5; box-shadow:0 0 0 1px #dedfce; border-radius:50%; padding:0; cursor:pointer; display:grid; place-items:center; color:#fff; }
+.avatar-swatch.selected,.avatar-swatch[aria-pressed="true"] { box-shadow:0 0 0 2px #6d9063; transform:scale(1.07); }
+.avatar-swatch:focus-visible,.avatar-style-option:focus-visible { outline:3px solid #bbcc8d; outline-offset:3px; }
+.avatar-style-option { border:1px solid #dfe3cf; background:#fffdf4; border-radius:13px; padding:9px 12px; color:#607355; font:inherit; font-size:13px; cursor:pointer; }
+.avatar-style-option.selected,.avatar-style-option[aria-pressed="true"] { background:#e7edd4; border-color:#8ba376; box-shadow:inset 0 0 0 1px #aabc8d; }
+.avatar-era-options { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:8px; }
+.avatar-era-options button { text-align:left; }
+.avatar-era-options button:disabled { opacity:.45; cursor:not-allowed; }
+.avatar-equipment { display:grid; grid-template-columns:1fr 1fr; gap:10px; margin:15px 0; }
+.avatar-equipment-slot { border:1px dashed #c6d4b2; border-radius:15px; padding:13px; background:#fafbee; text-align:center; }
+.avatar-equipment-slot strong { display:block; margin:4px 0; font-size:13px; color:#567049; }
+.avatar-equipment-slot small { font-size:11px; color:#899276; }
+.avatar-equipment-slot .btn { font-size:11px; min-height:30px; padding:5px 8px; margin-top:6px; }
+.avatar-growth-strip { display:flex; justify-content:center; flex-wrap:wrap; gap:7px; padding:12px 0 0; }
+.avatar-growth-strip span { border-radius:9px; background:#fffdf1; padding:5px 8px; font-size:11px; color:#778766; }
+.avatar-profile-inline { display:flex; align-items:center; gap:12px; }
+.avatar-profile-inline .avatar-preview-svg { width:65px; flex-shrink:0; }
+.avatar-profile-inline strong { display:block; color:#536d4b; }
+.avatar-profile-inline small { color:#8a967b; }
+@keyframes village-stroll { from { offset-distance:0%; } to { offset-distance:100%; } }
+@keyframes avatar-bob { 0%,100% { transform:translateY(0); } 50% { transform:translateY(-1.4px); } }
+@keyframes avatar-step { from { transform:rotate(-9deg) translateY(-.4px); } to { transform:rotate(9deg) translateY(.4px); } }
+@keyframes avatar-arm { from { transform:rotate(-7deg); } to { transform:rotate(5deg); } }
+@keyframes avatar-shadow { 0%,100% { opacity:.9; transform:scaleX(1); } 50% { opacity:.7; transform:scaleX(.91); } }
+@media (max-width:650px) {
+  .avatar-editor-grid { grid-template-columns:1fr; gap:20px; }
+  .avatar-preview-card { position:static; padding:14px; }
+  .avatar-preview-card .avatar-preview-svg { width:150px; }
+  .avatar-controls { gap:18px; }
+}
+@media (prefers-reduced-motion:reduce) {
+  .companion-body,.companion-leg,.companion-tail { animation:none!important; }
+  .crowd-person,.crowd-facing,.avatar-walking .avatar-bob,.avatar-walking .avatar-leg,.avatar-walking .avatar-arm,.avatar-walking .avatar-shadow { animation:none!important; }
+  .crowd-person { offset-distance:0%; }
+  .crowd-name,.avatar-swatch,.character-card .avatar-preview-v2 { transition:none; }
+}

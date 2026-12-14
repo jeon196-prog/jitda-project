@@ -1,0 +1,9 @@
+.scenario-world-flags{cursor:pointer;outline:none}
+.scenario-world-flags:hover .scenario-flag-hit,.scenario-world-flags:focus-visible .scenario-flag-hit{fill-opacity:.13;stroke:#ffecad;stroke-width:2}
+.scenario-earned-reward{display:flex;align-items:center;gap:14px;padding:14px;margin:12px 0;border:1px solid var(--reward-accent);border-radius:10px;background:#f5eddb}
+.scenario-earned-reward>svg{width:48px;height:48px;flex:none;color:var(--reward-color);background:#fffcdf;border:1px solid var(--reward-accent);border-radius:50%;padding:8px}
+.scenario-earned-reward strong,.scenario-earned-reward span{display:block;line-height:1.6}
+.scenario-earned-reward strong{color:#355949;font-size:17px}.scenario-earned-reward span{color:#81734f;font-size:13px}
+.world-scenario-title{margin-top:8px;display:inline-flex;align-items:center;gap:5px;padding:4px 8px;color:#e9d69a;background:#345541;border:1px solid #a59e6e;border-radius:5px;font-size:11px;line-height:1.4}
+.world-scenario-title svg{width:17px;height:17px}
+@media(max-width:700px){.world-scenario-title{font-size:10px;max-width:100%;padding:4px 6px}.scenario-earned-reward strong{font-size:15px}}

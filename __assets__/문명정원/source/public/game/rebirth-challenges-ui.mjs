@@ -1,0 +1,8 @@
+import {getRebirthChallenges} from './rebirth-challenges.mjs';
+import {gameIcon} from './game-icons.mjs';
+const esc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+export function rebirthChallengesHTML({nation,data,readOnly=false}){
+ const challenges=getRebirthChallenges(nation,data);
+ if(!challenges[0]?.enabled)return '<section class="rebirth-challenges"><h3>다음 나라에서 만날 도전</h3><p>첫 환생을 마치면 새 나라의 배움·수집·발전으로 기념 장식을 얻는 세 가지 도전이 열려요.</p></section>';
+ return `<section class="rebirth-challenges"><header><span class="eyebrow">계승한 나라만의 새로운 도전</span><h3>새 문명의 발자취</h3><p>보상은 이번 나라에서 한 번씩 받아요. 기념 장식은 다음 환생에도 남습니다.</p></header><div class="rebirth-challenge-grid">${challenges.map(c=>`<article class="rebirth-challenge ${c.claimed?'claimed':''}"><span class="rebirth-challenge-mark" aria-hidden="true">${gameIcon(c.monument==='lantern'?'sparkles':c.monument==='banner'?'flag':'trophy',34)}</span><h4>${esc(c.name)}</h4><p>${esc(c.description)}</p><ul>${c.goals.map(g=>`<li><span>${g.met?'✓':'◇'} ${esc(g.label)}</span><strong>${Math.min(g.current,g.target)+(g.kind==='era'?1:0)} / ${g.target+(g.kind==='era'?1:0)}</strong></li>`).join('')}</ul><div class="rebirth-challenge-rewards"><strong>영구 장식 · ${esc(c.monumentName)}</strong><span>${Object.entries(c.reward).map(([r,n])=>`${esc(data.resources?.[r]?.name||r)} ${n}`).join(' · ')}</span></div>${readOnly?`<span class="badge">${c.claimed?'수령 완료':c.completed?'목표 달성':'도전 중'}</span>`:`<button class="btn ${c.canClaim?'primary':'soft'}" data-action="rebirth-challenge-claim" data-challenge-id="${esc(c.id)}" ${c.canClaim?'':'disabled'}>${c.claimed?'이번 나라에서 수령 완료':c.canClaim?'장식과 보상 받기':'새 나라에서 목표 채우기'}</button>`}</article>`).join('')}</div></section>`;
+}

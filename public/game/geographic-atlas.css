@@ -1,0 +1,80 @@
+/* Only the geographic atlas expands. Every other game window keeps its HUD. */
+.game-frame.atlas-expanded .game-hud,.game-frame.atlas-expanded .game-dock,.game-frame.atlas-expanded .world-hud,.game-frame.atlas-expanded .map-pan { display:none; }
+.game-frame.atlas-expanded .window-atlas { position:fixed;inset:6px;left:6px;right:6px;top:6px;bottom:6px;width:auto;height:auto;min-width:0;min-height:0;max-width:none;max-height:none;transform:none;animation:none;z-index:60;border-radius:10px; }
+.game-frame.atlas-expanded .window-atlas .game-window-bar { flex:0 0 48px;height:48px;min-height:48px;padding:4px 10px 4px 14px; }
+.game-frame.atlas-expanded .window-atlas .window-close { width:44px;height:44px;min-width:44px;min-height:44px;margin-left:auto; }
+.game-frame.atlas-expanded .window-atlas .game-window-scroll { overflow:hidden;min-height:0;flex:1; }
+body.game-playing .game-window .geographic-atlas-screen { display:flex;flex-direction:column;height:100%;min-height:0;padding:0;background:#e9e3c9;color:#34584b;overflow:hidden; }
+.geographic-atlas-screen .geo-heading { display:flex;align-items:center;gap:12px;flex:0 0 39px;min-height:39px;margin:0;padding:3px 14px;border-bottom:1px solid #b8ad83;background:#f1e8cb; }
+.geo-heading>strong { font-family:var(--serif);font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis; }
+.geo-heading>span { color:#7a8061;font-size:11px;white-space:nowrap; }
+.geo-heading>span b { color:#3d644e; }
+body.game-playing .game-window .geo-heading button { margin-left:auto;padding:5px 9px;min-height:30px;border:1px solid #b4aa80;border-radius:5px;background:#fbf1d5;color:#4d6d53;font:700 10px var(--sans,sans-serif);cursor:pointer;white-space:nowrap; }
+.geo-layout { display:flex;position:relative;flex:1;min-height:0;overflow:hidden; }
+.geo-map-shell { display:flex;flex-direction:column;flex:1;min-width:0;min-height:0;background:#8fb8b1;position:relative; }
+.geo-map-toolbar { display:flex;flex:0 0 auto;align-items:center;flex-wrap:wrap;gap:5px;min-height:45px;padding:5px 10px;background:#f8f0d8;border-bottom:1px solid #b7ad84;z-index:5;box-shadow:0 2px 5px #3e64451c; }
+body.game-playing .game-window .geo-map-toolbar button,.geo-country-legend summary { display:inline-flex;align-items:center;justify-content:center;gap:5px;min-height:33px;padding:5px 11px;border:1px solid #b9ae82;border-radius:5px;background:#f9f0d4;color:#45634d;font:700 11px/1.3 var(--sans,sans-serif);cursor:pointer;white-space:nowrap; }
+body.game-playing .game-window .geo-map-toolbar button[aria-pressed=true] { background:#426e54;color:#fff0c8;border-color:#3e654f;box-shadow:inset 0 1px #91aa78; }
+.geo-zoom-controls { display:flex;gap:3px;margin-left:5px; }
+body.game-playing .game-window .geo-zoom-controls button { padding:4px 8px;min-width:32px;font-size:19px;line-height:1; }
+.geo-zoom-value { margin-left:auto;padding:4px 6px;color:#75856a;font-size:10px;white-space:nowrap; }
+.geo-map-viewport { flex:1;min-height:0;position:relative;overflow:hidden;touch-action:none;cursor:grab;outline-offset:-4px; }
+.geo-map-viewport.is-dragging { cursor:grabbing; }
+.geo-map { position:absolute;inset:0;display:block;width:100%;height:100%;user-select:none;-webkit-user-select:none; }
+.geo-place-labels text { text-anchor:middle;fill:#66806c;font-family:var(--serif);font-size:18px;font-weight:700;letter-spacing:4px;paint-order:stroke;stroke:#c6d6b5;stroke-width:5px;stroke-opacity:.45; }
+.geo-place-labels .geo-place-sea { fill:#3e7983;stroke:#a8cfca;font-size:25px;letter-spacing:10px; }
+.geo-country { cursor:pointer;outline:none; }
+.geo-territory { fill:var(--nation-color);fill-opacity:.48;stroke:#fbefcc;stroke-width:2.5;stroke-linejoin:round; }
+.geo-country:hover .geo-territory,.geo-country:focus-visible .geo-territory { fill-opacity:.7;stroke:#fff5c5;stroke-width:4; }
+.geo-country.is-own .geo-territory { stroke:#ffe293;stroke-width:3.5; }
+.geo-country.is-selected .geo-territory { fill-opacity:.75;stroke:#31584b;stroke-width:3.3;filter:drop-shadow(0 2px 1px #fff0ba); }
+.geo-city { cursor:pointer; }
+.geo-city-art { filter:drop-shadow(0 3px 2px #33583b30); }
+.geo-compass text { fill:#466a5a;font-family:var(--serif);font-size:20px;font-weight:bold; }
+.geo-label { cursor:pointer;outline:none; }
+.geo-label rect { fill:#fff5dfeF;stroke:#788b68; }
+.geo-label text { fill:#2f5141;font-family:var(--sans,sans-serif);font-weight:800; }
+.geo-label-leader { fill:none;stroke:#5f7455;stroke-opacity:.75;pointer-events:none; }
+.geo-label.is-own rect { stroke:#c59735;fill:#fff0c8; }
+.geo-label.is-selected rect { fill:#345e4b;stroke:#f0d28c; }
+.geo-label.is-selected text { fill:#fff2cd; }
+.geo-label:hover rect,.geo-label:focus-visible rect { stroke:#cf9a32;fill:#ffeac0; }
+.geo-label:hover text,.geo-label:focus-visible text { fill:#2f5141; }
+.geo-panel { position:absolute;z-index:4;right:12px;top:58px;width:248px;max-height:calc(100% - 70px);padding:15px;background:linear-gradient(120deg,#fcf4db,#e8deb9);border:1px solid #a99e76;border-radius:9px;min-width:0;overflow:auto;box-shadow:0 6px 24px #264b4140;scrollbar-width:thin; }
+.geo-panel[hidden] { display:none!important; }
+body.game-playing .game-window .geo-panel-close { position:absolute;right:5px;top:5px;display:grid;place-items:center;width:30px;height:30px;padding:0;border:0;border-radius:5px;background:#e6dfc6;color:#5e725a;font-size:22px;cursor:pointer; }
+.geo-panel-title { display:flex;gap:9px;align-items:center;padding-right:19px; }
+.geo-number { display:flex;align-items:center;justify-content:center;flex:0 0 33px;height:33px;background:var(--nation-color);border:2px solid #ffefd0;border-radius:7px;color:white;text-shadow:0 1px 2px #345141;font-size:13px;font-weight:800;box-shadow:0 0 0 1px #a59d76; }
+.geo-panel-title>div { min-width:0; }
+.geo-panel-title span:not(.geo-number) { font-size:10px;color:#7b8165;overflow-wrap:anywhere; }
+body.game-playing .game-window .geo-panel h2 { margin:3px 0 0;font:800 18px/1.4 var(--serif);color:#355b49;overflow-wrap:anywhere; }
+body.game-playing .game-window .geo-visit { width:100%;margin-top:11px;display:flex;justify-content:space-between;gap:8px;align-items:center;min-height:40px;padding:9px 12px;border:1px solid #466951;border-radius:5px;background:linear-gradient(#527d5f,#3d6551);box-shadow:inset 0 1px #9fb987,0 2px #9b9e75;color:#fff3c7;font-size:11px;font-weight:800;cursor:pointer; }
+.geo-panel-preview { display:flex;align-items:center;justify-content:center;position:relative;margin:8px 0;gap:4px; }
+.geo-panel-preview::before { content:"";position:absolute;inset:5px 30px;border-radius:50%;background:radial-gradient(ellipse,#c3d19c99,transparent 68%); }
+.geo-panel-preview svg { width:115px;height:92px;position:relative; }
+.geo-panel-preview>span { position:relative;max-width:100px;border:1px solid #aeb78b;border-radius:12px;background:#e1e4be;padding:4px 7px;font-size:10px;font-weight:700;text-align:center; }
+.geo-facts { display:grid;grid-template-columns:1fr 1fr;gap:9px 10px;margin:8px 0;padding:11px 0;border-top:1px solid #c8bd97;border-bottom:1px solid #c8bd97; }
+.geo-facts dt { font-size:9px;color:#838468; }.geo-facts dd { margin:3px 0 0;font-size:21px;font-weight:800;color:#3d664f; }.geo-facts small { margin-left:3px;font-size:10px;font-weight:600;color:#89906b; }
+.geo-growth { display:flex;gap:4px; }.geo-growth span { display:block;flex:1;padding:4px 0;text-align:center;background:#ded8bd;color:#9a997b;font-size:10px;border-radius:3px; }.geo-growth .is-grown { color:#faf0cd;background:#7e9a68; }
+.geo-reserved { color:#7e8766;font-size:10px;line-height:1.7;margin:7px 0; }.geo-location { font-size:8px;color:#97906e;line-height:1.8;margin:6px 0 0; }
+.geo-panel-empty { text-align:center;padding:20px 4px;color:#818b6c; }.geo-panel-empty>span { font-size:30px;color:#a8b681; }.geo-panel-empty p { font-size:11px;line-height:1.8; }
+.geo-country-legend { position:relative;margin:0;border:0;background:transparent; }
+.geo-country-legend summary { list-style:none; }.geo-country-legend summary::-webkit-details-marker { display:none; }.geo-country-legend summary b { font-size:10px;color:#a28e5b; }
+.geo-country-legend>div { position:absolute;z-index:9;left:0;top:calc(100% + 7px);display:grid;grid-template-columns:1fr 1fr;width:410px;max-width:calc(100vw - 50px);max-height:min(65dvh,540px);gap:5px;padding:8px;border:1px solid #ab9e75;border-radius:7px;background:#f1e7c8;box-shadow:0 7px 25px #2f544346;overflow:auto; }
+.geo-country-legend:not([open])>div { display:none; }
+body.game-playing .game-window .geo-legend-item { display:flex;align-items:center;justify-content:flex-start;gap:7px;min-width:0;min-height:49px;text-align:left;padding:6px;border:1px solid transparent;border-radius:4px;background:#faf1d1;color:#43664f;font:inherit;white-space:normal;cursor:pointer; }
+.geo-legend-item i { display:flex;justify-content:center;align-items:center;flex:0 0 24px;height:24px;background:var(--nation-color);border-radius:5px;color:white;font-size:10px;font-weight:700;font-style:normal; }.geo-legend-item>span { min-width:0; }.geo-legend-item strong { display:block;font-size:12px;overflow-wrap:anywhere;line-height:1.5; }.geo-legend-item small { display:block;color:#93916f;font-size:10px;line-height:1.6;overflow-wrap:anywhere; }
+body.game-playing .game-window .geo-legend-item.is-selected { border-color:#8f9b71;background:#dce1bc;color:#365c46; }
+.geographic-atlas-screen button:focus-visible,.geo-country-legend summary:focus-visible,.geo-map-viewport:focus-visible { outline:3px solid #e0b659;outline-offset:2px; }
+.geo-footnote { display:flex;flex:0 0 23px;min-height:23px;align-items:center;justify-content:space-between;gap:10px;margin:0;padding:3px 12px;border-top:1px solid #aab28b;background:#dce0bc;color:#6f805f;font-size:9px;line-height:1.5; }.geo-footnote>span { overflow:hidden;text-overflow:ellipsis;white-space:nowrap; }.geo-footnote a { flex-shrink:0;color:#657c5c;font-size:9px; }
+.geo-notice { flex:none;margin:0;padding:6px 12px;background:#f4e9c4;color:#7a7e5f;font-size:10px;line-height:1.6; }
+@media(max-width:700px){
+ .game-frame.atlas-expanded .window-atlas { inset:max(5px,env(safe-area-inset-top)) max(5px,env(safe-area-inset-right)) max(5px,env(safe-area-inset-bottom)) max(5px,env(safe-area-inset-left));width:auto;left:max(5px,env(safe-area-inset-left));right:max(5px,env(safe-area-inset-right));top:max(5px,env(safe-area-inset-top));bottom:max(5px,env(safe-area-inset-bottom));border-radius:8px; }
+ .game-frame.atlas-expanded .window-atlas .game-window-bar { flex-basis:46px;min-height:46px;height:46px;padding:2px 6px 2px 10px; }.game-frame.atlas-expanded .window-atlas .window-close { width:44px;height:44px; }
+ .geographic-atlas-screen .geo-heading { min-height:35px;flex-basis:35px;padding:3px 9px;gap:9px; }.geo-heading>strong { font-size:12px; }.geo-heading>span { font-size:10px; }
+ .geo-map-toolbar { padding:5px 7px;gap:4px;min-height:43px; }body.game-playing .game-window .geo-map-toolbar button,.geo-country-legend summary { min-height:32px;padding:5px 8px;font-size:10px; }.geo-zoom-controls { margin-left:0;gap:3px; }body.game-playing .game-window .geo-zoom-controls button { padding:3px 7px;min-width:29px;font-size:18px; }.geo-zoom-value { font-size:9px;padding:3px; }
+ .geo-panel { top:auto;left:8px;right:8px;bottom:9px;width:auto;max-height:55%;padding:12px; }.geo-panel-content { display:grid;grid-template-columns:1fr 1fr;gap:0 12px; }.geo-panel-title { grid-column:1/3;padding-right:24px; }.geo-visit { grid-column:1/3;grid-row:2; }.geo-panel-preview { grid-column:1;grid-row:3/6;flex-direction:column; }.geo-panel-preview svg { width:120px;height:92px; }.geo-facts { grid-column:2;gap:6px;margin:9px 0;padding:8px 0; }.geo-facts dd { font-size:20px; }.geo-facts dt { font-size:8px; }.geo-growth,.geo-reserved { grid-column:2; }.geo-reserved { font-size:8px;margin:5px 0; }.geo-location { grid-column:1/3; }.geo-panel-empty { grid-column:1/3; }
+ .geo-country-legend>div { left:auto;right:0;width:min(410px,calc(100vw - 35px));max-height:60dvh; }.geo-footnote { padding:3px 8px;font-size:8px; }.geo-footnote a { font-size:8px; }
+}
+@media(max-width:420px){.geo-heading>strong{max-width:140px;}.geo-heading>span{font-size:9px;}body.game-playing .game-window .geo-heading button{padding:4px 6px;font-size:9px;}.geo-map-toolbar{column-gap:4px;row-gap:4px;}.geo-country-legend>div{position:fixed;left:10px;right:10px;top:180px;width:auto;max-width:none;}.geo-zoom-value{margin-left:0;}.geo-footnote>span{max-width:190px;}}
+@media(prefers-reduced-motion:reduce){.geographic-atlas-screen *{scroll-behavior:auto!important;}}

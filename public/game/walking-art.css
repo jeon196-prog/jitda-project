@@ -1,0 +1,14 @@
+/* Crops share the route's personal clock. There is no independent perpetual
+   foot loop: a route rest also rests the lower legs and robe. */
+.walking-raster-leg,.walking-raster-hem { transform-box:view-box; }
+.walking-raster-leg { transform-origin:0 var(--raster-hip,-12px); }
+.walking-raster-left { animation:var(--walk-raster-left) var(--walk-duration,18s) linear var(--walk-delay,0s) infinite; }
+.walking-raster-right { animation:var(--walk-raster-right) var(--walk-duration,18s) linear var(--walk-delay,0s) infinite; }
+.walking-raster-hem { transform-origin:0 var(--hem-hinge,-30px); animation:var(--walk-raster-hem) var(--walk-duration,18s) linear var(--walk-delay,0s) infinite; }
+.crowd-person:hover .walking-raster-leg,.crowd-person:focus .walking-raster-leg,.crowd-paused .walking-raster-leg,
+.crowd-person:hover .walking-raster-hem,.crowd-person:focus .walking-raster-hem,.crowd-paused .walking-raster-hem,
+.show-grid .walking-raster-leg,.show-grid .walking-raster-hem { animation-play-state:paused; }
+.village-motion.paused .walking-raster-leg,.village-motion.paused .walking-raster-hem { animation-play-state:paused!important; }
+@media (prefers-reduced-motion:reduce) {
+  .walking-raster-leg,.walking-raster-hem { animation:none!important; transform:none!important; }
+}

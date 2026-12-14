@@ -1,0 +1,2892 @@
+{
+  "title": "문명정원 v11 짓다 별도 테스트용 소스",
+  "preparedOnKorea": "2026-12-11",
+  "gameVersion": "v11",
+  "sitesSavedVersionNumber": 17,
+  "sitesSavedVersionId": "appgprj_6ad5f98b80d081919b54a249997b3129~appgver_0d9e3eed17948191b953ec1bc833abfc",
+  "projectId": "appgprj_6ad5f98b80d081919b54a249997b3129",
+  "originalUrl": "https://haedong-chronicles.glossy-lamp-2608.chatgpt.site/",
+  "canonicalCommit": "0dee99d34fda867fd017236e0ae537b495605a61",
+  "canonicalTree": "30b15e93292b0b3229c08ea35ca4b14e76510827",
+  "sourceRepositoryVerifiedReadOnlyOn": "2026-12-11",
+  "canonicalTrackedFileCount": 407,
+  "includedSourceFileCount": 398,
+  "productionDataIncluded": false,
+  "productionDatabaseExportPerformed": false,
+  "productionSecretEnvironmentIncluded": false,
+  "nodeModulesIncluded": false,
+  "productionSiteOrDatabaseChanged": false,
+  "sanitizedTransferCopy": true,
+  "changes": [
+    {
+      "path": "docs/growth-v9-design.md",
+      "reason": "Original computer paths anonymized in historical documentation",
+      "sourceSha256": "58f2434827ee65c866a8110c88f4906004a72ee9057a98b00854e25b7b6d8a97",
+      "transferSha256": "b5e49c1ec864a5c36a0c85c98b980b7e61c1746fd95b3021bf060d05b35b557f"
+    },
+    {
+      "path": "docs/rebirth-v11-local.md",
+      "reason": "Original computer paths anonymized in historical documentation",
+      "sourceSha256": "f6bb90c65c2982e8ee6dac431cb38a94f2225fedf5f21c244d34b26d0b1cf030",
+      "transferSha256": "2e461ccaac4cdf711c73eeee8921ac0f1662ff560e10817cbc9cea2c5bf269a9"
+    },
+    {
+      "path": "docs/release-v11-presence.md",
+      "reason": "Original computer paths anonymized in historical documentation",
+      "sourceSha256": "0788e35b9b201aa0bde619b89fe84ed2b1413b56b43f53fd9b149b9506a30584",
+      "transferSha256": "360930264e74e91c2e9a757f41be60345ca9f8f412bd456ea7913eb37b93a832"
+    },
+    {
+      "path": "drizzle/0004_remove_empty_classes.sql",
+      "reason": "Historical classroom names, identifiers and join codes removed; schema unchanged; no-op for fresh isolated databases",
+      "sourceSha256": "905981f262fe3fb73811cebd9c6d10fb6c2724658ed1043f8e2d06e1958414d6",
+      "transferSha256": "22d5fbc2701fb1a7d206355fc1605fb81a839b269d466c1bd7b3ef3445c95af6"
+    },
+    {
+      "path": ".openai/hosting.json",
+      "reason": "Removed production project_id from active configuration: new isolated test deployment only",
+      "sourceSha256": "10596aae09ce1ef2950a64141693c713acb66c782e51e632134d765fdaaea064",
+      "transferSha256": "b2e428103e13231513e70ea5d071e41aedf191564fbf22077e6dcd3bf39ce00a"
+    }
+  ],
+  "excluded": [
+    {
+      "path": "docs/atlas-v5-example-21.jpg",
+      "reason": "Historical screenshot excluded to avoid exposing classroom identities",
+      "sourceSha256": "41decc841ae143db2521effc0e796188ffef430d236e1baedc91541af5a8b5ee"
+    },
+    {
+      "path": "docs/avatar-update-1792452856259.jpg",
+      "reason": "Historical screenshot excluded to avoid exposing classroom identities",
+      "sourceSha256": "fbc5f5186bfb6d82f6e41f0035beb987b1822f88fe01df94efaa09af0aeaabad"
+    },
+    {
+      "path": "docs/exhibits-v5.jpg",
+      "reason": "Historical screenshot excluded to avoid exposing classroom identities",
+      "sourceSha256": "e7b6f39b09585ece34e45e92566ac9e2e1eca7843b1003ed439a8a6ab2080462"
+    },
+    {
+      "path": "docs/graphics-v4-construction.jpg",
+      "reason": "Historical screenshot excluded to avoid exposing classroom identities",
+      "sourceSha256": "d4bab8593d8fdcafdc6e7d91620dd136f5120866f603c3426c46352ff41481b7"
+    },
+    {
+      "path": "docs/graphics-v4-world.jpg",
+      "reason": "Historical screenshot excluded to avoid exposing classroom identities",
+      "sourceSha256": "99dcbab6a8c1b1dbc092c0ddb6bcc7f35f9380965be3a0128bd6f188c74784e7"
+    },
+    {
+      "path": "docs/market-update-1792458204908.jpg",
+      "reason": "Historical screenshot excluded to avoid exposing classroom identities",
+      "sourceSha256": "d03fce3a6ef625d56219e97b5cc6645a954fe8e1cde5992f21076877062ab0ce"
+    },
+    {
+      "path": "docs/scenarios-v5.jpg",
+      "reason": "Historical screenshot excluded to avoid exposing classroom identities",
+      "sourceSha256": "2b557df8960da5e45c7768116313bb6be4880194e99cbfdeb4e33df5bbbe058a"
+    },
+    {
+      "path": "docs/treasure-powers-v6.jpg",
+      "reason": "Historical screenshot excluded to avoid exposing classroom identities",
+      "sourceSha256": "42ef9bb24fd0d8ea4b3e8b8baa3ee23b755370c9d741eea9c4ffd0dc6d42c29f"
+    },
+    {
+      "path": "tsconfig.tsbuildinfo",
+      "reason": "Generated build cache",
+      "sourceSha256": "9f9286d2f15e8a7d674ddcc8cca4161ead946546961045c9f7e62d9d2cdefd80"
+    }
+  ],
+  "files": [
+    {
+      "path": "source/.gitignore",
+      "bytes": 981,
+      "sha256": "0359aac339bc5954ca6529d0f6d620d39c999644b29380992fcb54681ce8de17",
+      "sourceSha256": "0359aac339bc5954ca6529d0f6d620d39c999644b29380992fcb54681ce8de17",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/.npmrc",
+      "bytes": 48,
+      "sha256": "7cd80af2e968119afd7b1803b6ac51b51ea010b8da57c3606ea1ef8071a86068",
+      "sourceSha256": "7cd80af2e968119afd7b1803b6ac51b51ea010b8da57c3606ea1ef8071a86068",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/.openai/hosting.json",
+      "bytes": 35,
+      "sha256": "b2e428103e13231513e70ea5d071e41aedf191564fbf22077e6dcd3bf39ce00a",
+      "sourceSha256": "10596aae09ce1ef2950a64141693c713acb66c782e51e632134d765fdaaea064",
+      "matchesCanonicalSource": false
+    },
+    {
+      "path": "source/README.md",
+      "bytes": 21284,
+      "sha256": "1a2d25fe60c16a65d42c7511cf5f81e922b5f4908dba78b2f3cff65102073387",
+      "sourceSha256": "1a2d25fe60c16a65d42c7511cf5f81e922b5f4908dba78b2f3cff65102073387",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/START_LOCAL_PREVIEW.cmd",
+      "bytes": 302,
+      "sha256": "19eb7caadf2f65431f9f428b36459a1468eb25caab0ea7e3eb9ea2e34c2b3bee",
+      "sourceSha256": "19eb7caadf2f65431f9f428b36459a1468eb25caab0ea7e3eb9ea2e34c2b3bee",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/app/api/game/[...path]/route.ts",
+      "bytes": 353,
+      "sha256": "3fafa21a4b24805b7b08c5aeac69d9c4ed430c68038edfff3823197fa55a4463",
+      "sourceSha256": "3fafa21a4b24805b7b08c5aeac69d9c4ed430c68038edfff3823197fa55a4463",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/app/chatgpt-auth.ts",
+      "bytes": 2640,
+      "sha256": "e19651c2d1db12696883ae3eb79d4f09dce249f7afa1144a62d544e2e18299ca",
+      "sourceSha256": "e19651c2d1db12696883ae3eb79d4f09dce249f7afa1144a62d544e2e18299ca",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/app/globals.css",
+      "bytes": 4065,
+      "sha256": "67c13a9dcaa8aaf07d6394945bfce04eef38301ac38f7d2f89bb00ad341b8067",
+      "sourceSha256": "67c13a9dcaa8aaf07d6394945bfce04eef38301ac38f7d2f89bb00ad341b8067",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/app/layout.tsx",
+      "bytes": 578,
+      "sha256": "e3f047f4c668750daa783631a10bc108d36d8994fe325538a9aaebce6aa7e689",
+      "sourceSha256": "e3f047f4c668750daa783631a10bc108d36d8994fe325538a9aaebce6aa7e689",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/app/page.tsx",
+      "bytes": 306,
+      "sha256": "bb4ccaa75f530fae81497b3ce336d4a2c0f243f1aef40918814a2966db223eda",
+      "sourceSha256": "bb4ccaa75f530fae81497b3ce336d4a2c0f243f1aef40918814a2966db223eda",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/build/connector-preview-plugin.mjs",
+      "bytes": 7409,
+      "sha256": "c85dddfed97753d80de89050b5a1316b2b490cdfab2faa119a3417cb6e6c315c",
+      "sourceSha256": "c85dddfed97753d80de89050b5a1316b2b490cdfab2faa119a3417cb6e6c315c",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/build/connector-preview-worker.mjs",
+      "bytes": 609,
+      "sha256": "59ceca541d1829448fbab94957acf1d396d5425a634d322c3b9763fe4501096e",
+      "sourceSha256": "59ceca541d1829448fbab94957acf1d396d5425a634d322c3b9763fe4501096e",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/build/sites-vite-plugin.LICENSE",
+      "bytes": 1084,
+      "sha256": "3dd119f149df88296e82981a51e5131b1018ba2e2f2f6f4bbec2b83d58a43a45",
+      "sourceSha256": "3dd119f149df88296e82981a51e5131b1018ba2e2f2f6f4bbec2b83d58a43a45",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/build/sites-vite-plugin.ts",
+      "bytes": 7415,
+      "sha256": "5b2d671313fe4ac10a1709e112d570da1267cb916f68655996a3ac3ea1dd80a9",
+      "sourceSha256": "5b2d671313fe4ac10a1709e112d570da1267cb916f68655996a3ac3ea1dd80a9",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/build/sites-worker.ts",
+      "bytes": 1307,
+      "sha256": "df3b8a9a827548175d19d45f9cf62a9bc8dd86cf6ce1d39c3ce97538c5d487f2",
+      "sourceSha256": "df3b8a9a827548175d19d45f9cf62a9bc8dd86cf6ce1d39c3ce97538c5d487f2",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/cloudflare-env.d.ts",
+      "bytes": 105,
+      "sha256": "2ac980b29c91b8324a0d7864ec329c41e513fe81165aaffbc1220b8e85812759",
+      "sourceSha256": "2ac980b29c91b8324a0d7864ec329c41e513fe81165aaffbc1220b8e85812759",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components.json",
+      "bytes": 441,
+      "sha256": "820e913f34219d16b5e7ec5865df9c444bb5b8acf230db4e589d660e4a21743e",
+      "sourceSha256": "820e913f34219d16b5e7ec5865df9c444bb5b8acf230db4e589d660e4a21743e",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/connector-error.tsx",
+      "bytes": 1118,
+      "sha256": "d5bdb3c9efc008a75c8563d546c802dff6c18c4dfdf2b98c3b8477969a943ec0",
+      "sourceSha256": "d5bdb3c9efc008a75c8563d546c802dff6c18c4dfdf2b98c3b8477969a943ec0",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/accordion.tsx",
+      "bytes": 2114,
+      "sha256": "810fded6b5f4f1d92370c8fa84b130cd9f26f1f37e30b1efcb48330338d91a70",
+      "sourceSha256": "810fded6b5f4f1d92370c8fa84b130cd9f26f1f37e30b1efcb48330338d91a70",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/alert-dialog.tsx",
+      "bytes": 5635,
+      "sha256": "1ca7530a1f4727642aa96c619a320bc21488eb3bd6cf00666ef6fa3b1e346de0",
+      "sourceSha256": "1ca7530a1f4727642aa96c619a320bc21488eb3bd6cf00666ef6fa3b1e346de0",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/alert.tsx",
+      "bytes": 1680,
+      "sha256": "a36704ebac55c71e83302b1557d6bf188bb59552a46ea4e564acb4c913976926",
+      "sourceSha256": "a36704ebac55c71e83302b1557d6bf188bb59552a46ea4e564acb4c913976926",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/aspect-ratio.tsx",
+      "bytes": 285,
+      "sha256": "cdcb1701d142b15ad09bd3982493b82c5eb17e6512b8d0719325e6e723850bbd",
+      "sourceSha256": "cdcb1701d142b15ad09bd3982493b82c5eb17e6512b8d0719325e6e723850bbd",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/attachment.tsx",
+      "bytes": 6206,
+      "sha256": "c79fd808704543da1df455bbbdbcac7031979e126bafeadd2d5c97513b426159",
+      "sourceSha256": "c79fd808704543da1df455bbbdbcac7031979e126bafeadd2d5c97513b426159",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/avatar.tsx",
+      "bytes": 3025,
+      "sha256": "d37287410ad1f496bcbd788f94245542984e3a124008d9dc72f92afa0f96de27",
+      "sourceSha256": "d37287410ad1f496bcbd788f94245542984e3a124008d9dc72f92afa0f96de27",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/badge.tsx",
+      "bytes": 1824,
+      "sha256": "9f25d280c75ac367fb5bbeea5f2f0f0fe10be226e364678b065069ec62dfaa06",
+      "sourceSha256": "9f25d280c75ac367fb5bbeea5f2f0f0fe10be226e364678b065069ec62dfaa06",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/breadcrumb.tsx",
+      "bytes": 2459,
+      "sha256": "1d179a7717f52c7aaceed5a305a4be38f3fc08c3aaf0f593de718ecb59b25ca1",
+      "sourceSha256": "1d179a7717f52c7aaceed5a305a4be38f3fc08c3aaf0f593de718ecb59b25ca1",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/bubble.tsx",
+      "bytes": 4824,
+      "sha256": "df3ead10c41081e73ef64e60cbff3f4ad7740af9fd2c21784294dee1504cbbc1",
+      "sourceSha256": "df3ead10c41081e73ef64e60cbff3f4ad7740af9fd2c21784294dee1504cbbc1",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/button-group.tsx",
+      "bytes": 2285,
+      "sha256": "90f87a3b4398540a58d8fb05559df0939d8073a7550a8af646d86c97145dd00e",
+      "sourceSha256": "90f87a3b4398540a58d8fb05559df0939d8073a7550a8af646d86c97145dd00e",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/button.tsx",
+      "bytes": 2456,
+      "sha256": "38447e736fdb7524f96f4adb6eada4ff9e4e68cf9eeb2415c357544ff347e8a3",
+      "sourceSha256": "38447e736fdb7524f96f4adb6eada4ff9e4e68cf9eeb2415c357544ff347e8a3",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/calendar.tsx",
+      "bytes": 8052,
+      "sha256": "0349754fe228253ae94ba9f641d903fdb5917b502bef2087f8f5c6b0a93326ba",
+      "sourceSha256": "0349754fe228253ae94ba9f641d903fdb5917b502bef2087f8f5c6b0a93326ba",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/card.tsx",
+      "bytes": 2079,
+      "sha256": "d213fee777a9c38c3276b0e6b14707987302b83308baf4656dc1d5ae0610053f",
+      "sourceSha256": "d213fee777a9c38c3276b0e6b14707987302b83308baf4656dc1d5ae0610053f",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/carousel.tsx",
+      "bytes": 5797,
+      "sha256": "45c8d7786dcbc4e08ed3506fb8946f1c8abf1fa720b228792fe8430a56f3da6a",
+      "sourceSha256": "45c8d7786dcbc4e08ed3506fb8946f1c8abf1fa720b228792fe8430a56f3da6a",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/chart.tsx",
+      "bytes": 10991,
+      "sha256": "f60244582b56d42fb6631f9ac7026f3ea421d8cc31bfdda0e7727cae2a064687",
+      "sourceSha256": "f60244582b56d42fb6631f9ac7026f3ea421d8cc31bfdda0e7727cae2a064687",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/checkbox.tsx",
+      "bytes": 1246,
+      "sha256": "afcdd47885bdfa92997ef8da0fe231ae19b728594f7448eb437f7d7e94fc5b4f",
+      "sourceSha256": "afcdd47885bdfa92997ef8da0fe231ae19b728594f7448eb437f7d7e94fc5b4f",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/collapsible.tsx",
+      "bytes": 828,
+      "sha256": "c3649a69d53668fcceba2d83c97a3146fc2930a00c30fe281875238384e7bff2",
+      "sourceSha256": "c3649a69d53668fcceba2d83c97a3146fc2930a00c30fe281875238384e7bff2",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/combobox.tsx",
+      "bytes": 9468,
+      "sha256": "63f37425ab8eac82374dcb9d7ac4fec1406ffabd1c64006c59800f295fd43f6c",
+      "sourceSha256": "63f37425ab8eac82374dcb9d7ac4fec1406ffabd1c64006c59800f295fd43f6c",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/command.tsx",
+      "bytes": 5002,
+      "sha256": "67bc4de1f69b46c405ea1209a40a9b08a2e301aa8d36d3c54ce1b05c3039eb6e",
+      "sourceSha256": "67bc4de1f69b46c405ea1209a40a9b08a2e301aa8d36d3c54ce1b05c3039eb6e",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/context-menu.tsx",
+      "bytes": 8520,
+      "sha256": "0e0f98b6cf175912c541330f3b492476f8fa2712f13f265e8779ad0b93437d16",
+      "sourceSha256": "0e0f98b6cf175912c541330f3b492476f8fa2712f13f265e8779ad0b93437d16",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/dialog.tsx",
+      "bytes": 4461,
+      "sha256": "7ba15f4c9dd993977d4d3dc70aef92d3e95548a32e5edc6f268c44921bbc15e8",
+      "sourceSha256": "7ba15f4c9dd993977d4d3dc70aef92d3e95548a32e5edc6f268c44921bbc15e8",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/direction.tsx",
+      "bytes": 528,
+      "sha256": "cd2c00d9757eea6dcf3242d71de8f397d29291a67fba5c39fb03c4c60746f36c",
+      "sourceSha256": "cd2c00d9757eea6dcf3242d71de8f397d29291a67fba5c39fb03c4c60746f36c",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/drawer.tsx",
+      "bytes": 4390,
+      "sha256": "9c21e1c99e256689192ab009f461568ea9ea99137b3b0e3010f56b7ee2bbd444",
+      "sourceSha256": "9c21e1c99e256689192ab009f461568ea9ea99137b3b0e3010f56b7ee2bbd444",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/dropdown-menu.tsx",
+      "bytes": 8675,
+      "sha256": "fe670b2a67ac46915410a17cd5e4d529be2424c1b0fd8b8f41c178ac53ff6c3b",
+      "sourceSha256": "fe670b2a67ac46915410a17cd5e4d529be2424c1b0fd8b8f41c178ac53ff6c3b",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/empty.tsx",
+      "bytes": 2500,
+      "sha256": "1523589e7664f743fc6cddf7daa7b7c030fbac6c5613a80f79478562277eda56",
+      "sourceSha256": "1523589e7664f743fc6cddf7daa7b7c030fbac6c5613a80f79478562277eda56",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/field.tsx",
+      "bytes": 6407,
+      "sha256": "ae5a1b6af5009609b3855acea85cf6cee9dd2698304d61995df458145319be53",
+      "sourceSha256": "ae5a1b6af5009609b3855acea85cf6cee9dd2698304d61995df458145319be53",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/form.tsx",
+      "bytes": 3924,
+      "sha256": "27d0cc0e59d9102f5287e857a5bf489e9cdd66f4d53cbfac8d0d967c7f2835b7",
+      "sourceSha256": "27d0cc0e59d9102f5287e857a5bf489e9cdd66f4d53cbfac8d0d967c7f2835b7",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/hover-card.tsx",
+      "bytes": 1570,
+      "sha256": "ce70a075f5422d9055eff971f1214b820806637d9fbce235df83206d1448cdb3",
+      "sourceSha256": "ce70a075f5422d9055eff971f1214b820806637d9fbce235df83206d1448cdb3",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/input-group.tsx",
+      "bytes": 5235,
+      "sha256": "dd5a0fc5dd10d7a829041ca19a3b8f040758761f657783dbae632c851ad10044",
+      "sourceSha256": "dd5a0fc5dd10d7a829041ca19a3b8f040758761f657783dbae632c851ad10044",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/input-otp.tsx",
+      "bytes": 2331,
+      "sha256": "aa8d62769d9e9a0bf40aec5aa427a3a34be5852a6f61b390aa7aa5fa50ab3b46",
+      "sourceSha256": "aa8d62769d9e9a0bf40aec5aa427a3a34be5852a6f61b390aa7aa5fa50ab3b46",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/input.tsx",
+      "bytes": 983,
+      "sha256": "44714284bdbafbf7634a4807eff5d6b493b5b5fc1a562a269a874de1eb50ea7c",
+      "sourceSha256": "44714284bdbafbf7634a4807eff5d6b493b5b5fc1a562a269a874de1eb50ea7c",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/item.tsx",
+      "bytes": 4679,
+      "sha256": "9ff8e5411d0684cb97a717c8c3498e6c11d56c21ce84dbcd6ba15f5167b1038b",
+      "sourceSha256": "9ff8e5411d0684cb97a717c8c3498e6c11d56c21ce84dbcd6ba15f5167b1038b",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/kbd.tsx",
+      "bytes": 890,
+      "sha256": "087e34753566167ad99b8c69c6c0a3cfeaabf0d2a579e739ec1dd8d66910da1f",
+      "sourceSha256": "087e34753566167ad99b8c69c6c0a3cfeaabf0d2a579e739ec1dd8d66910da1f",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/label.tsx",
+      "bytes": 630,
+      "sha256": "43e7cadacf1e0d71c1668dc388271656d2db8c4d45f2144d52d594f9aca31ca5",
+      "sourceSha256": "43e7cadacf1e0d71c1668dc388271656d2db8c4d45f2144d52d594f9aca31ca5",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/marker.tsx",
+      "bytes": 1933,
+      "sha256": "d94da269dd74ff4410393c57bd57bf965808314ce7cd5710e795a33f8b62240e",
+      "sourceSha256": "d94da269dd74ff4410393c57bd57bf965808314ce7cd5710e795a33f8b62240e",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/menubar.tsx",
+      "bytes": 8665,
+      "sha256": "1625b156556efa470d6a767596eb3237ece71fb5a799040f6921a367b1e26bc7",
+      "sourceSha256": "1625b156556efa470d6a767596eb3237ece71fb5a799040f6921a367b1e26bc7",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/message-scroller.tsx",
+      "bytes": 4122,
+      "sha256": "abb2e962ef1d6952bb1caee7a135b079fedbd3833a1b871cd9079c880bbc0ffa",
+      "sourceSha256": "abb2e962ef1d6952bb1caee7a135b079fedbd3833a1b871cd9079c880bbc0ffa",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/message.tsx",
+      "bytes": 2324,
+      "sha256": "a4a7f8a104559536a531e198d1a7a239cdd55748da74a0a3e2088f275e153287",
+      "sourceSha256": "a4a7f8a104559536a531e198d1a7a239cdd55748da74a0a3e2088f275e153287",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/native-select.tsx",
+      "bytes": 2057,
+      "sha256": "d62b4479c6419a37ee748b1a6536c51d6676a3a04afdea27619e6481b6cdb442",
+      "sourceSha256": "d62b4479c6419a37ee748b1a6536c51d6676a3a04afdea27619e6481b6cdb442",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/navigation-menu.tsx",
+      "bytes": 6826,
+      "sha256": "a42f6e39ce4b18d0cadfe91265b9419ddd8b157a9778a5ed754f45e72a902252",
+      "sourceSha256": "a42f6e39ce4b18d0cadfe91265b9419ddd8b157a9778a5ed754f45e72a902252",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/pagination.tsx",
+      "bytes": 2844,
+      "sha256": "9d9ba519da639b1993b7df95e8b0d394e8dc2c61fda7320c05ec1c5332ae56fb",
+      "sourceSha256": "9d9ba519da639b1993b7df95e8b0d394e8dc2c61fda7320c05ec1c5332ae56fb",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/popover.tsx",
+      "bytes": 2446,
+      "sha256": "2520e46424ba0ce4407c83c47cb717e1a5e7e51c26449b1eabeaeab779c05e76",
+      "sourceSha256": "2520e46424ba0ce4407c83c47cb717e1a5e7e51c26449b1eabeaeab779c05e76",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/progress.tsx",
+      "bytes": 787,
+      "sha256": "c6f42ff7f284ce9e965b1bad059dd401a951d6254e5070877b129ff8195c7707",
+      "sourceSha256": "c6f42ff7f284ce9e965b1bad059dd401a951d6254e5070877b129ff8195c7707",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/radio-group.tsx",
+      "bytes": 1505,
+      "sha256": "45af968f5e426f9268a6623ccc55d67f1a0973742dd01f12917f981690d13a68",
+      "sourceSha256": "45af968f5e426f9268a6623ccc55d67f1a0973742dd01f12917f981690d13a68",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/resizable.tsx",
+      "bytes": 1868,
+      "sha256": "bfb26b64a3c1d6e0a71bebe06738f209724588deb8ff3048a10f130ca920828a",
+      "sourceSha256": "bfb26b64a3c1d6e0a71bebe06738f209724588deb8ff3048a10f130ca920828a",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/scroll-area.tsx",
+      "bytes": 1697,
+      "sha256": "509e700a8f6a26386a0e61dcacc3f6b4fe42fa31c5444a2b27d9952e772b80fd",
+      "sourceSha256": "509e700a8f6a26386a0e61dcacc3f6b4fe42fa31c5444a2b27d9952e772b80fd",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/select.tsx",
+      "bytes": 6543,
+      "sha256": "f4434ef49e240b581e951cee362cb57e11e8a9bbbe4238395a034ba599ce298c",
+      "sourceSha256": "f4434ef49e240b581e951cee362cb57e11e8a9bbbe4238395a034ba599ce298c",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/separator.tsx",
+      "bytes": 722,
+      "sha256": "8cdd3c705eb6b04bbe8fbe87cc5f193de72b17d85f02020f7e4e9bd206c50f59",
+      "sourceSha256": "8cdd3c705eb6b04bbe8fbe87cc5f193de72b17d85f02020f7e4e9bd206c50f59",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/sheet.tsx",
+      "bytes": 4331,
+      "sha256": "57d5e84b5b1ac6d1769dc53632b52236096140df8f3a4a10e8343bd73d186290",
+      "sourceSha256": "57d5e84b5b1ac6d1769dc53632b52236096140df8f3a4a10e8343bd73d186290",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/sidebar.tsx",
+      "bytes": 22249,
+      "sha256": "74ecebd633481b76e425e8b40c9cdad7e43c2872cd699d8a56690e889da9620b",
+      "sourceSha256": "74ecebd633481b76e425e8b40c9cdad7e43c2872cd699d8a56690e889da9620b",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/skeleton.tsx",
+      "bytes": 289,
+      "sha256": "85957151311e53eb49bdb54f5e2e6d8ff4461b14d887d8073e0cde846d539691",
+      "sourceSha256": "85957151311e53eb49bdb54f5e2e6d8ff4461b14d887d8073e0cde846d539691",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/slider.tsx",
+      "bytes": 2054,
+      "sha256": "deb4c937a6036d33236c8defcb6df42ba5886fef32dc1d67763eecfebcff5b69",
+      "sourceSha256": "deb4c937a6036d33236c8defcb6df42ba5886fef32dc1d67763eecfebcff5b69",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/sonner.tsx",
+      "bytes": 1074,
+      "sha256": "f4d2c855754828ceed89ad6455aa8082f80566d82c3ab79b8db5271c5102b632",
+      "sourceSha256": "f4d2c855754828ceed89ad6455aa8082f80566d82c3ab79b8db5271c5102b632",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/spinner.tsx",
+      "bytes": 347,
+      "sha256": "cbf9073613aed22ffd4ba21219adc1d1b8dce311d4280800f772b5eae587eeff",
+      "sourceSha256": "cbf9073613aed22ffd4ba21219adc1d1b8dce311d4280800f772b5eae587eeff",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/switch.tsx",
+      "bytes": 1443,
+      "sha256": "21126011e315385b26ba57c494fa18553ac81f85f5814c3c9a79ff864ae66ee5",
+      "sourceSha256": "21126011e315385b26ba57c494fa18553ac81f85f5814c3c9a79ff864ae66ee5",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/table.tsx",
+      "bytes": 2594,
+      "sha256": "02d16a0d04c4fd2990ef41d9c5963335aa0eec93d41518e18476656113894626",
+      "sourceSha256": "02d16a0d04c4fd2990ef41d9c5963335aa0eec93d41518e18476656113894626",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/tabs.tsx",
+      "bytes": 3873,
+      "sha256": "3a200c6fa6d683681f066f1e9b3868ef22d3cf9d3d925d7364edae9900484aa3",
+      "sourceSha256": "3a200c6fa6d683681f066f1e9b3868ef22d3cf9d3d925d7364edae9900484aa3",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/textarea.tsx",
+      "bytes": 777,
+      "sha256": "d5084a2bc607d9e2322e440d36643610478982bc4ecd4ddf5ee2b805418e1198",
+      "sourceSha256": "d5084a2bc607d9e2322e440d36643610478982bc4ecd4ddf5ee2b805418e1198",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/toggle-group.tsx",
+      "bytes": 2391,
+      "sha256": "cf2efaaad5b80f1df4636a3e730fe0bfc25e55674fa37414c2f8f1ba02c20708",
+      "sourceSha256": "cf2efaaad5b80f1df4636a3e730fe0bfc25e55674fa37414c2f8f1ba02c20708",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/toggle.tsx",
+      "bytes": 1612,
+      "sha256": "961640a6cfdfd1cdfbc2196f6d4b8bc7a0606347769bc0d0d929bd50b6d86140",
+      "sourceSha256": "961640a6cfdfd1cdfbc2196f6d4b8bc7a0606347769bc0d0d929bd50b6d86140",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/components/ui/tooltip.tsx",
+      "bytes": 1887,
+      "sha256": "2ed212576e61f83f86a4ea00d40751181e5889b2bf8d660eede5d0adee46cb76",
+      "sourceSha256": "2ed212576e61f83f86a4ea00d40751181e5889b2bf8d660eede5d0adee46cb76",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/db/index.ts",
+      "bytes": 436,
+      "sha256": "effa59e46bcbb42dfb7b46911e809a1de0f2c37df1fd935e3dca89023eaf97e4",
+      "sourceSha256": "effa59e46bcbb42dfb7b46911e809a1de0f2c37df1fd935e3dca89023eaf97e4",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/db/schema.ts",
+      "bytes": 9938,
+      "sha256": "f1e4270f3ae30f9b29231e4e1d9a3984aaea5629612216811be3a4cb2bc9b2ce",
+      "sourceSha256": "f1e4270f3ae30f9b29231e4e1d9a3984aaea5629612216811be3a4cb2bc9b2ce",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/docs/character-illustrations-v9-assets.json",
+      "bytes": 126143,
+      "sha256": "4e06f2b6f2338ac519b8aa46b9da11b1565fbd7e5cb91614fbe8de5735d38107",
+      "sourceSha256": "4e06f2b6f2338ac519b8aa46b9da11b1565fbd7e5cb91614fbe8de5735d38107",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/docs/character-likeness-v9.md",
+      "bytes": 10483,
+      "sha256": "11abdb1d73aa838ecbb2850a00a53ff4468a3ea3cf542f8950b6e61ae6152bd6",
+      "sourceSha256": "11abdb1d73aa838ecbb2850a00a53ff4468a3ea3cf542f8950b6e61ae6152bd6",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/docs/character-visual-basis-v9.md",
+      "bytes": 10720,
+      "sha256": "bd923483faa65bf3300c68a43a151e0a4ddb725b87f8f3d6de68f53b00079354",
+      "sourceSha256": "bd923483faa65bf3300c68a43a151e0a4ddb725b87f8f3d6de68f53b00079354",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/docs/collection-v9-rules.md",
+      "bytes": 4480,
+      "sha256": "98f185ddaa96c286b9ee48b6e268685db3b1485f356a3e48c2cbde2fba365adf",
+      "sourceSha256": "98f185ddaa96c286b9ee48b6e268685db3b1485f356a3e48c2cbde2fba365adf",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/docs/cosmetic-shop-v11.md",
+      "bytes": 8460,
+      "sha256": "7cedc462b93dbba79116eed9f7cf25bed210707047d660b9bcb16a4869f76dd8",
+      "sourceSha256": "7cedc462b93dbba79116eed9f7cf25bed210707047d660b9bcb16a4869f76dd8",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/docs/exhibits-atlas-scenarios-v5.md",
+      "bytes": 4733,
+      "sha256": "b7443ac0d964948e40c420ecdd3ed97fa785cf08a4eb221f4482b5ece7ef881b",
+      "sourceSha256": "b7443ac0d964948e40c420ecdd3ed97fa785cf08a4eb221f4482b5ece7ef881b",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/docs/graphics-interface-update.md",
+      "bytes": 2511,
+      "sha256": "7a59678c0cd4ec4761c24655d191128ba5cb6dfa8bb5e632c89000485436acf6",
+      "sourceSha256": "7a59678c0cd4ec4761c24655d191128ba5cb6dfa8bb5e632c89000485436acf6",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/docs/graphics-upgrade-local.md",
+      "bytes": 4367,
+      "sha256": "7952a2dc1a41c1d593198399d4fa20c2d8b02a7cef5f20448e23283ccfda8edd",
+      "sourceSha256": "7952a2dc1a41c1d593198399d4fa20c2d8b02a7cef5f20448e23283ccfda8edd",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/docs/growth-v9-design.md",
+      "bytes": 9104,
+      "sha256": "b5e49c1ec864a5c36a0c85c98b980b7e61c1746fd95b3021bf060d05b35b557f",
+      "sourceSha256": "58f2434827ee65c866a8110c88f4906004a72ee9057a98b00854e25b7b6d8a97",
+      "matchesCanonicalSource": false
+    },
+    {
+      "path": "source/docs/local-atlas-preview.md",
+      "bytes": 5975,
+      "sha256": "489dc065b4f8eec6dd1d286b2e9ba657f9d81afc3f718ed55b678b9c002d967b",
+      "sourceSha256": "489dc065b4f8eec6dd1d286b2e9ba657f9d81afc3f718ed55b678b9c002d967b",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/docs/photo-face-and-expanded-shop-v10.1.md",
+      "bytes": 5449,
+      "sha256": "a6bd1b47af2a5d23505569a61b3fd8cf1e227f4205fc9a338c2469608e35e75a",
+      "sourceSha256": "a6bd1b47af2a5d23505569a61b3fd8cf1e227f4205fc9a338c2469608e35e75a",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/docs/question-bank-576-local.md",
+      "bytes": 7199,
+      "sha256": "5d95df13e1b464dfb0bf55f3396896d0a495a9b0b3cecd96a1e0be44b18439c2",
+      "sourceSha256": "5d95df13e1b464dfb0bf55f3396896d0a495a9b0b3cecd96a1e0be44b18439c2",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/docs/questions-ancient-sources.md",
+      "bytes": 12468,
+      "sha256": "639ae3c8355fd11b7ff70633033f2650d36e4da3be01ed1f5e90d0b7030155d9",
+      "sourceSha256": "639ae3c8355fd11b7ff70633033f2650d36e4da3be01ed1f5e90d0b7030155d9",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/docs/questions-goryeo-sources.md",
+      "bytes": 9453,
+      "sha256": "b837b428d2860cce04691154c542d8d17282d1835a029b7dc9cae9fce0910fc5",
+      "sourceSha256": "b837b428d2860cce04691154c542d8d17282d1835a029b7dc9cae9fce0910fc5",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/docs/questions-later-sources.md",
+      "bytes": 11881,
+      "sha256": "9b7d9eaa94bb9ef3a094204ab840b47c50db145e00b3230a77782d5c1f686324",
+      "sourceSha256": "9b7d9eaa94bb9ef3a094204ab840b47c50db145e00b3230a77782d5c1f686324",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/docs/rebirth-v11-local.md",
+      "bytes": 13220,
+      "sha256": "2e461ccaac4cdf711c73eeee8921ac0f1662ff560e10817cbc9cea2c5bf269a9",
+      "sourceSha256": "f6bb90c65c2982e8ee6dac431cb38a94f2225fedf5f21c244d34b26d0b1cf030",
+      "matchesCanonicalSource": false
+    },
+    {
+      "path": "source/docs/release-v10.1.md",
+      "bytes": 1978,
+      "sha256": "be0709b0b69c34e528178a0b6fbf7eef67e8c949b3b6ae440e0dd6129e619e70",
+      "sourceSha256": "be0709b0b69c34e528178a0b6fbf7eef67e8c949b3b6ae440e0dd6129e619e70",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/docs/release-v10.2.md",
+      "bytes": 1564,
+      "sha256": "63d4961c8d339fde6176016acad2fcb45d0eeea7021070641cf1782f13728095",
+      "sourceSha256": "63d4961c8d339fde6176016acad2fcb45d0eeea7021070641cf1782f13728095",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/docs/release-v11-presence.md",
+      "bytes": 4911,
+      "sha256": "360930264e74e91c2e9a757f41be60345ca9f8f412bd456ea7913eb37b93a832",
+      "sourceSha256": "0788e35b9b201aa0bde619b89fe84ed2b1413b56b43f53fd9b149b9506a30584",
+      "matchesCanonicalSource": false
+    },
+    {
+      "path": "source/docs/scenario-access-v10.md",
+      "bytes": 5425,
+      "sha256": "cd3641866773f4b57f9a5b88fdcdfd184a97560153b2c10bf47aa15be216a28e",
+      "sourceSha256": "cd3641866773f4b57f9a5b88fdcdfd184a97560153b2c10bf47aa15be216a28e",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/docs/student-play-access.md",
+      "bytes": 3937,
+      "sha256": "a1ceae02fe4152bf994c127670d307a164223b5f35d7c5a1638b753cee2da06d",
+      "sourceSha256": "a1ceae02fe4152bf994c127670d307a164223b5f35d7c5a1638b753cee2da06d",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/docs/treasure-powers-v6.md",
+      "bytes": 17008,
+      "sha256": "a805d4ff1800cc3d87a952d727df3fca66145a60a8ead45aa2120bc528a9db62",
+      "sourceSha256": "a805d4ff1800cc3d87a952d727df3fca66145a60a8ead45aa2120bc528a9db62",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/docs/v10-local-verification.md",
+      "bytes": 9577,
+      "sha256": "0afabbc21ba641b961c5ca579f09f50ed648cb07911cf90158948a70b5ec23ac",
+      "sourceSha256": "0afabbc21ba641b961c5ca579f09f50ed648cb07911cf90158948a70b5ec23ac",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/docs/v11-local-verification.md",
+      "bytes": 5993,
+      "sha256": "d4a0c6fbe6670076066323a64f7046dbf306803f3ed939cae2a0fd950c68db1f",
+      "sourceSha256": "d4a0c6fbe6670076066323a64f7046dbf306803f3ed939cae2a0fd950c68db1f",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/docs/v9-local-verification.md",
+      "bytes": 9301,
+      "sha256": "bc5e59c68090e2d9d7b0f93ab228f6f28865e13e6c9137e779d2243707453ccf",
+      "sourceSha256": "bc5e59c68090e2d9d7b0f93ab228f6f28865e13e6c9137e779d2243707453ccf",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/docs/village-identity-v9.md",
+      "bytes": 3614,
+      "sha256": "3e2f734419d5979e3467e71487436e1983a99f8b9f743f384ee0236244428bfe",
+      "sourceSha256": "3e2f734419d5979e3467e71487436e1983a99f8b9f743f384ee0236244428bfe",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/drizzle.config.ts",
+      "bytes": 155,
+      "sha256": "73d0807c58e541dc3eaf175909fb5acc966faed61f74ff659d9d55027bf3e25b",
+      "sourceSha256": "73d0807c58e541dc3eaf175909fb5acc966faed61f74ff659d9d55027bf3e25b",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/drizzle/0000_jittery_layla_miller.sql",
+      "bytes": 3199,
+      "sha256": "e41f13378c4ddd893908422dab4a7de88ebdaf9f525af1eabf9e9d9a9db2bbaf",
+      "sourceSha256": "e41f13378c4ddd893908422dab4a7de88ebdaf9f525af1eabf9e9d9a9db2bbaf",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/drizzle/0001_classy_stingray.sql",
+      "bytes": 63,
+      "sha256": "bbe65118a90ae5b890292391af80ceb95ae08be684d64532deb650e5a9451b01",
+      "sourceSha256": "bbe65118a90ae5b890292391af80ceb95ae08be684d64532deb650e5a9451b01",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/drizzle/0002_classroom_social.sql",
+      "bytes": 2990,
+      "sha256": "def8384619f29436cbff6b5df6b19003cac366fc798abf75028198f20566fda1",
+      "sourceSha256": "def8384619f29436cbff6b5df6b19003cac366fc798abf75028198f20566fda1",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/drizzle/0003_class_atlas.sql",
+      "bytes": 829,
+      "sha256": "0ea29a5a1a51c310911dda02cc685b5bf035d2a646167c088e934b8ba6bf46d4",
+      "sourceSha256": "0ea29a5a1a51c310911dda02cc685b5bf035d2a646167c088e934b8ba6bf46d4",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/drizzle/0004_remove_empty_classes.sql",
+      "bytes": 222,
+      "sha256": "22d5fbc2701fb1a7d206355fc1605fb81a839b269d466c1bd7b3ef3445c95af6",
+      "sourceSha256": "905981f262fe3fb73811cebd9c6d10fb6c2724658ed1043f8e2d06e1958414d6",
+      "matchesCanonicalSource": false
+    },
+    {
+      "path": "source/drizzle/0005_student_play_access.sql",
+      "bytes": 69,
+      "sha256": "36adc1de1f07bd032626d5b992e3b9506dd1089adb6d7cad85ea1d487e91613e",
+      "sourceSha256": "36adc1de1f07bd032626d5b992e3b9506dd1089adb6d7cad85ea1d487e91613e",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/drizzle/0006_rebirth_archives.sql",
+      "bytes": 1158,
+      "sha256": "9da618ab06a52dfb6d321eae5d8a5458cfa8d62a1060c1c5312db8ac56f8a6fc",
+      "sourceSha256": "9da618ab06a52dfb6d321eae5d8a5458cfa8d62a1060c1c5312db8ac56f8a6fc",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/drizzle/0007_student_presence.sql",
+      "bytes": 546,
+      "sha256": "1bd6903ec61a77879cd2389adc49b401d90713b6734734442923e3bbe73d989b",
+      "sourceSha256": "1bd6903ec61a77879cd2389adc49b401d90713b6734734442923e3bbe73d989b",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/drizzle/meta/0000_snapshot.json",
+      "bytes": 14448,
+      "sha256": "ef0c64d6e383ad2a55eadee503e0b8f59037974c63377f43315b05d787f030e6",
+      "sourceSha256": "ef0c64d6e383ad2a55eadee503e0b8f59037974c63377f43315b05d787f030e6",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/drizzle/meta/0001_snapshot.json",
+      "bytes": 14665,
+      "sha256": "05588624d5f9d1a06c7fabea5c4f336d16d028f8a459af91b85208c93a436abe",
+      "sourceSha256": "05588624d5f9d1a06c7fabea5c4f336d16d028f8a459af91b85208c93a436abe",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/drizzle/meta/0002_snapshot.json",
+      "bytes": 27751,
+      "sha256": "433f1cac33b19ee53fe8caee0eab0a6d59cf2a80cb328f90378fa0db6acf9e78",
+      "sourceSha256": "433f1cac33b19ee53fe8caee0eab0a6d59cf2a80cb328f90378fa0db6acf9e78",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/drizzle/meta/0003_snapshot.json",
+      "bytes": 31253,
+      "sha256": "37894726af2c9a905e99ef2c55f443d239229110280ab4d33a3d132cc4b1d48b",
+      "sourceSha256": "37894726af2c9a905e99ef2c55f443d239229110280ab4d33a3d132cc4b1d48b",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/drizzle/meta/0004_snapshot.json",
+      "bytes": 31251,
+      "sha256": "9a0874247b43a64d2396adede1a5ae863422742cc02c291d4858391dc0564429",
+      "sourceSha256": "9a0874247b43a64d2396adede1a5ae863422742cc02c291d4858391dc0564429",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/drizzle/meta/0005_snapshot.json",
+      "bytes": 31477,
+      "sha256": "c5fed89d64c6c3ea432b9dd363d8b66f101c7913685f4bb9decbb912deb90a6d",
+      "sourceSha256": "c5fed89d64c6c3ea432b9dd363d8b66f101c7913685f4bb9decbb912deb90a6d",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/drizzle/meta/0006_snapshot.json",
+      "bytes": 34969,
+      "sha256": "ef13fd282f5f584dfdcdd5a1bca7ac6a1303ad779b17de7f7aa4d5a1a0e34276",
+      "sourceSha256": "ef13fd282f5f584dfdcdd5a1bca7ac6a1303ad779b17de7f7aa4d5a1a0e34276",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/drizzle/meta/0007_snapshot.json",
+      "bytes": 37011,
+      "sha256": "f09f7b92f1d39f431f2ff71ef73be9fe3a9e9cfbc7b6735fe22aca3e5fed3084",
+      "sourceSha256": "f09f7b92f1d39f431f2ff71ef73be9fe3a9e9cfbc7b6735fe22aca3e5fed3084",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/drizzle/meta/_journal.json",
+      "bytes": 1282,
+      "sha256": "903be1995044cf4d243956af31972598ce7f23ff9b68c33c886978ff47c97061",
+      "sourceSha256": "903be1995044cf4d243956af31972598ce7f23ff9b68c33c886978ff47c97061",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/eslint.config.mjs",
+      "bytes": 874,
+      "sha256": "8ca86af56c21d433c46bfebeb8980b64b6d4ffa0dc3cf3d2ec1ad923b983f38c",
+      "sourceSha256": "8ca86af56c21d433c46bfebeb8980b64b6d4ffa0dc3cf3d2ec1ad923b983f38c",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/examples/d1/app/api/notes/route.ts",
+      "bytes": 1758,
+      "sha256": "b0b134b9b0b4a9f5947abbd13fd4425b88b59c64f91db1aacb0cecbc16c38f45",
+      "sourceSha256": "b0b134b9b0b4a9f5947abbd13fd4425b88b59c64f91db1aacb0cecbc16c38f45",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/examples/d1/db/schema.ts",
+      "bytes": 379,
+      "sha256": "1acd70317bcaf22cb140436fb47754c2144e7c2adfc59a3f427ecb1d816fa0f3",
+      "sourceSha256": "1acd70317bcaf22cb140436fb47754c2144e7c2adfc59a3f427ecb1d816fa0f3",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/hooks/use-mobile.ts",
+      "bytes": 584,
+      "sha256": "d2377fbad5ad2bdf7fa896a68c36ac8bf4aa74a974b2061f77b41ae58d623001",
+      "sourceSha256": "d2377fbad5ad2bdf7fa896a68c36ac8bf4aa74a974b2061f77b41ae58d623001",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/lib/additional-questions.mjs",
+      "bytes": 1534,
+      "sha256": "38bad34314827c77d3a5b41ceea2924a11a78443d2aaff471cce7ce92a6ac977",
+      "sourceSha256": "38bad34314827c77d3a5b41ceea2924a11a78443d2aaff471cce7ce92a6ac977",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/lib/additional-questions/ancient.mjs",
+      "bytes": 55985,
+      "sha256": "c7edbc9a9edc4bf05f5974d6a1b1942abc640bbcdd86397d98812c09d55aff13",
+      "sourceSha256": "c7edbc9a9edc4bf05f5974d6a1b1942abc640bbcdd86397d98812c09d55aff13",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/lib/additional-questions/goryeo.mjs",
+      "bytes": 40237,
+      "sha256": "7a675ba63b26bd314864013e903e9121b1eff9c8cfecf3f11691a47b9258e88b",
+      "sourceSha256": "7a675ba63b26bd314864013e903e9121b1eff9c8cfecf3f11691a47b9258e88b",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/lib/additional-questions/later.mjs",
+      "bytes": 59470,
+      "sha256": "9082fe79b7af0fae18b8ab2bdfc33ef903da4b4a1b1082fdcc4dd0da96ec3d22",
+      "sourceSha256": "9082fe79b7af0fae18b8ab2bdfc33ef903da4b4a1b1082fdcc4dd0da96ec3d22",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/lib/additional-questions/playful.mjs",
+      "bytes": 6078,
+      "sha256": "86c097f59a30ed2251ff54f509457d0c20350b1de7d7806f87ce3dec2b82677e",
+      "sourceSha256": "86c097f59a30ed2251ff54f509457d0c20350b1de7d7806f87ce3dec2b82677e",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/lib/class-atlas.mjs",
+      "bytes": 5489,
+      "sha256": "6d13f6eff0180ebfdd8744f7da3ab2753d488fc3ccb5b85e3a64ebb42fe39cd9",
+      "sourceSha256": "6d13f6eff0180ebfdd8744f7da3ab2753d488fc3ccb5b85e3a64ebb42fe39cd9",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/lib/connector-context.ts",
+      "bytes": 629,
+      "sha256": "b6ed4b64aa9cc167c32ac4e6b43d6a35a40f5c4bd0a0cda2376edad09a794346",
+      "sourceSha256": "b6ed4b64aa9cc167c32ac4e6b43d6a35a40f5c4bd0a0cda2376edad09a794346",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/lib/connector-contract.mts",
+      "bytes": 5535,
+      "sha256": "b8324851866ee9b24c2859bde2d1668a1181d02f77638f41c11f69886c87686a",
+      "sourceSha256": "b8324851866ee9b24c2859bde2d1668a1181d02f77638f41c11f69886c87686a",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/lib/connector-errors.mts",
+      "bytes": 2800,
+      "sha256": "d0f81b7de346e8662b1c64489b16007395db98ee69733c08b2ffa11068967ee6",
+      "sourceSha256": "d0f81b7de346e8662b1c64489b16007395db98ee69733c08b2ffa11068967ee6",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/lib/connector-preview.d.ts",
+      "bytes": 445,
+      "sha256": "3c8745ae3593f71b02f2d4ade7b445b3c0fcbcd27934cbe4cc820afa24fa2f67",
+      "sourceSha256": "3c8745ae3593f71b02f2d4ade7b445b3c0fcbcd27934cbe4cc820afa24fa2f67",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/lib/connectors.ts",
+      "bytes": 429,
+      "sha256": "0e52938a99ec674a94f3d855072fcf4f42563d0a974660ed6adc5c114ee44609",
+      "sourceSha256": "0e52938a99ec674a94f3d855072fcf4f42563d0a974660ed6adc5c114ee44609",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/lib/exploration-questions.mjs",
+      "bytes": 54711,
+      "sha256": "9a02c89c1119b04b7ef10daa8baeb3a9f93b398129cbd32f7ede7bedd38a0014",
+      "sourceSha256": "9a02c89c1119b04b7ef10daa8baeb3a9f93b398129cbd32f7ede7bedd38a0014",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/lib/game-data.mjs",
+      "bytes": 1555,
+      "sha256": "9cace891cf7147e7358efa1ce434183bf1847cc4af565279929bd3dd569324d7",
+      "sourceSha256": "9cace891cf7147e7358efa1ce434183bf1847cc4af565279929bd3dd569324d7",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/lib/game-server.mjs",
+      "bytes": 83422,
+      "sha256": "d07bed68befb5cc06898d0f2885d729a07de4021ab99f6c74e27d5575736ca76",
+      "sourceSha256": "d07bed68befb5cc06898d0f2885d729a07de4021ab99f6c74e27d5575736ca76",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/lib/historical-data.mjs",
+      "bytes": 94976,
+      "sha256": "4b48c07e9c5c64ca6df6129bbe49f01cde2adabe1ea7dd62c45309ea99223656",
+      "sourceSha256": "4b48c07e9c5c64ca6df6129bbe49f01cde2adabe1ea7dd62c45309ea99223656",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/lib/longplay-questions.mjs",
+      "bytes": 81200,
+      "sha256": "27ab73df084d12cdd5bb175300f2f4c9d1a74007369d5dbe2202339dfade2d72",
+      "sourceSha256": "27ab73df084d12cdd5bb175300f2f4c9d1a74007369d5dbe2202339dfade2d72",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/lib/student-presence.mjs",
+      "bytes": 528,
+      "sha256": "d64021598a156b3dbd97f35c0724b8e69ed3c71cf0849b035bd946ec99772b80",
+      "sourceSha256": "d64021598a156b3dbd97f35c0724b8e69ed3c71cf0849b035bd946ec99772b80",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/lib/utils.ts",
+      "bytes": 183,
+      "sha256": "c2aa0cde88a8b5b5db7718003da1a345bdcce5f31085800b66ff0dddedfb0254",
+      "sourceSha256": "c2aa0cde88a8b5b5db7718003da1a345bdcce5f31085800b66ff0dddedfb0254",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/next.config.ts",
+      "bytes": 140,
+      "sha256": "a972c4f0ffa6dd714e7909b02d1ac19d2f2fe3d01f191efd2c5054bd6f142ec1",
+      "sourceSha256": "a972c4f0ffa6dd714e7909b02d1ac19d2f2fe3d01f191efd2c5054bd6f142ec1",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/package-lock.json",
+      "bytes": 518710,
+      "sha256": "e224d3aa65e17c80c62fbfb9c38b871a4d675608ea7ce1373a979ff27990fd96",
+      "sourceSha256": "e224d3aa65e17c80c62fbfb9c38b871a4d675608ea7ce1373a979ff27990fd96",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/package.json",
+      "bytes": 2228,
+      "sha256": "7d583e68faf8431b354b7efd39d165fd1a0d05ac91be943d89817768a76d2b74",
+      "sourceSha256": "7d583e68faf8431b354b7efd39d165fd1a0d05ac91be943d89817768a76d2b74",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/postcss.config.mjs",
+      "bytes": 101,
+      "sha256": "7b299d3d3b16699ddda397c0b2373b3af4f25f8fc9ccc9b3d9e64ef083bc1c21",
+      "sourceSha256": "7b299d3d3b16699ddda397c0b2373b3af4f25f8fc9ccc9b3d9e64ef083bc1c21",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/favicon.svg",
+      "bytes": 431,
+      "sha256": "9f73548159be4f5d319c358ea816411d61eac396c9e229c881966588f2988af2",
+      "sourceSha256": "9f73548159be4f5d319c358ea816411d61eac396c9e229c881966588f2988af2",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/file.svg",
+      "bytes": 393,
+      "sha256": "81a9ce5ca9bc60870c1d72c0fd5b98b2bc5c8c02b0e04fefeab9efcc11277228",
+      "sourceSha256": "81a9ce5ca9bc60870c1d72c0fd5b98b2bc5c8c02b0e04fefeab9efcc11277228",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/additional-demo-questions.mjs",
+      "bytes": 19551,
+      "sha256": "64d9f46b744f933c9683fcc2d8911159cba93503e64291f72502d1f7f78d9e8e",
+      "sourceSha256": "64d9f46b744f933c9683fcc2d8911159cba93503e64291f72502d1f7f78d9e8e",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/additional-questions.mjs",
+      "bytes": 209728,
+      "sha256": "f095d0684775fb9db81b12a36a4147b6ca3d08ea393c977a45b5f41b97cdf66f",
+      "sourceSha256": "f095d0684775fb9db81b12a36a4147b6ca3d08ea393c977a45b5f41b97cdf66f",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/app.mjs",
+      "bytes": 132477,
+      "sha256": "98c1fb4f305fdb29ca23172f8291b2c72d7160f79479ecefd9c1494b1cb7bb88",
+      "sourceSha256": "98c1fb4f305fdb29ca23172f8291b2c72d7160f79479ecefd9c1494b1cb7bb88",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/artifact-art.mjs",
+      "bytes": 27289,
+      "sha256": "9ff52b113ceda5fbd5e5d807e82abce9076dde278079ab2a81134d200c4bcc2b",
+      "sourceSha256": "9ff52b113ceda5fbd5e5d807e82abce9076dde278079ab2a81134d200c4bcc2b",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/assets/characters/ahnchangho-likeness-v1.webp",
+      "bytes": 74630,
+      "sha256": "fe006f5effa3404878f8cf6ff3b8649288161840df408c52783f7aa12d117325",
+      "sourceSha256": "fe006f5effa3404878f8cf6ff3b8649288161840df408c52783f7aa12d117325",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/assets/characters/choichiwon-likeness-v1.webp",
+      "bytes": 173736,
+      "sha256": "15ddfdced338662f99dd1dbc464f5f85d9bfd82d5cfd91e99a875ada21404382",
+      "sourceSha256": "15ddfdced338662f99dd1dbc464f5f85d9bfd82d5cfd91e99a875ada21404382",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/assets/characters/choimuseon-likeness-v1.webp",
+      "bytes": 164392,
+      "sha256": "fa49a5b6eb705bfb9b75a8b09922563f493e68f6704ebb968a314303b19774f6",
+      "sourceSha256": "fa49a5b6eb705bfb9b75a8b09922563f493e68f6704ebb968a314303b19774f6",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/assets/characters/cit-bau-likeness-v1.webp",
+      "bytes": 184380,
+      "sha256": "cd0ebb5b357f7428801d2c9e2069f9714cc7c09a83559f9575be925bc05914ba",
+      "sourceSha256": "cd0ebb5b357f7428801d2c9e2069f9714cc7c09a83559f9575be925bc05914ba",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/assets/characters/cit-bichwi-likeness-v1.webp",
+      "bytes": 143784,
+      "sha256": "aefe463724848842f79ec6ab07dce991616f2888446c59b48e7a35737c10bd37",
+      "sourceSha256": "aefe463724848842f79ec6ab07dce991616f2888446c59b48e7a35737c10bd37",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/assets/characters/cit-buldol-likeness-v1.webp",
+      "bytes": 169354,
+      "sha256": "fd75576a2469eb2c658c9be964b1baee3b4c509f43f9ee82754f328515576113",
+      "sourceSha256": "fd75576a2469eb2c658c9be964b1baee3b4c509f43f9ee82754f328515576113",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/assets/characters/cit-deulsaem-likeness-v1.webp",
+      "bytes": 155362,
+      "sha256": "00373c922a0664a647a4a7be5f47cea20f0e125797add48da487a18dfda234fa",
+      "sourceSha256": "00373c922a0664a647a4a7be5f47cea20f0e125797add48da487a18dfda234fa",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/assets/characters/cit-deundol-likeness-v1.webp",
+      "bytes": 191448,
+      "sha256": "126229ceee7ca836ff25ea4229ad8a71981853cd03a140ec504de551f47c545f",
+      "sourceSha256": "126229ceee7ca836ff25ea4229ad8a71981853cd03a140ec504de551f47c545f",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/assets/characters/cit-garam-likeness-v1.webp",
+      "bytes": 211572,
+      "sha256": "de355f39c7d6fc3826bb57c5ab798e206dcaff52c4722f821e5d2a5e3e546d83",
+      "sourceSha256": "de355f39c7d6fc3826bb57c5ab798e206dcaff52c4722f821e5d2a5e3e546d83",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/assets/characters/cit-goun-likeness-v1.webp",
+      "bytes": 172446,
+      "sha256": "bba67349c9008b37d40d6f285ce3c933ce33c46243be22aef2e8a48d969aa1c8",
+      "sourceSha256": "bba67349c9008b37d40d6f285ce3c933ce33c46243be22aef2e8a48d969aa1c8",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/assets/characters/cit-hangil-likeness-v1.webp",
+      "bytes": 127108,
+      "sha256": "662fd6799681323b38c085955fa0c895a65f0491e5be420e96c4c4cc1d1c12a1",
+      "sourceSha256": "662fd6799681323b38c085955fa0c895a65f0491e5be420e96c4c4cc1d1c12a1",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/assets/characters/cit-heukson-likeness-v1.webp",
+      "bytes": 173430,
+      "sha256": "c4c14a9e68e8f22b204f280e9f9017cdcc077c9770bdc131b026e96a1a356f37",
+      "sourceSha256": "c4c14a9e68e8f22b204f280e9f9017cdcc077c9770bdc131b026e96a1a356f37",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/assets/characters/cit-maru-likeness-v1.webp",
+      "bytes": 187340,
+      "sha256": "8dc23257f96fcd9c6284d21658f1b56eab5dad13a65f6fa3e0b89ec58c66092d",
+      "sourceSha256": "8dc23257f96fcd9c6284d21658f1b56eab5dad13a65f6fa3e0b89ec58c66092d",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/assets/characters/cit-mulgyeol-likeness-v1.webp",
+      "bytes": 212238,
+      "sha256": "9dc20ae9675efd06ed753636dba2aef91dfb5ecfd9e19130cf281875ff3ba23b",
+      "sourceSha256": "9dc20ae9675efd06ed753636dba2aef91dfb5ecfd9e19130cf281875ff3ba23b",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/assets/characters/cit-neoreun-likeness-v1.webp",
+      "bytes": 169348,
+      "sha256": "c1ab20b4a894a65bcc8db7f3f0dc4bbca024e3b1689be5160ba47bc9ba441144",
+      "sourceSha256": "c1ab20b4a894a65bcc8db7f3f0dc4bbca024e3b1689be5160ba47bc9ba441144",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/assets/characters/cit-neoul-likeness-v1.webp",
+      "bytes": 199456,
+      "sha256": "d7ae0c994ffb52f6c385832451717f68049269ffdfaacfa49153efcc95e0997e",
+      "sourceSha256": "d7ae0c994ffb52f6c385832451717f68049269ffdfaacfa49153efcc95e0997e",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/assets/characters/cit-silbi-likeness-v1.webp",
+      "bytes": 177396,
+      "sha256": "d83afe6b4ff328d5269d8b3adf56526964bd43cffac6a9cabf208659203d6bca",
+      "sourceSha256": "d83afe6b4ff328d5269d8b3adf56526964bd43cffac6a9cabf208659203d6bca",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/assets/characters/cit-soldol-likeness-v1.webp",
+      "bytes": 170680,
+      "sha256": "52933506e6e52bad036f3b38b58c233346f7c867e448ab7ebc05fa583170337b",
+      "sourceSha256": "52933506e6e52bad036f3b38b58c233346f7c867e448ab7ebc05fa583170337b",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/assets/characters/cit-yeonhwa-likeness-v1.webp",
+      "bytes": 150206,
+      "sha256": "c72a88e4258cd4055e1a261da2984950481f18e79a5f46843c0c5826b8177441",
+      "sourceSha256": "c72a88e4258cd4055e1a261da2984950481f18e79a5f46843c0c5826b8177441",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/assets/characters/daejoyeong-likeness-v1.webp",
+      "bytes": 197600,
+      "sha256": "a7a824563d6af5c1688df86e231ef07e5a5700a194e462b3955f385288e87079",
+      "sourceSha256": "a7a824563d6af5c1688df86e231ef07e5a5700a194e462b3955f385288e87079",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/assets/characters/dangun-likeness-v1.webp",
+      "bytes": 216190,
+      "sha256": "0c3db0d25dddb567525abf113fc37d895e56714f01beb77a4e8186b56bef4da1",
+      "sourceSha256": "0c3db0d25dddb567525abf113fc37d895e56714f01beb77a4e8186b56bef4da1",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/assets/characters/ganggamchan-likeness-v1.webp",
+      "bytes": 182766,
+      "sha256": "a1ba70a9f64e4a5a5df8a1f5e5e24114b43533c2d06d91b87bed65a800b257ad",
+      "sourceSha256": "a1ba70a9f64e4a5a5df8a1f5e5e24114b43533c2d06d91b87bed65a800b257ad",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/assets/characters/gongmin-likeness-v1.webp",
+      "bytes": 177800,
+      "sha256": "e2c37e9fef9b891fcec1ab0723489f480b820fd5f024c0d53fda4a2e5c131ce6",
+      "sourceSha256": "e2c37e9fef9b891fcec1ab0723489f480b820fd5f024c0d53fda4a2e5c131ce6",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/assets/characters/gwanggaeto-likeness-v1.webp",
+      "bytes": 216658,
+      "sha256": "c42bc439e7a312b6333a9faf238f14285e620b31b3a2b2088e999050e583a25a",
+      "sourceSha256": "c42bc439e7a312b6333a9faf238f14285e620b31b3a2b2088e999050e583a25a",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/assets/characters/gwangjong-likeness-v1.webp",
+      "bytes": 165902,
+      "sha256": "0d6565f54622da71e13ca0cde8f898af98fe2fc63d9af825f7e69f7879926028",
+      "sourceSha256": "0d6565f54622da71e13ca0cde8f898af98fe2fc63d9af825f7e69f7879926028",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/assets/characters/heojun-likeness-v1.webp",
+      "bytes": 157302,
+      "sha256": "144d0d841334c353acbd7ad3847745124b0bda71808cfa16f863590d0fddb9d8",
+      "sourceSha256": "144d0d841334c353acbd7ad3847745124b0bda71808cfa16f863590d0fddb9d8",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/assets/characters/ilyeon-likeness-v1.webp",
+      "bytes": 145796,
+      "sha256": "0326e8895473bd8844ff450612f90480a2c4ed70adad4b842943e85e7676ca25",
+      "sourceSha256": "0326e8895473bd8844ff450612f90480a2c4ed70adad4b842943e85e7676ca25",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/assets/characters/jangbogo-likeness-v1.webp",
+      "bytes": 187684,
+      "sha256": "b81460ae492e86ae2df5ad3bcd8ee814cd928c488ffe1fe34256edb5f9fba4de",
+      "sourceSha256": "b81460ae492e86ae2df5ad3bcd8ee814cd928c488ffe1fe34256edb5f9fba4de",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/assets/characters/jangyeongsil-likeness-v1.webp",
+      "bytes": 144248,
+      "sha256": "f323df8695e3cffc0684fade1ab435c2e698dad821f75f5274d513d8549dd73c",
+      "sourceSha256": "f323df8695e3cffc0684fade1ab435c2e698dad821f75f5274d513d8549dd73c",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/assets/characters/jeongjo-likeness-v1.webp",
+      "bytes": 176942,
+      "sha256": "2e1164c88405783c312c815f20bff3ab72e533440826d8fd8c9f2b99e0f1e06e",
+      "sourceSha256": "2e1164c88405783c312c815f20bff3ab72e533440826d8fd8c9f2b99e0f1e06e",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/assets/characters/jeongyakyong-likeness-v1.webp",
+      "bytes": 114248,
+      "sha256": "c342e7f2f2d38a4a4d82c5bf2dcb8e0a05bd5a3ccc6bc829144763aa6eaeeadf",
+      "sourceSha256": "c342e7f2f2d38a4a4d82c5bf2dcb8e0a05bd5a3ccc6bc829144763aa6eaeeadf",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/assets/characters/jinheung-likeness-v1.webp",
+      "bytes": 220180,
+      "sha256": "d31fb9ead8520115e02f7d8e184a9cbfdf02e834be58638e2b1ec573d7a83795",
+      "sourceSha256": "d31fb9ead8520115e02f7d8e184a9cbfdf02e834be58638e2b1ec573d7a83795",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/assets/characters/jun-likeness-v1.webp",
+      "bytes": 161906,
+      "sha256": "64b435ad0ca1c8c021a4962a3cb62641b69b34ae167a35436539a7575272ab75",
+      "sourceSha256": "64b435ad0ca1c8c021a4962a3cb62641b69b34ae167a35436539a7575272ab75",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/assets/characters/kimgu-likeness-v1.png",
+      "bytes": 1506069,
+      "sha256": "b62cc07539c36ac8019f82eeb339b65df3642f3ef18dd8b122a3ec566f1141e6",
+      "sourceSha256": "b62cc07539c36ac8019f82eeb339b65df3642f3ef18dd8b122a3ec566f1141e6",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/assets/characters/kimhongdo-likeness-v1.webp",
+      "bytes": 122386,
+      "sha256": "3d5b6eb46fb77a9f8c8bf5e33c95faf941fd8a4acd8ed99a9bebb2b185c0841d",
+      "sourceSha256": "3d5b6eb46fb77a9f8c8bf5e33c95faf941fd8a4acd8ed99a9bebb2b185c0841d",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/assets/characters/munikjeom-likeness-v1.webp",
+      "bytes": 143730,
+      "sha256": "0584e84352fbfc94a0dbdbc2ccc8b02190815ed41fded2e66d13a3df46489dc2",
+      "sourceSha256": "0584e84352fbfc94a0dbdbc2ccc8b02190815ed41fded2e66d13a3df46489dc2",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/assets/characters/munmu-likeness-v1.webp",
+      "bytes": 200084,
+      "sha256": "9e81a722c842be627d48986ad27a2a38ed59f2585f27727ff8a49228e4c14d07",
+      "sourceSha256": "9e81a722c842be627d48986ad27a2a38ed59f2585f27727ff8a49228e4c14d07",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/assets/characters/saimdang-likeness-v1.webp",
+      "bytes": 122944,
+      "sha256": "9d6714a646f7170160e5e950b335d245a36ddf2cd15e641f65b9aff9dbc2621a",
+      "sourceSha256": "9d6714a646f7170160e5e950b335d245a36ddf2cd15e641f65b9aff9dbc2621a",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/assets/characters/sejong-likeness-v1.png",
+      "bytes": 2047150,
+      "sha256": "d64372b6d00f013f63d519a929440c4dbda16ffc4b072891f8668d76e79dd27c",
+      "sourceSha256": "d64372b6d00f013f63d519a929440c4dbda16ffc4b072891f8668d76e79dd27c",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/assets/characters/seohee-likeness-v1.webp",
+      "bytes": 139444,
+      "sha256": "006eb45c7ff35ae063890948b21626d3ba30b1825197701cc0b6d02a87475106",
+      "sourceSha256": "006eb45c7ff35ae063890948b21626d3ba30b1825197701cc0b6d02a87475106",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/assets/characters/seondeok-likeness-v1.webp",
+      "bytes": 228718,
+      "sha256": "850034a64a018111116457121cfd855e25facdb9e4e11d13f988928ca565af51",
+      "sourceSha256": "850034a64a018111116457121cfd855e25facdb9e4e11d13f988928ca565af51",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/assets/characters/seong-likeness-v1.webp",
+      "bytes": 193494,
+      "sha256": "d0f3cc2294233a1040e27bda75f881bcce2ee0dcdd9edb6b941a23caaa221bca",
+      "sourceSha256": "d0f3cc2294233a1040e27bda75f881bcce2ee0dcdd9edb6b941a23caaa221bca",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/assets/characters/ugeo-likeness-v1.webp",
+      "bytes": 185228,
+      "sha256": "41acd4e312df37adb7cc54bb8de4ee056523aa38a328014fabab44f0a3dd3ad8",
+      "sourceSha256": "41acd4e312df37adb7cc54bb8de4ee056523aa38a328014fabab44f0a3dd3ad8",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/assets/characters/wanggeon-likeness-v1.webp",
+      "bytes": 211478,
+      "sha256": "4d1725d770bda1117751d39b6e3528a28dcf6cbb766dd95c8408ac5f3ecd118c",
+      "sourceSha256": "4d1725d770bda1117751d39b6e3528a28dcf6cbb766dd95c8408ac5f3ecd118c",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/assets/characters/wiman-likeness-v1.webp",
+      "bytes": 200950,
+      "sha256": "02aba937c1051b0bfeaa469ec373aeac78b212bf92296534913a73999375ffd1",
+      "sourceSha256": "02aba937c1051b0bfeaa469ec373aeac78b212bf92296534913a73999375ffd1",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/assets/characters/yisunshin-likeness-v1.webp",
+      "bytes": 205532,
+      "sha256": "0303d2484a1d3bd8bac60fed888d96d679cd449dcd321b97ba646d330d26c13a",
+      "sourceSha256": "0303d2484a1d3bd8bac60fed888d96d679cd449dcd321b97ba646d330d26c13a",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/assets/characters/yugwansun-likeness-v1.webp",
+      "bytes": 94846,
+      "sha256": "a6e1d4c911e1cb0d15680145249168b8829d30692657752628fb528dfd45f161",
+      "sourceSha256": "a6e1d4c911e1cb0d15680145249168b8829d30692657752628fb528dfd45f161",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/assets/characters/yundongju-likeness-v1.webp",
+      "bytes": 87902,
+      "sha256": "6b5982d883748d51ada461e03e5ff5599dfdae9e30b13a440118147f37130bb7",
+      "sourceSha256": "6b5982d883748d51ada461e03e5ff5599dfdae9e30b13a440118147f37130bb7",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/assets/civilization-hero.png",
+      "bytes": 2588638,
+      "sha256": "c6aea138812eddba3e460e27d8749a3b7c02178decf33887b29ef6998e438377",
+      "sourceSha256": "c6aea138812eddba3e460e27d8749a3b7c02178decf33887b29ef6998e438377",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/atlas/README.md",
+      "bytes": 2202,
+      "sha256": "2fd536fbe7a4f3541f721ec251f555ed8cc74298c252997aef814dc3503fac4f",
+      "sourceSha256": "2fd536fbe7a4f3541f721ec251f555ed8cc74298c252997aef814dc3503fac4f",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/atlas/atlas-core.mjs",
+      "bytes": 3695,
+      "sha256": "3c0e226ec00df94338bf12aac5fdb98ee758fe5e6ed87568f5f44b1d6528f2ed",
+      "sourceSha256": "3c0e226ec00df94338bf12aac5fdb98ee758fe5e6ed87568f5f44b1d6528f2ed",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/atlas/atlas-view.mjs",
+      "bytes": 8084,
+      "sha256": "27f650758e0958a07ffe9da1bb604354e06d1f4d63b824669ee510295d13335a",
+      "sourceSha256": "27f650758e0958a07ffe9da1bb604354e06d1f4d63b824669ee510295d13335a",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/atlas/data/NOTICE.md",
+      "bytes": 2196,
+      "sha256": "f1cf8b53a32baf344ba55bd90dd7b2f294652ad91911041a2320cdc345d9ef90",
+      "sourceSha256": "f1cf8b53a32baf344ba55bd90dd7b2f294652ad91911041a2320cdc345d9ef90",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/atlas/data/atlas.json",
+      "bytes": 1298586,
+      "sha256": "5f22732fcb37a24dd99d2be8f9187457accfb2e64e0c4f76a258a4be0cac1ae7",
+      "sourceSha256": "5f22732fcb37a24dd99d2be8f9187457accfb2e64e0c4f76a258a4be0cac1ae7",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/atlas/data/geometry-validation.json",
+      "bytes": 1571,
+      "sha256": "f69af6eddec25cc29a288baa5fbe1672cd899f2bad6027512bd2973727e74870",
+      "sourceSha256": "f69af6eddec25cc29a288baa5fbe1672cd899f2bad6027512bd2973727e74870",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/atlas/data/source/gshhs_i.dat",
+      "bytes": 3606784,
+      "sha256": "ad5e6fcb424b9d6bf86c396d4d982ddf0392fcb9d568b3716e3434f04a733e5d",
+      "sourceSha256": "ad5e6fcb424b9d6bf86c396d4d982ddf0392fcb9d568b3716e3434f04a733e5d",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/atlas/data/source/gshhsmeta_i.dat",
+      "bytes": 2299180,
+      "sha256": "3da1a286c6b0db64d36588c47c64f9e0746d24cbf5aa590c701fc678f92380b2",
+      "sourceSha256": "3da1a286c6b0db64d36588c47c64f9e0746d24cbf5aa590c701fc678f92380b2",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/atlas/data/source/rivers_i.dat",
+      "bytes": 1590176,
+      "sha256": "2c8839785e47d5430fa2ab203f53ecd8c122698bb503e81008de97437a359006",
+      "sourceSha256": "2c8839785e47d5430fa2ab203f53ecd8c122698bb503e81008de97437a359006",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/atlas/data/source/riversmeta_i.dat",
+      "bytes": 1057461,
+      "sha256": "1e9e18aba2b4177064e3c045f35eda4d3218cf46a227f9d2695ba343cd33d0d3",
+      "sourceSha256": "1e9e18aba2b4177064e3c045f35eda4d3218cf46a227f9d2695ba343cd33d0d3",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/atlas/licenses/COPYING",
+      "bytes": 35824,
+      "sha256": "9e7e86ebd79ee44601914c0e2c0e36bdd23ed1a4ea78ef083b0d5ac7b143ea6a",
+      "sourceSha256": "9e7e86ebd79ee44601914c0e2c0e36bdd23ed1a4ea78ef083b0d5ac7b143ea6a",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/atlas/licenses/COPYING.LESSER",
+      "bytes": 7816,
+      "sha256": "7306abcbefda1d0e92fdd5c22cde68d0e3edf9579d3c86780dfa4e86bcfce364",
+      "sourceSha256": "7306abcbefda1d0e92fdd5c22cde68d0e3edf9579d3c86780dfa4e86bcfce364",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/atlas/src/atlas-core.js",
+      "bytes": 3751,
+      "sha256": "746ab3ccf97f3c818c1c2f4484810a13972f7bab3fac58bd5ad3e85817b7109f",
+      "sourceSha256": "746ab3ccf97f3c818c1c2f4484810a13972f7bab3fac58bd5ad3e85817b7109f",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/atlas/src/prepare_map.py",
+      "bytes": 9285,
+      "sha256": "e50b30b88da14cf0c45eb758eae217c73220465f2d73e65cb7deb1b4ec883123",
+      "sourceSha256": "e50b30b88da14cf0c45eb758eae217c73220465f2d73e65cb7deb1b4ec883123",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/audio.mjs",
+      "bytes": 15592,
+      "sha256": "a877b79ffeb8b1cad83d341340827825596ffc63579a2a2fbd1c5b7a2c6e12ed",
+      "sourceSha256": "a877b79ffeb8b1cad83d341340827825596ffc63579a2a2fbd1c5b7a2c6e12ed",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/avatar-art.mjs",
+      "bytes": 48651,
+      "sha256": "311f0f62c68e4545e78523ea22cb1b4066583e123c7aa820903869d24a7719b0",
+      "sourceSha256": "311f0f62c68e4545e78523ea22cb1b4066583e123c7aa820903869d24a7719b0",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/avatar-ui.mjs",
+      "bytes": 10452,
+      "sha256": "6aa3961600ae2ed9a862200ea58eb017e9c05173abf33bbb49b4a758429bec6a",
+      "sourceSha256": "6aa3961600ae2ed9a862200ea58eb017e9c05173abf33bbb49b4a758429bec6a",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/avatar.css",
+      "bytes": 10072,
+      "sha256": "63bfbb11b4356ca541a81b7d4f1672e6c4442f0048bf14a9d34c501c1c3db4f2",
+      "sourceSha256": "63bfbb11b4356ca541a81b7d4f1672e6c4442f0048bf14a9d34c501c1c3db4f2",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/browser-compat.css",
+      "bytes": 740,
+      "sha256": "7b31fdd1a7d3035872914233b9ca4c7893f383bce64c9f05f50dd5774fc622c1",
+      "sourceSha256": "7b31fdd1a7d3035872914233b9ca4c7893f383bce64c9f05f50dd5774fc622c1",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/browser-compat.mjs",
+      "bytes": 2927,
+      "sha256": "012cd45909ecc81e7310c7181583763dbd46198c31998a8fb7ec6e24414d2b8c",
+      "sourceSha256": "012cd45909ecc81e7310c7181583763dbd46198c31998a8fb7ec6e24414d2b8c",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/building-art.mjs",
+      "bytes": 38094,
+      "sha256": "43c7fbcdfa816e1028d8ffefb5f9815350dcabf63c19be90217def48f31b3cd3",
+      "sourceSha256": "43c7fbcdfa816e1028d8ffefb5f9815350dcabf63c19be90217def48f31b3cd3",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/building-ui.mjs",
+      "bytes": 3187,
+      "sha256": "ff94203fcb73c23d585440c244511b41a9addf206628b2f5dddf0251d62f5733",
+      "sourceSha256": "ff94203fcb73c23d585440c244511b41a9addf206628b2f5dddf0251d62f5733",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/catalog.mjs",
+      "bytes": 19273,
+      "sha256": "229bdc0a2c4eb5c2ef5a13e565a8ef44e50e7d3ac1b4073094102c5751b40ecc",
+      "sourceSha256": "229bdc0a2c4eb5c2ef5a13e565a8ef44e50e7d3ac1b4073094102c5751b40ecc",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/character-effects.mjs",
+      "bytes": 12825,
+      "sha256": "5d2fb011ea1c3d173b6cc227899275b350ed74b29357e34f5c442b1a8e0b6549",
+      "sourceSha256": "5d2fb011ea1c3d173b6cc227899275b350ed74b29357e34f5c442b1a8e0b6549",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/character-illustrations.mjs",
+      "bytes": 35882,
+      "sha256": "db89662f6286af5ef3dcbb72fb676dd084633bcfa7f609aec9ab75b778e61ca8",
+      "sourceSha256": "db89662f6286af5ef3dcbb72fb676dd084633bcfa7f609aec9ab75b778e61ca8",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/character-visuals.mjs",
+      "bytes": 5784,
+      "sha256": "5262cb43b71f16e67da14aa2f9b7c09b9223795348f6df17e0715a80c44bd2a3",
+      "sourceSha256": "5262cb43b71f16e67da14aa2f9b7c09b9223795348f6df17e0715a80c44bd2a3",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/civ-data.mjs",
+      "bytes": 159360,
+      "sha256": "e0b1ac0371a48dfe5217d46337b365d7231e85a63ac0ee3409195d68b914c5e4",
+      "sourceSha256": "e0b1ac0371a48dfe5217d46337b365d7231e85a63ac0ee3409195d68b914c5e4",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/civ-engine.mjs",
+      "bytes": 78560,
+      "sha256": "bb1033a195a88cff912d96a7d89595026f9039f7e0f319acbe997c10303b3fd0",
+      "sourceSha256": "bb1033a195a88cff912d96a7d89595026f9039f7e0f319acbe997c10303b3fd0",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/civ.css",
+      "bytes": 50247,
+      "sha256": "d9e48a7486d6fb2c4f14fbb3e642a65a0e005cc01114f351f180db222ab2b5be",
+      "sourceSha256": "d9e48a7486d6fb2c4f14fbb3e642a65a0e005cc01114f351f180db222ab2b5be",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/class-access.css",
+      "bytes": 2399,
+      "sha256": "6c5070f4ecf97dd640bf9c0fe83a7b3d833014f556aaf5136b61d80c522b5fe7",
+      "sourceSha256": "6c5070f4ecf97dd640bf9c0fe83a7b3d833014f556aaf5136b61d80c522b5fe7",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/class-access.mjs",
+      "bytes": 3794,
+      "sha256": "5fc6306a45f84faebcf8ac634e169e3f8425ec8b7e25fa3be5931858cc61f31b",
+      "sourceSha256": "5fc6306a45f84faebcf8ac634e169e3f8425ec8b7e25fa3be5931858cc61f31b",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/collection-ui.mjs",
+      "bytes": 21451,
+      "sha256": "8449bd93de8027cc90249a19aa938956dae446edc863c10f03ab996b195051bc",
+      "sourceSha256": "8449bd93de8027cc90249a19aa938956dae446edc863c10f03ab996b195051bc",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/cosmetic-art.mjs",
+      "bytes": 38008,
+      "sha256": "62a81c9846d373050f26992dbbb834c9b7b102e68b0ef9c46241be5655878bb4",
+      "sourceSha256": "62a81c9846d373050f26992dbbb834c9b7b102e68b0ef9c46241be5655878bb4",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/cosmetic-shop-ui.mjs",
+      "bytes": 11784,
+      "sha256": "a8b77998fb75aa3cde1e2f8ba23b77823a087e2e7b24946ff8ef87bf294a80bf",
+      "sourceSha256": "a8b77998fb75aa3cde1e2f8ba23b77823a087e2e7b24946ff8ef87bf294a80bf",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/cosmetic-shop.css",
+      "bytes": 13361,
+      "sha256": "d377f6986b351de48bdccc9d9d5e1583c0ad66a5df05858f13bdd5ba89f8145a",
+      "sourceSha256": "d377f6986b351de48bdccc9d9d5e1583c0ad66a5df05858f13bdd5ba89f8145a",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/cosmetic-shop.mjs",
+      "bytes": 13749,
+      "sha256": "4ae2e17da02c0e26965ca87d915be4bfd473513abe1b39a39af88f695162e46b",
+      "sourceSha256": "4ae2e17da02c0e26965ca87d915be4bfd473513abe1b39a39af88f695162e46b",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/demo-data.mjs",
+      "bytes": 4444,
+      "sha256": "31d456c6b926a6678e193ddb5ced5bb862f60d6083ead2a9d333ff12f4fa42e1",
+      "sourceSha256": "31d456c6b926a6678e193ddb5ced5bb862f60d6083ead2a9d333ff12f4fa42e1",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/development-config.mjs",
+      "bytes": 4137,
+      "sha256": "c9519af3313b9b68d0310867beca01f27ae07b9d0500a41aa890ad6c8f885f2b",
+      "sourceSha256": "c9519af3313b9b68d0310867beca01f27ae07b9d0500a41aa890ad6c8f885f2b",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/development-engine.mjs",
+      "bytes": 21460,
+      "sha256": "624dde67950d8fcb60c7961b6f92d2860815f0ad53febdd3d588ddce2973b440",
+      "sourceSha256": "624dde67950d8fcb60c7961b6f92d2860815f0ad53febdd3d588ddce2973b440",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/development-ui.mjs",
+      "bytes": 12867,
+      "sha256": "dd3d988393cb4795b6dda05dd5e4302efbb7c8efa873f08c50acc6ea5c0e9042",
+      "sourceSha256": "dd3d988393cb4795b6dda05dd5e4302efbb7c8efa873f08c50acc6ea5c0e9042",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/dialog-compat.mjs",
+      "bytes": 2869,
+      "sha256": "c864e3d3ba5e13dd24563ed504d75843b4db536d531756b0911169ea7afaa8f1",
+      "sourceSha256": "c864e3d3ba5e13dd24563ed504d75843b4db536d531756b0911169ea7afaa8f1",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/discovery-ui.mjs",
+      "bytes": 7315,
+      "sha256": "e62ac5a42a4fd9e8838664e9f3b022376281767bffb16fbfe6817eabb57e4e86",
+      "sourceSha256": "e62ac5a42a4fd9e8838664e9f3b022376281767bffb16fbfe6817eabb57e4e86",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/exhibit-world.css",
+      "bytes": 1415,
+      "sha256": "e22c47882f57b760849da156fa05ff6ad5e61d28f0150b84d6a4c1bc3ff6faa7",
+      "sourceSha256": "e22c47882f57b760849da156fa05ff6ad5e61d28f0150b84d6a4c1bc3ff6faa7",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/exhibit-world.mjs",
+      "bytes": 7450,
+      "sha256": "b0237d566c7cbe8addcbf9b2d0798a2b46340fa49b478eca6b9748061ee3fcce",
+      "sourceSha256": "b0237d566c7cbe8addcbf9b2d0798a2b46340fa49b478eca6b9748061ee3fcce",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/exhibition-ui.css",
+      "bytes": 9360,
+      "sha256": "dec6a595c983e6cf504a8c494a2810d27557ca7f34a7d939ba23bc656b03a06b",
+      "sourceSha256": "dec6a595c983e6cf504a8c494a2810d27557ca7f34a7d939ba23bc656b03a06b",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/expansion-data.mjs",
+      "bytes": 24203,
+      "sha256": "c022a1f383d3f965af307b614caed3c485311eb24d366cd5934f19b12676f58c",
+      "sourceSha256": "c022a1f383d3f965af307b614caed3c485311eb24d366cd5934f19b12676f58c",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/expansion.css",
+      "bytes": 18867,
+      "sha256": "f8e70c66b00dab2d89fc1da8fc1a76ea0ece0d82738a318b6d0e9c2e4426ddb2",
+      "sourceSha256": "f8e70c66b00dab2d89fc1da8fc1a76ea0ece0d82738a318b6d0e9c2e4426ddb2",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/game-chrome.css",
+      "bytes": 42767,
+      "sha256": "6d3169ef901be0124487a94c9ade2757456e5bbcbd739580981fbf9039ff7dc5",
+      "sourceSha256": "6d3169ef901be0124487a94c9ade2757456e5bbcbd739580981fbf9039ff7dc5",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/game-chrome.mjs",
+      "bytes": 16539,
+      "sha256": "dcdacec1a8ca51970b0abafa08db5e57f18ac45fa62cac1fc8d5b4a161246565",
+      "sourceSha256": "dcdacec1a8ca51970b0abafa08db5e57f18ac45fa62cac1fc8d5b4a161246565",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/game-data.mjs",
+      "bytes": 1470,
+      "sha256": "3cff9a38551ac03afef7c75f6b8ec4b09dda8ca406c252d42cca338448c4dac1",
+      "sourceSha256": "3cff9a38551ac03afef7c75f6b8ec4b09dda8ca406c252d42cca338448c4dac1",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/game-icons.mjs",
+      "bytes": 15026,
+      "sha256": "bea139be30401d04e970bdb4845c95a76ccb878e6368364b1296a15dd4db00b0",
+      "sourceSha256": "bea139be30401d04e970bdb4845c95a76ccb878e6368364b1296a15dd4db00b0",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/game-panels.css",
+      "bytes": 63320,
+      "sha256": "84fda8be613ec8cf3782e54a83c6cabfc8c72b6f47e5e27690091794a10f17a7",
+      "sourceSha256": "84fda8be613ec8cf3782e54a83c6cabfc8c72b6f47e5e27690091794a10f17a7",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/geographic-atlas.css",
+      "bytes": 12662,
+      "sha256": "faf24341909fed85baf6464c050b58de8c429e4f7f74d0f0af3ed82860ce3ed7",
+      "sourceSha256": "faf24341909fed85baf6464c050b58de8c429e4f7f74d0f0af3ed82860ce3ed7",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/geographic-atlas.mjs",
+      "bytes": 27627,
+      "sha256": "60fc704190f1c83db8c6048b210bbc33226030bb7e365fe571db6fff929a359a",
+      "sourceSha256": "60fc704190f1c83db8c6048b210bbc33226030bb7e365fe571db6fff929a359a",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/graphics-upgrade.css",
+      "bytes": 37361,
+      "sha256": "08ffa46f8af421403dc3cbe5103a05864bb1f15e288a6ade6f1e94e24f8b33a0",
+      "sourceSha256": "08ffa46f8af421403dc3cbe5103a05864bb1f15e288a6ade6f1e94e24f8b33a0",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/growth-v9.css",
+      "bytes": 26090,
+      "sha256": "a5fe7e9eb2e7377d8e2727bbe72e54ac24f884e859d8c83cad977cff7cc889d4",
+      "sourceSha256": "a5fe7e9eb2e7377d8e2727bbe72e54ac24f884e859d8c83cad977cff7cc889d4",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/hidden-missions-config.mjs",
+      "bytes": 3678,
+      "sha256": "e1d0ca038e207d1be14dd336d5062a85b3dd00347e18973323ac446987c4fb19",
+      "sourceSha256": "e1d0ca038e207d1be14dd336d5062a85b3dd00347e18973323ac446987c4fb19",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/hidden-missions.mjs",
+      "bytes": 6662,
+      "sha256": "83962b9cddfd8d7684324bc4bf1ef3cbfc9ba5902555a04b21cd12068f7a59c5",
+      "sourceSha256": "83962b9cddfd8d7684324bc4bf1ef3cbfc9ba5902555a04b21cd12068f7a59c5",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/historical-portraits.mjs",
+      "bytes": 3800,
+      "sha256": "6060067f2a34e25d74ed1a8d28b4acb00642bfdf67af9238ee9adc2702bd0bff",
+      "sourceSha256": "6060067f2a34e25d74ed1a8d28b4acb00642bfdf67af9238ee9adc2702bd0bff",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/index.html",
+      "bytes": 2089,
+      "sha256": "5b61ecea9f372b3d2070f6bf840756c9f6569c22c9963a414027fb149758c74e",
+      "sourceSha256": "5b61ecea9f372b3d2070f6bf840756c9f6569c22c9963a414027fb149758c74e",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/learning-ui.mjs",
+      "bytes": 3809,
+      "sha256": "5176c53bd2b41ffb312573a6e424067788a1c9095a6843e61ed7cc81a0edf0d2",
+      "sourceSha256": "5176c53bd2b41ffb312573a6e424067788a1c9095a6843e61ed7cc81a0edf0d2",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/learning-v10.css",
+      "bytes": 2301,
+      "sha256": "790f876233bcb0315c86462a91f5e934f3e16a2e5927e11debbda04a1e758d58",
+      "sourceSha256": "790f876233bcb0315c86462a91f5e934f3e16a2e5927e11debbda04a1e758d58",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/legacy-research-ui.mjs",
+      "bytes": 1624,
+      "sha256": "59a40332919625c9aa688b903e05a072d5426923fed9ad5bea4b2ce6abe3c79c",
+      "sourceSha256": "59a40332919625c9aa688b903e05a072d5426923fed9ad5bea4b2ce6abe3c79c",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/legacy-scenario-research.mjs",
+      "bytes": 10241,
+      "sha256": "6eb4dea41a813eb764bf1cf83d3f3cfed521861b28983e92108bec623ba581e9",
+      "sourceSha256": "6eb4dea41a813eb764bf1cf83d3f3cfed521861b28983e92108bec623ba581e9",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/longplay-decor.mjs",
+      "bytes": 4564,
+      "sha256": "f25eb0c0dd01a7f560c39e7e3c528448985d6199d5ec11e54e45f816efad0b2f",
+      "sourceSha256": "f25eb0c0dd01a7f560c39e7e3c528448985d6199d5ec11e54e45f816efad0b2f",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/longplay-demo-questions.mjs",
+      "bytes": 9057,
+      "sha256": "c03559ebe08a4e5497438a831498771b2f2d4d43a1a4dc35a55d5583a9811adc",
+      "sourceSha256": "c03559ebe08a4e5497438a831498771b2f2d4d43a1a4dc35a55d5583a9811adc",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/longplay-questions.mjs",
+      "bytes": 94957,
+      "sha256": "d5ce869fc885fe43d747ebb1354faf4d695d0f89ea47b17d158dc8f93080183b",
+      "sourceSha256": "d5ce869fc885fe43d747ebb1354faf4d695d0f89ea47b17d158dc8f93080183b",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/longplay-treasures.mjs",
+      "bytes": 10918,
+      "sha256": "05ceb9356883f7b7b464de5a3e133674b7cc71609fbab67bf0f76631e17ad893",
+      "sourceSha256": "05ceb9356883f7b7b464de5a3e133674b7cc71609fbab67bf0f76631e17ad893",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/longplay-ui.mjs",
+      "bytes": 23307,
+      "sha256": "de0e14ce7382f3683e92a8a4d1d4919df03881ac932d9cfd0db45ac9d23325c3",
+      "sourceSha256": "de0e14ce7382f3683e92a8a4d1d4919df03881ac932d9cfd0db45ac9d23325c3",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/longplay.css",
+      "bytes": 13952,
+      "sha256": "35ebca56c006e6a2a9527f1c8293726183ccfaf4b4542cf1158ba12216007a76",
+      "sourceSha256": "35ebca56c006e6a2a9527f1c8293726183ccfaf4b4542cf1158ba12216007a76",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/photo-face-editor.css",
+      "bytes": 8412,
+      "sha256": "c156a9bf8cfa9f6ecf48c3c51f1b352e4a8f33da59f623303f8ffae9fceb0b84",
+      "sourceSha256": "c156a9bf8cfa9f6ecf48c3c51f1b352e4a8f33da59f623303f8ffae9fceb0b84",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/photo-face-editor.mjs",
+      "bytes": 21251,
+      "sha256": "4b53ee7b37dcb1f597757b26db2457824d0442a94ed995c889c98ea0f3ff21a8",
+      "sourceSha256": "4b53ee7b37dcb1f597757b26db2457824d0442a94ed995c889c98ea0f3ff21a8",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/photo-face.mjs",
+      "bytes": 12110,
+      "sha256": "de481e24ee16bf1dfa5500b62e1ad4f75f3d024f2aea38ded23f2911fc6c3e64",
+      "sourceSha256": "de481e24ee16bf1dfa5500b62e1ad4f75f3d024f2aea38ded23f2911fc6c3e64",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/playful-quiz.mjs",
+      "bytes": 2248,
+      "sha256": "bc63931e32eb97183a7e9ee9f38c882cfecb38ee35623fb03c9441659fa4939f",
+      "sourceSha256": "bc63931e32eb97183a7e9ee9f38c882cfecb38ee35623fb03c9441659fa4939f",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/rebirth-art.mjs",
+      "bytes": 6187,
+      "sha256": "6582c725572d12f21252936d441051e0411360626392a84b28e9ed3ac1ad3c2d",
+      "sourceSha256": "6582c725572d12f21252936d441051e0411360626392a84b28e9ed3ac1ad3c2d",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/rebirth-challenges-ui.mjs",
+      "bytes": 2056,
+      "sha256": "e206e98415b43323a9e42eda51f37855f9210400573a959cfe695039a7b2ba6c",
+      "sourceSha256": "e206e98415b43323a9e42eda51f37855f9210400573a959cfe695039a7b2ba6c",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/rebirth-challenges.mjs",
+      "bytes": 5184,
+      "sha256": "0e7d87f914ce182672ec6b0d8290b89c9e5c5749492ec0e71f9db2926f0e9330",
+      "sourceSha256": "0e7d87f914ce182672ec6b0d8290b89c9e5c5749492ec0e71f9db2926f0e9330",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/rebirth-config.mjs",
+      "bytes": 1942,
+      "sha256": "589a15df52eadd096300e07b68ca02ba0227e638f91aee0ae0f4a385d88012f2",
+      "sourceSha256": "589a15df52eadd096300e07b68ca02ba0227e638f91aee0ae0f4a385d88012f2",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/rebirth-engine.mjs",
+      "bytes": 12418,
+      "sha256": "2f927b640b22d4ebc9bab63a195bdf52e34023b531528c0f2b6e23465431193a",
+      "sourceSha256": "2f927b640b22d4ebc9bab63a195bdf52e34023b531528c0f2b6e23465431193a",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/rebirth-ui.mjs",
+      "bytes": 12012,
+      "sha256": "cc1732f59530d7f6d29c270bc5125e0db7bbd5f6a2810eb7daffd6d5c1acd916",
+      "sourceSha256": "cc1732f59530d7f6d29c270bc5125e0db7bbd5f6a2810eb7daffd6d5c1acd916",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/rebirth.css",
+      "bytes": 7408,
+      "sha256": "3fc48608ed8cedde3aaf44ec1baf9bf8ffe5a3723f061d65161f04400b91c36e",
+      "sourceSha256": "3fc48608ed8cedde3aaf44ec1baf9bf8ffe5a3723f061d65161f04400b91c36e",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/refresh-dom.mjs",
+      "bytes": 3531,
+      "sha256": "d64c4426af182fbaa44266a3338291247bacbe490f0d4c0d3553c1c0175fe65b",
+      "sourceSha256": "d64c4426af182fbaa44266a3338291247bacbe490f0d4c0d3553c1c0175fe65b",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/release-info.css",
+      "bytes": 1109,
+      "sha256": "2ee34d93befb904fb13a4ec69d33f374e12d15cc45ba7a9fef82bdfa9f14ae45",
+      "sourceSha256": "2ee34d93befb904fb13a4ec69d33f374e12d15cc45ba7a9fef82bdfa9f14ae45",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/release-info.mjs",
+      "bytes": 725,
+      "sha256": "8281679a8c4e4f4137abf430e0a5e3624734d39cddd2e83c94ab65f4036a3c85",
+      "sourceSha256": "8281679a8c4e4f4137abf430e0a5e3624734d39cddd2e83c94ab65f4036a3c85",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/scenario-data.mjs",
+      "bytes": 5270,
+      "sha256": "9d50a6cba2d77396cdf0c0b59f751b2c4292ddc6865320ef7d16ae94d7726b11",
+      "sourceSha256": "9d50a6cba2d77396cdf0c0b59f751b2c4292ddc6865320ef7d16ae94d7726b11",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/scenario-engine.mjs",
+      "bytes": 21189,
+      "sha256": "5f2b5ca57c0decefbdfff8e8f0f60aeae8a70122fcaf8590e24fc289e2482ca5",
+      "sourceSha256": "5f2b5ca57c0decefbdfff8e8f0f60aeae8a70122fcaf8590e24fc289e2482ca5",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/scenario-ui.css",
+      "bytes": 15685,
+      "sha256": "99904fa719c55943540d2f0c0f888b3890e5c8ae86e38dafd29039e2bac38dc9",
+      "sourceSha256": "99904fa719c55943540d2f0c0f888b3890e5c8ae86e38dafd29039e2bac38dc9",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/scenario-ui.mjs",
+      "bytes": 15051,
+      "sha256": "b9736d11e54f542b44a4b25a24e702c5506686c410e4ac57233258d832bb9880",
+      "sourceSha256": "b9736d11e54f542b44a4b25a24e702c5506686c410e4ac57233258d832bb9880",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/scenario-world.css",
+      "bytes": 1162,
+      "sha256": "176eb5c2fbad98b6973b8c28bc33db3f92d049a209802b240923169913ca4aad",
+      "sourceSha256": "176eb5c2fbad98b6973b8c28bc33db3f92d049a209802b240923169913ca4aad",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/scenario-world.mjs",
+      "bytes": 3567,
+      "sha256": "b8a841ba3a0ceec5df865233a8d118771f211a2f2e62cab2ff95ef3a1948c083",
+      "sourceSha256": "b8a841ba3a0ceec5df865233a8d118771f211a2f2e62cab2ff95ef3a1948c083",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/signature-buildings.mjs",
+      "bytes": 924,
+      "sha256": "4aac16dc2892e413573e7bf2a56edd15c0351d3a409a1c36ca957802733cbf01",
+      "sourceSha256": "4aac16dc2892e413573e7bf2a56edd15c0351d3a409a1c36ca957802733cbf01",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/student-presence.css",
+      "bytes": 1863,
+      "sha256": "c10b9ea78cb4e993f5257eeeb2b498b3801d707a3004ac32c24c3a1abf1fbdb1",
+      "sourceSha256": "c10b9ea78cb4e993f5257eeeb2b498b3801d707a3004ac32c24c3a1abf1fbdb1",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/student-presence.mjs",
+      "bytes": 6354,
+      "sha256": "fe31ac15f59500494ca35505ea8bf57e867f22e86e5b43b90f8c02af3c7a980d",
+      "sourceSha256": "fe31ac15f59500494ca35505ea8bf57e867f22e86e5b43b90f8c02af3c7a980d",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/treasure-architecture-config.mjs",
+      "bytes": 854,
+      "sha256": "ddb6647fe1735bb2fb92f5f3e967d4b9fdbdab22e567ac59e82dd56f0272082d",
+      "sourceSha256": "ddb6647fe1735bb2fb92f5f3e967d4b9fdbdab22e567ac59e82dd56f0272082d",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/treasure-architecture.mjs",
+      "bytes": 1201,
+      "sha256": "88dfeaacd0ee0929e60c5dcbc5156f903c76991495af288a7fc8216c705fcce8",
+      "sourceSha256": "88dfeaacd0ee0929e60c5dcbc5156f903c76991495af288a7fc8216c705fcce8",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/treasure-effects-ui.css",
+      "bytes": 10489,
+      "sha256": "59595205458990dc22f025cb9ac788f4ce32b008638292b802d2f5f76b3a06d2",
+      "sourceSha256": "59595205458990dc22f025cb9ac788f4ce32b008638292b802d2f5f76b3a06d2",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/treasure-effects-ui.mjs",
+      "bytes": 11209,
+      "sha256": "af223a08c55158a64477f160e4ca9f616ad5f98c123ff76ac102d742678ac27d",
+      "sourceSha256": "af223a08c55158a64477f160e4ca9f616ad5f98c123ff76ac102d742678ac27d",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/treasure-effects.mjs",
+      "bytes": 11602,
+      "sha256": "417d76897e6ee78c681b99628ecea6e925d7fda25edc1a2513b1f420678e5ece",
+      "sourceSha256": "417d76897e6ee78c681b99628ecea6e925d7fda25edc1a2513b1f420678e5ece",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/village-identity.css",
+      "bytes": 1373,
+      "sha256": "2657047e7e6371bfd0f51b5cef1a83f51b686e0e2ae9c696d3449f4777030133",
+      "sourceSha256": "2657047e7e6371bfd0f51b5cef1a83f51b686e0e2ae9c696d3449f4777030133",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/village-identity.mjs",
+      "bytes": 17943,
+      "sha256": "d79594ed4c21aae8194f026e3fb5a97592aba99881119a9f4faf1c7ba744f07f",
+      "sourceSha256": "d79594ed4c21aae8194f026e3fb5a97592aba99881119a9f4faf1c7ba744f07f",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/village-ui.mjs",
+      "bytes": 5687,
+      "sha256": "0f72f5be34d751d4cd297b3fbbf6dd9a3b511cf6edb1af5a3a7282a4201ed362",
+      "sourceSha256": "0f72f5be34d751d4cd297b3fbbf6dd9a3b511cf6edb1af5a3a7282a4201ed362",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/walking-art.css",
+      "bytes": 1297,
+      "sha256": "0f5cb22a93bc266a0676380e3339ef98f29a3977d8046d0d01c2e43d61117265",
+      "sourceSha256": "0f5cb22a93bc266a0676380e3339ef98f29a3977d8046d0d01c2e43d61117265",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/walking-art.mjs",
+      "bytes": 8609,
+      "sha256": "20adbd3c4ae26d8d4b163a72a360ff69e1895a1c2e8349112f4d7cc108e421c3",
+      "sourceSha256": "20adbd3c4ae26d8d4b163a72a360ff69e1895a1c2e8349112f4d7cc108e421c3",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/world-art.css",
+      "bytes": 1388,
+      "sha256": "5014919d699ce8ecece0c6e8b089fe10bba16e92c75b80ad8da119c4b8694bf8",
+      "sourceSha256": "5014919d699ce8ecece0c6e8b089fe10bba16e92c75b80ad8da119c4b8694bf8",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/world-art.mjs",
+      "bytes": 20102,
+      "sha256": "ade884ee63d4249a96cb724d1757b90bd6ad1ad57d4161310dc6becbba968e8d",
+      "sourceSha256": "ade884ee63d4249a96cb724d1757b90bd6ad1ad57d4161310dc6becbba968e8d",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/world-atlas.css",
+      "bytes": 24532,
+      "sha256": "9af04fa9a894341b40bd1d6f79c5ad0e99b6acb8c4c3e0b0c14b0c116bd9b34f",
+      "sourceSha256": "9af04fa9a894341b40bd1d6f79c5ad0e99b6acb8c4c3e0b0c14b0c116bd9b34f",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/world-atlas.mjs",
+      "bytes": 18750,
+      "sha256": "e85097e761d1c947e898f97d0bbf28c6d6b973f29ccfba5be5fee09d4e37079e",
+      "sourceSha256": "e85097e761d1c947e898f97d0bbf28c6d6b973f29ccfba5be5fee09d4e37079e",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/game/world-layout.mjs",
+      "bytes": 467,
+      "sha256": "4e73ffa22bc901a8176b16739c40bab646355f21875450c36f7d99083c47231b",
+      "sourceSha256": "4e73ffa22bc901a8176b16739c40bab646355f21875450c36f7d99083c47231b",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/globe.svg",
+      "bytes": 1037,
+      "sha256": "13187c071b4d369df3a7a179f69a927165bf624e1a524ee6c93b7d3be75d6fc8",
+      "sourceSha256": "13187c071b4d369df3a7a179f69a927165bf624e1a524ee6c93b7d3be75d6fc8",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/public/window.svg",
+      "bytes": 387,
+      "sha256": "d3cd4bf0c1123258fcc266409856e28c93d4fc1cf8476702225e17842900ca63",
+      "sourceSha256": "d3cd4bf0c1123258fcc266409856e28c93d4fc1cf8476702225e17842900ca63",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/scripts/build-verified.sh",
+      "bytes": 687,
+      "sha256": "61024a70b28a732585428398f58ca96331b6850642683bf4a35297974a0125f4",
+      "sourceSha256": "61024a70b28a732585428398f58ca96331b6850642683bf4a35297974a0125f4",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/scripts/connector-preview/connector-preview-session.mjs",
+      "bytes": 7069,
+      "sha256": "88a25f0ef4397e7e765b6cb6c193544b86f6593cb2c64b6fa1efefa386e59616",
+      "sourceSha256": "88a25f0ef4397e7e765b6cb6c193544b86f6593cb2c64b6fa1efefa386e59616",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/scripts/connector-preview/host-binding.mjs",
+      "bytes": 8010,
+      "sha256": "9e6d5f28983cf09c3e34fb7fe81dd210ae9c792203e045cf73d1a0429586fed2",
+      "sourceSha256": "9e6d5f28983cf09c3e34fb7fe81dd210ae9c792203e045cf73d1a0429586fed2",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/scripts/connector-preview/protocol.mjs",
+      "bytes": 1841,
+      "sha256": "d26ce24ce374d1917941cd85943f9b3c709e0eaadd1bd9f30b030963634dae0a",
+      "sourceSha256": "d26ce24ce374d1917941cd85943f9b3c709e0eaadd1bd9f30b030963634dae0a",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/scripts/execution-profile.mjs",
+      "bytes": 640,
+      "sha256": "2581f6f47a0903d0d6cb3b26def05fae88026a7ae8c88f5d7dabe5dbcbd6ee32",
+      "sourceSha256": "2581f6f47a0903d0d6cb3b26def05fae88026a7ae8c88f5d7dabe5dbcbd6ee32",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/scripts/install-ci.mjs",
+      "bytes": 1734,
+      "sha256": "de69b36bab9fcfd33716dcc23288e100887c2d4f27a6c6fbe0c6bea6d51dd09f",
+      "sourceSha256": "de69b36bab9fcfd33716dcc23288e100887c2d4f27a6c6fbe0c6bea6d51dd09f",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/scripts/install-ci.sh",
+      "bytes": 6976,
+      "sha256": "6d2252b4b08013828a2a44ba70ebcad0c3037b06cead346418eb1a5742b2fbf4",
+      "sourceSha256": "6d2252b4b08013828a2a44ba70ebcad0c3037b06cead346418eb1a5742b2fbf4",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/scripts/install-pnpm.sh",
+      "bytes": 9231,
+      "sha256": "f918db24f6809b8b4fba5f9c4aace90d515a5b78154f23108dcab2c773d08cdb",
+      "sourceSha256": "f918db24f6809b8b4fba5f9c4aace90d515a5b78154f23108dcab2c773d08cdb",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/scripts/local-game-server.mjs",
+      "bytes": 5681,
+      "sha256": "b8acc7d8b1b701d5b61bb24c66f970c73fb1ddecbb2d95110c2275e71a5d61b3",
+      "sourceSha256": "b8acc7d8b1b701d5b61bb24c66f970c73fb1ddecbb2d95110c2275e71a5d61b3",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/scripts/local-preview-seed.mjs",
+      "bytes": 4124,
+      "sha256": "1e27eadfd973aa22c3d701372f06a52e5289af9453b560db29ca689540794026",
+      "sourceSha256": "1e27eadfd973aa22c3d701372f06a52e5289af9453b560db29ca689540794026",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/scripts/local-rebirth-seed.mjs",
+      "bytes": 4153,
+      "sha256": "03f80c165cfc0ffe29b60ce036bb1acc3bd70bff83226962770d25cbcd6bb3b1",
+      "sourceSha256": "03f80c165cfc0ffe29b60ce036bb1acc3bd70bff83226962770d25cbcd6bb3b1",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/scripts/local-sqlite.mjs",
+      "bytes": 2355,
+      "sha256": "c8c5959f3b475beebae07544f6fbcc601209a306cc38b6d18f4176055dd5d5a3",
+      "sourceSha256": "c8c5959f3b475beebae07544f6fbcc601209a306cc38b6d18f4176055dd5d5a3",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/scripts/npm-install.mjs",
+      "bytes": 7256,
+      "sha256": "8892e92c00a9e27f448577a19dfbd1663605b6752235feb032bcc1405923bd4e",
+      "sourceSha256": "8892e92c00a9e27f448577a19dfbd1663605b6752235feb032bcc1405923bd4e",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/scripts/pnpm-install.mjs",
+      "bytes": 10894,
+      "sha256": "c1d3c7d09c38e002669acbb53d9a68aa121f1d82f0fdc08ccde6d2331139437b",
+      "sourceSha256": "c1d3c7d09c38e002669acbb53d9a68aa121f1d82f0fdc08ccde6d2331139437b",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/scripts/prepare-growth-showcase.mjs",
+      "bytes": 3990,
+      "sha256": "ce65e7ebf572c792bcb234c9ce8f13cbc33746c0bd57708c38b33694dca5e90f",
+      "sourceSha256": "ce65e7ebf572c792bcb234c9ce8f13cbc33746c0bd57708c38b33694dca5e90f",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/scripts/prepare-shop-showcase.mjs",
+      "bytes": 3297,
+      "sha256": "b5af13e7bfdda64c99202a047c879bbad97e81476653f03ab223ec5592a019f9",
+      "sourceSha256": "b5af13e7bfdda64c99202a047c879bbad97e81476653f03ab223ec5592a019f9",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/scripts/render-village-theme-gallery.mjs",
+      "bytes": 3681,
+      "sha256": "5ff1352333cee2a48bd839a4d7b239f68487488e0f8f7da6bf27c5b8a62ca4d2",
+      "sourceSha256": "5ff1352333cee2a48bd839a4d7b239f68487488e0f8f7da6bf27c5b8a62ca4d2",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/scripts/run-framework.mjs",
+      "bytes": 1016,
+      "sha256": "72075798db6191995dee4e15ba5e0a5b0c23060ff0be4acc5be085062b27fcff",
+      "sourceSha256": "72075798db6191995dee4e15ba5e0a5b0c23060ff0be4acc5be085062b27fcff",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/scripts/simulate-cosmetic-shop.mjs",
+      "bytes": 3296,
+      "sha256": "09775b31101e438b1641330c312d27aa988a650beb6d7b62481bc53c0cca348f",
+      "sourceSha256": "09775b31101e438b1641330c312d27aa988a650beb6d7b62481bc53c0cca348f",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/scripts/simulate-growth-v9.mjs",
+      "bytes": 22800,
+      "sha256": "eb18bf302aa38836ed22b89850fabcd616d3c8caff1e804213a4b4aaabf9dd92",
+      "sourceSha256": "eb18bf302aa38836ed22b89850fabcd616d3c8caff1e804213a4b4aaabf9dd92",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/scripts/sites-env.mjs",
+      "bytes": 928,
+      "sha256": "4cb12e49c5eec402d920cd98d74ebc3267c9a38b0f63445a619d4271979dd774",
+      "sourceSha256": "4cb12e49c5eec402d920cd98d74ebc3267c9a38b0f63445a619d4271979dd774",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/scripts/sites-env.sh",
+      "bytes": 1582,
+      "sha256": "29bc00ff806de5fe25039b869e32e9a458e273555b139a09b4f9c1ed8f59df73",
+      "sourceSha256": "29bc00ff806de5fe25039b869e32e9a458e273555b139a09b4f9c1ed8f59df73",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/scripts/sync-game-data.mjs",
+      "bytes": 1833,
+      "sha256": "132c13413cafc38b7a222afd5648746da660f6719b846332d0f11653f1aeba4e",
+      "sourceSha256": "132c13413cafc38b7a222afd5648746da660f6719b846332d0f11653f1aeba4e",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/atlas-view.test.mjs",
+      "bytes": 6724,
+      "sha256": "af7bb1e977d2f8227046320ac33c30266b3245050bc24f814f9bce2f4b9b616f",
+      "sourceSha256": "af7bb1e977d2f8227046320ac33c30266b3245050bc24f814f9bce2f4b9b616f",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/audio.test.mjs",
+      "bytes": 9537,
+      "sha256": "fbd18e85d5be0f1057b93e297c9a3134262205b4afa82321f10b3cf09089bf50",
+      "sourceSha256": "fbd18e85d5be0f1057b93e297c9a3134262205b4afa82321f10b3cf09089bf50",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/avatar-photo-art.test.mjs",
+      "bytes": 7838,
+      "sha256": "a3dfce44c6a39e9490c70ea97de7546c4a51fb1f67caf08308c9d651612cd39d",
+      "sourceSha256": "a3dfce44c6a39e9490c70ea97de7546c4a51fb1f67caf08308c9d651612cd39d",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/avatar-photo-state.test.mjs",
+      "bytes": 4456,
+      "sha256": "39dc7ee4e9bfa80bbfb71d47a8654b71a69da7f40e6168b0434acdd1a2151e03",
+      "sourceSha256": "39dc7ee4e9bfa80bbfb71d47a8654b71a69da7f40e6168b0434acdd1a2151e03",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/browser-compat.test.mjs",
+      "bytes": 10476,
+      "sha256": "69004ef02c02252c690da37cd77fa155566f275a5d3d6bf6aeca50c7b6c915f8",
+      "sourceSha256": "69004ef02c02252c690da37cd77fa155566f275a5d3d6bf6aeca50c7b6c915f8",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/building-ui.test.mjs",
+      "bytes": 2502,
+      "sha256": "817cd1ca58ea976dad93b33bc450b68aa78328851c5b8e97d4d495f15b0aa688",
+      "sourceSha256": "817cd1ca58ea976dad93b33bc450b68aa78328851c5b8e97d4d495f15b0aa688",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/character-world-visuals.test.mjs",
+      "bytes": 6329,
+      "sha256": "0e210ced183397131adb332dda46603e18b0b86c88b67579f88c47ddcfa46c93",
+      "sourceSha256": "0e210ced183397131adb332dda46603e18b0b86c88b67579f88c47ddcfa46c93",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/civ-engine.test.mjs",
+      "bytes": 63395,
+      "sha256": "67d55011a780f5522275a2dc9a93443e72aed1c32f18f460829fd362ef23cf5c",
+      "sourceSha256": "67d55011a780f5522275a2dc9a93443e72aed1c32f18f460829fd362ef23cf5c",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/class-access.test.mjs",
+      "bytes": 13243,
+      "sha256": "7d54865c271658adb495da3f8891adfcab0c24929453ae0f42441f036da1cca3",
+      "sourceSha256": "7d54865c271658adb495da3f8891adfcab0c24929453ae0f42441f036da1cca3",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/class-atlas-server.test.mjs",
+      "bytes": 18282,
+      "sha256": "1df1ea55ba70339049218efd8f88f9599191284093babb798bc1980e7c3671c9",
+      "sourceSha256": "1df1ea55ba70339049218efd8f88f9599191284093babb798bc1980e7c3671c9",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/collection-abilities-v9.test.mjs",
+      "bytes": 15217,
+      "sha256": "c5581f8d8afaf9ee19bb83297d86e9f0769b54913eea3b891666d76dc1c15a4c",
+      "sourceSha256": "c5581f8d8afaf9ee19bb83297d86e9f0769b54913eea3b891666d76dc1c15a4c",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/collection-ui.test.mjs",
+      "bytes": 7642,
+      "sha256": "0abd4bb599419c03d862cb32d5609886345eb862a4ca63df97171d870d177be8",
+      "sourceSha256": "0abd4bb599419c03d862cb32d5609886345eb862a4ca63df97171d870d177be8",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/cosmetic-art.test.mjs",
+      "bytes": 7381,
+      "sha256": "7f2f7d1a02de4d41059c76d5f7530d0dba6af738289d3afe0f8b6cd2ec85fea6",
+      "sourceSha256": "7f2f7d1a02de4d41059c76d5f7530d0dba6af738289d3afe0f8b6cd2ec85fea6",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/cosmetic-shop-ui.test.mjs",
+      "bytes": 10815,
+      "sha256": "180f36abc53bcc2be9ac0bb076ace239b6d80bf5847c2b52e94b0b79d184f2e1",
+      "sourceSha256": "180f36abc53bcc2be9ac0bb076ace239b6d80bf5847c2b52e94b0b79d184f2e1",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/cosmetic-shop.test.mjs",
+      "bytes": 8901,
+      "sha256": "a48d98b94c5103caa7cf1cb67eddef1fa29e5f7c846b850e59ad983a802d9f98",
+      "sourceSha256": "a48d98b94c5103caa7cf1cb67eddef1fa29e5f7c846b850e59ad983a802d9f98",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/development-engine.test.mjs",
+      "bytes": 11970,
+      "sha256": "3a208b0fbc2f2fb3253bfcd4b38aedc793bd48864ce3ecc01621fd353925e735",
+      "sourceSha256": "3a208b0fbc2f2fb3253bfcd4b38aedc793bd48864ce3ecc01621fd353925e735",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/dialog-compat.test.mjs",
+      "bytes": 4512,
+      "sha256": "2adcbb45faf411f3afa536a445f28dda6eadf8b6212acc6e7288573e663c7b2b",
+      "sourceSha256": "2adcbb45faf411f3afa536a445f28dda6eadf8b6212acc6e7288573e663c7b2b",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/game-chrome.test.mjs",
+      "bytes": 8961,
+      "sha256": "38095773fc90bd964e1521e7ee879aa00216000dfb40276165f903ac24a163db",
+      "sourceSha256": "38095773fc90bd964e1521e7ee879aa00216000dfb40276165f903ac24a163db",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/geographic-atlas-ui.test.mjs",
+      "bytes": 11033,
+      "sha256": "5b0bd5b19b327b4dcfd95fbeca4c6aed30e439954c0ef9990c12f533edbeb2e2",
+      "sourceSha256": "5b0bd5b19b327b4dcfd95fbeca4c6aed30e439954c0ef9990c12f533edbeb2e2",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/geographic-atlas.test.mjs",
+      "bytes": 12970,
+      "sha256": "fc5cd27803f2eb7abf4e8ad6079fc66c06a84a4652f8b81cdc3fdc38211acc92",
+      "sourceSha256": "fc5cd27803f2eb7abf4e8ad6079fc66c06a84a4652f8b81cdc3fdc38211acc92",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/hidden-missions.test.mjs",
+      "bytes": 8103,
+      "sha256": "f393b31a10576d36abc5398b2a714f416d17df6c26b139fe56cda58c91f48d3e",
+      "sourceSha256": "f393b31a10576d36abc5398b2a714f416d17df6c26b139fe56cda58c91f48d3e",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/historical-character-art.test.mjs",
+      "bytes": 4242,
+      "sha256": "455190fd270c5325cd1cbc7b07b814e65bbcf782e1371849fb289ef6d52fe168",
+      "sourceSha256": "455190fd270c5325cd1cbc7b07b814e65bbcf782e1371849fb289ef6d52fe168",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/historical-portraits.test.mjs",
+      "bytes": 7933,
+      "sha256": "1bc19fa7ff7332567a3ac8ce0c61444aae97ac3dcce1485448db3e580a758ce3",
+      "sourceSha256": "1bc19fa7ff7332567a3ac8ce0c61444aae97ac3dcce1485448db3e580a758ce3",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/learning-content-v10.test.mjs",
+      "bytes": 5151,
+      "sha256": "a7f4d2e1c89f4f226af9d6c00ca0158f04311685e2cf3118cca8306c4fdad3b0",
+      "sourceSha256": "a7f4d2e1c89f4f226af9d6c00ca0158f04311685e2cf3118cca8306c4fdad3b0",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/legacy-scenario-research.test.mjs",
+      "bytes": 7825,
+      "sha256": "d31550a95fdf75a45ad9b5afc5d904f2f9332b13fe17849175a7fa67b6856bce",
+      "sourceSha256": "d31550a95fdf75a45ad9b5afc5d904f2f9332b13fe17849175a7fa67b6856bce",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/local-preview.test.mjs",
+      "bytes": 3136,
+      "sha256": "3018c66eb6f62838bcd16eb995a9371447b8f7d2bdfe9cec236dfdec3bc6741a",
+      "sourceSha256": "3018c66eb6f62838bcd16eb995a9371447b8f7d2bdfe9cec236dfdec3bc6741a",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/navigation-requests.test.mjs",
+      "bytes": 12728,
+      "sha256": "1eb92c169fbcdb1016e60f783398ae1a8a34d07c0779c494f6297b563a910934",
+      "sourceSha256": "1eb92c169fbcdb1016e60f783398ae1a8a34d07c0779c494f6297b563a910934",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/photo-face-editor.test.mjs",
+      "bytes": 5628,
+      "sha256": "f9c8fd68d29c7e8d2e794a0be265c2d88cf1aab30d60ce155f4d9ddb28db0377",
+      "sourceSha256": "f9c8fd68d29c7e8d2e794a0be265c2d88cf1aab30d60ce155f4d9ddb28db0377",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/photo-face-integration.test.mjs",
+      "bytes": 5714,
+      "sha256": "8c26528c998f391aad731a786f9b5c32f2f64479f68be520476fb47c64d55b11",
+      "sourceSha256": "8c26528c998f391aad731a786f9b5c32f2f64479f68be520476fb47c64d55b11",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/photo-face.test.mjs",
+      "bytes": 7661,
+      "sha256": "2a028970b757cc089deb520d588e0e101a40f244849860badad8f877205da990",
+      "sourceSha256": "2a028970b757cc089deb520d588e0e101a40f244849860badad8f877205da990",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/playful-quiz-flow.test.mjs",
+      "bytes": 4973,
+      "sha256": "be7ab0fef292f681fe04920c38fb89c395471fabf5fd7f40df2f1269a54dbee8",
+      "sourceSha256": "be7ab0fef292f681fe04920c38fb89c395471fabf5fd7f40df2f1269a54dbee8",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/presence-server.test.mjs",
+      "bytes": 15906,
+      "sha256": "998a0a28708d6b6aad5475cc52d64dc82b1f25802156170d8c3882ad032bd853",
+      "sourceSha256": "998a0a28708d6b6aad5475cc52d64dc82b1f25802156170d8c3882ad032bd853",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/presence-ui.test.mjs",
+      "bytes": 11432,
+      "sha256": "08defea847764b29312581d8534040c7d6df5bb74db7e4b9b1982ff02fe61e58",
+      "sourceSha256": "08defea847764b29312581d8534040c7d6df5bb74db7e4b9b1982ff02fe61e58",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/question-bank-576.test.mjs",
+      "bytes": 8920,
+      "sha256": "8b033b3eced70376b9175692f6c4be5e89c5d151fc3b4ec10c86dada6c930ae5",
+      "sourceSha256": "8b033b3eced70376b9175692f6c4be5e89c5d151fc3b4ec10c86dada6c930ae5",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/rebirth-challenges.test.mjs",
+      "bytes": 3282,
+      "sha256": "ed726fe073b3e7335a6bcec7abe24104a41c6a88f365a3762b5122638b15f386",
+      "sourceSha256": "ed726fe073b3e7335a6bcec7abe24104a41c6a88f365a3762b5122638b15f386",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/rebirth-engine.test.mjs",
+      "bytes": 17797,
+      "sha256": "c8643d87a8418be5f981671b993dc7f4e59cdea0faca06cb9d45a22e73ac010b",
+      "sourceSha256": "c8643d87a8418be5f981671b993dc7f4e59cdea0faca06cb9d45a22e73ac010b",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/rebirth-production.test.mjs",
+      "bytes": 5040,
+      "sha256": "e5fbd7bf3afccdce0d4dbb321850ca0104f3865c3529c4973d975c52d577d45e",
+      "sourceSha256": "e5fbd7bf3afccdce0d4dbb321850ca0104f3865c3529c4973d975c52d577d45e",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/rebirth-server.test.mjs",
+      "bytes": 26320,
+      "sha256": "fc89340feab7433451322be9cce02ba90cd0b64cb6926b045819163e51a6c270",
+      "sourceSha256": "fc89340feab7433451322be9cce02ba90cd0b64cb6926b045819163e51a6c270",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/rebirth-ui.test.mjs",
+      "bytes": 7186,
+      "sha256": "66fc5b843aa6a4bf71c29c3aeef293030759a99d200b00b08fea892ab32ba174",
+      "sourceSha256": "66fc5b843aa6a4bf71c29c3aeef293030759a99d200b00b08fea892ab32ba174",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/refresh-dom.test.mjs",
+      "bytes": 5468,
+      "sha256": "002ead84d5c4ca6df6f8bc2b028964e68a21b6e9a37e09638f310ce3349c7a5c",
+      "sourceSha256": "002ead84d5c4ca6df6f8bc2b028964e68a21b6e9a37e09638f310ce3349c7a5c",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/release-info.test.mjs",
+      "bytes": 1492,
+      "sha256": "2e579a3c5bfa9c2f217b8be01dde94e09aad9a956c9717367461962439aac3a6",
+      "sourceSha256": "2e579a3c5bfa9c2f217b8be01dde94e09aad9a956c9717367461962439aac3a6",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/scenario-access-v10.test.mjs",
+      "bytes": 10173,
+      "sha256": "51c885e223ea800d38961b4111d3ed5a3aedca67d430662fd479135b93684701",
+      "sourceSha256": "51c885e223ea800d38961b4111d3ed5a3aedca67d430662fd479135b93684701",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/scenario.test.mjs",
+      "bytes": 15869,
+      "sha256": "55f152676385d66531764926eb220c47ad7b00c956fa50102b6fe9e63ea9d8d2",
+      "sourceSha256": "55f152676385d66531764926eb220c47ad7b00c956fa50102b6fe9e63ea9d8d2",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/server.test.mjs",
+      "bytes": 136049,
+      "sha256": "3237595172d9e18f10bcf291f5a59051f171a074b30f1ca7c2ed81d1ba731423",
+      "sourceSha256": "3237595172d9e18f10bcf291f5a59051f171a074b30f1ca7c2ed81d1ba731423",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/treasure-architecture.test.mjs",
+      "bytes": 5829,
+      "sha256": "b9b425ce959e378a828e6f033e73c5e8b87e44abbb49ecc1a026717734a6f5d3",
+      "sourceSha256": "b9b425ce959e378a828e6f033e73c5e8b87e44abbb49ecc1a026717734a6f5d3",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/treasure-effects-ui.test.mjs",
+      "bytes": 5694,
+      "sha256": "4006bd26bef8471843a361101fbfb6555ba29d63c58e4f4583c14f48e9a45579",
+      "sourceSha256": "4006bd26bef8471843a361101fbfb6555ba29d63c58e4f4583c14f48e9a45579",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/treasure-effects.test.mjs",
+      "bytes": 7795,
+      "sha256": "9de16a2d5d6a0ed55f1a65c821b09f1bdbf1fa2a7411c84e1448318dce0c489d",
+      "sourceSha256": "9de16a2d5d6a0ed55f1a65c821b09f1bdbf1fa2a7411c84e1448318dce0c489d",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/treasure-gameplay.test.mjs",
+      "bytes": 12654,
+      "sha256": "d2d569674536c6ac4fa2b118bf72886d36bb94b10bcbfb0520f7d9eaf6ea2f57",
+      "sourceSha256": "d2d569674536c6ac4fa2b118bf72886d36bb94b10bcbfb0520f7d9eaf6ea2f57",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/v10-learning.test.mjs",
+      "bytes": 3712,
+      "sha256": "662c3967cbd72d99ce871eabda1b7e321cbd46db59bc6da5392726b45b887cd8",
+      "sourceSha256": "662c3967cbd72d99ce871eabda1b7e321cbd46db59bc6da5392726b45b887cd8",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/v10-natural-walk.test.mjs",
+      "bytes": 5010,
+      "sha256": "fee51115116dc68943b15ce4be887ba2dce73a6efcbfbf63a3c58a959aa4ad13",
+      "sourceSha256": "fee51115116dc68943b15ce4be887ba2dce73a6efcbfbf63a3c58a959aa4ad13",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/v9-discovery-village-ui.test.mjs",
+      "bytes": 14479,
+      "sha256": "c7ee417e96333c544d61d124f48fbe7855e6758a24febc6f8adebd0464f6b362",
+      "sourceSha256": "c7ee417e96333c544d61d124f48fbe7855e6758a24febc6f8adebd0464f6b362",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/v9-scenario-discovery-ui.test.mjs",
+      "bytes": 3981,
+      "sha256": "09b6030a4cd937e9c40d3fe9738631fc4ff417f3f9d147405e734f09fb712142",
+      "sourceSha256": "09b6030a4cd937e9c40d3fe9738631fc4ff417f3f9d147405e734f09fb712142",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/village-identity.test.mjs",
+      "bytes": 9700,
+      "sha256": "0bf53cb07a80e1b31ce2d28b8c5c38f3862497a9ac1a5d18c33fbcf5917d7186",
+      "sourceSha256": "0bf53cb07a80e1b31ce2d28b8c5c38f3862497a9ac1a5d18c33fbcf5917d7186",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/walking-art.test.mjs",
+      "bytes": 5151,
+      "sha256": "3f207f69946efc5035c75edd864228ce18346aefe5aed9a1fac35cc9bc83136d",
+      "sourceSha256": "3f207f69946efc5035c75edd864228ce18346aefe5aed9a1fac35cc9bc83136d",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tests/world-atlas.test.mjs",
+      "bytes": 10179,
+      "sha256": "8174eb9adc1d6024dfc34c4f111a4418ac28c0170ed6df8fa0d2a80b0d3d6fc5",
+      "sourceSha256": "8174eb9adc1d6024dfc34c4f111a4418ac28c0170ed6df8fa0d2a80b0d3d6fc5",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/tsconfig.json",
+      "bytes": 847,
+      "sha256": "755d473a6eb4f384deb37066c554995d9af3d3eb1e5b566ee7fbbf80a9dda208",
+      "sourceSha256": "755d473a6eb4f384deb37066c554995d9af3d3eb1e5b566ee7fbbf80a9dda208",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/vendor/shadcn-tailwind-4.13.0.LICENSE.md",
+      "bytes": 1084,
+      "sha256": "a14c2d6fb5ba9925cba04633226a3b93e6c5566ca6b550dbfaead7ab3fa93b24",
+      "sourceSha256": "a14c2d6fb5ba9925cba04633226a3b93e6c5566ca6b550dbfaead7ab3fa93b24",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/vendor/shadcn-tailwind-4.13.0.css",
+      "bytes": 16670,
+      "sha256": "f221d959e80b4738fba93b4b4f01472b11cccaf6043ba7f6f9376f6768dad28e",
+      "sourceSha256": "f221d959e80b4738fba93b4b4f01472b11cccaf6043ba7f6f9376f6768dad28e",
+      "matchesCanonicalSource": true
+    },
+    {
+      "path": "source/vite.config.ts",
+      "bytes": 3215,
+      "sha256": "9e4bb2e0cce6d4679bc88a30c3a448d97f2cb51ce302e2516a9b653d985c961b",
+      "sourceSha256": "9e4bb2e0cce6d4679bc88a30c3a448d97f2cb51ce302e2516a9b653d985c961b",
+      "matchesCanonicalSource": true
+    }
+  ],
+  "purpose": "Independent development and new test deployment on jitda.io; existing app unchanged",
+  "studentPlayDataTransferRequired": false,
+  "productionConnectionConfigured": false,
+  "originalSiteMetadataIsReferenceOnly": true,
+  "jitdaImportAndBackendSupportVerified": false
+}

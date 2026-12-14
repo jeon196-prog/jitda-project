@@ -1,0 +1,14 @@
+/* vh comes first for tablets without dynamic viewport units. */
+#modal { max-height:calc(100vh - 44px);max-height:calc(100dvh - 44px); }
+#modal-body { max-height:calc(100vh - 50px);max-height:calc(100dvh - 50px); }
+.dialog-compat-backdrop {
+  position:fixed;top:0;right:0;bottom:0;left:0;
+  z-index:2147483646;background:rgba(25,52,42,.65);touch-action:none;
+}
+.dialog-compat-backdrop[hidden],#modal[data-dialog-compat]:not([open]) { display:none; }
+#modal[data-dialog-compat][open] {
+  display:block;position:fixed;top:50%;left:50%;right:auto;bottom:auto;
+  margin:0;transform:translate(-50%,-50%);z-index:2147483647;animation:none;
+  width:calc(100vw - 34px);max-width:740px;
+}
+body.dialog-compat-open { overflow:hidden; }
