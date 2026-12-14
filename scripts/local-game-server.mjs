@@ -21,7 +21,7 @@ if(!existsSync(markerFile))writeFileSync(markerFile,'Only synthetic classroom fi
 const db=new LocalD1(databaseFile,path.join(projectRoot,'drizzle'));
 const student=await (fixture==='rebirth-v11'?ensureRebirthPreview(db):ensureVirtualClassroom(db));
 const handle=createGameHandler({db,data:DATA});
-const port=Number(process.env.MUNMYEONG_LOCAL_PORT||5173);
+const port=Number(process.env.PORT||process.env.MUNMYEONG_LOCAL_PORT||3000);
 if(!Number.isInteger(port)||port<1024||port>65535)throw new Error('Invalid local preview port.');
 const origin='http://127.0.0.1:'+port;
 const mime={'.html':'text/html; charset=utf-8','.mjs':'text/javascript; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.json':'application/json; charset=utf-8','.png':'image/png','.webp':'image/webp','.jpg':'image/jpeg','.svg':'image/svg+xml','.md':'text/plain; charset=utf-8','.py':'text/plain; charset=utf-8'};
