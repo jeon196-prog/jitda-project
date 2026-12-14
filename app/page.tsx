@@ -1,1 +1,5 @@
-export default function Home(){ return <main style={{position:"fixed",inset:0,background:"#1e4a43"}}><iframe title="문명정원 — 나의 작은 나라" src="/game/index.html" style={{border:0,width:"100%",height:"100%",display:"block"}} allow="clipboard-write; fullscreen" allowFullScreen /></main>; }
+import { redirect } from "next/navigation";
+
+export default function Home() {
+  redirect("/game/index.html");
+}
